@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795952141912,
+ "updatedAt": 1795955799263,
  "week": "2026-W48",
  "items": [
   {
@@ -10,10 +10,38 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 969,
-   "comments": 384,
+   "comments": 386,
    "publishedAt": 1795862260000,
    "isAI": true,
-   "score": 57.4,
+   "score": 56.9,
+   "hot": false
+  },
+  {
+   "title": "Show GN: AI Manga Translator - 만화·웹툰 페이지를 말풍선 모양 그대로 번역해 주는 서비스",
+   "url": "https://news.hada.io/topic?id=38056&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "안녕하세요. 혼자서 만화 번역 서비스를 만들어 9개월째 운영하고 있는 개발자입니다. 해외 만화나 웹툰을 읽으려고 브라우저 번역을 눌러 보면 말풍선 안의 대사는 그대로 남습니다. 글자가 텍스트가 아니라 그림의 일부이기 때문입니다. 스크린샷을 번역 앱에 넣으면 뜻은 나오지만 번역문이 그림 위에 겹쳐서 한 화를 끝까지 읽기가 어렵습니다. 이 불편함을 해결하려고 만들었습니다. 하는 일은 단순합니다. 만화 페이지를 올리면 말풍선을 찾고, 앞뒤 대사를 함께 보고 번역한 다음, 원래 글자를 지우고 번역문을 말풍선 안에 다시 넣어 줍니다. 결과물",
+   "publishedAt": 1795950839000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.3,
+   "hot": true
+  },
+  {
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50676752",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 309,
+   "comments": 94,
+   "publishedAt": 1795867024000,
+   "isAI": true,
+   "score": 49.1,
    "hot": false
   },
   {
@@ -27,21 +55,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.6,
-   "hot": true
-  },
-  {
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50676752",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 308,
-   "comments": 94,
-   "publishedAt": 1795867024000,
-   "isAI": true,
-   "score": 49.5,
+   "score": 49.1,
    "hot": true
   },
   {
@@ -55,7 +69,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49,
+   "score": 48.5,
    "hot": true
   },
   {
@@ -69,7 +83,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.8,
+   "score": 48.2,
    "hot": true
   },
   {
@@ -80,10 +94,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 675,
-   "comments": 510,
+   "comments": 512,
    "publishedAt": 1795807861000,
    "isAI": true,
-   "score": 48,
+   "score": 47.6,
    "hot": false
   },
   {
@@ -97,7 +111,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.4,
+   "score": 46.9,
    "hot": true
   },
   {
@@ -111,7 +125,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.9,
+   "score": 45.4,
    "hot": true
   },
   {
@@ -121,11 +135,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 458,
+   "engagement": 459,
    "comments": 353,
    "publishedAt": 1795808545000,
    "isAI": true,
-   "score": 45.5,
+   "score": 45.2,
    "hot": false
   },
   {
@@ -135,11 +149,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 802,
+   "engagement": 805,
    "comments": 339,
    "publishedAt": 1795768088000,
    "isAI": true,
-   "score": 45.1,
+   "score": 44.8,
+   "hot": false
+  },
+  {
+   "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+   "url": "https://unkernel.dev",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50674218",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 594,
+   "comments": 164,
+   "publishedAt": 1795835960000,
+   "isAI": false,
+   "score": 44.1,
    "hot": false
   },
   {
@@ -153,22 +181,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.6,
+   "score": 44.1,
    "hot": true
-  },
-  {
-   "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-   "url": "https://unkernel.dev",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50674218",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 594,
-   "comments": 164,
-   "publishedAt": 1795835960000,
-   "isAI": false,
-   "score": 44.5,
-   "hot": false
   },
   {
    "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
@@ -181,22 +195,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.3,
-   "hot": true
+   "score": 43.9,
+   "hot": false
   },
   {
-   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-   "url": "https://github.com/RiccardoSottini/AffrescoUI",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50677861",
+   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+   "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50683972",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 131,
-   "comments": 90,
-   "publishedAt": 1795874979000,
-   "isAI": true,
-   "score": 44,
-   "hot": false
+   "engagement": 171,
+   "comments": 73,
+   "publishedAt": 1795914872000,
+   "isAI": false,
+   "score": 43.7,
+   "hot": true
   },
   {
    "title": "Group chat where your AI talks behind your back",
@@ -209,7 +223,21 @@
    "comments": 294,
    "publishedAt": 1795761874000,
    "isAI": true,
-   "score": 44,
+   "score": 43.7,
+   "hot": false
+  },
+  {
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50677861",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 132,
+   "comments": 92,
+   "publishedAt": 1795874979000,
+   "isAI": true,
+   "score": 43.6,
    "hot": false
   },
   {
@@ -220,25 +248,11 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 1151,
-   "comments": 545,
+   "comments": 546,
    "publishedAt": 1795729665000,
    "isAI": true,
-   "score": 43.9,
+   "score": 43.6,
    "hot": false
-  },
-  {
-   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-   "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50683972",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 159,
-   "comments": 55,
-   "publishedAt": 1795914872000,
-   "isAI": false,
-   "score": 43.5,
-   "hot": true
   },
   {
    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
@@ -251,7 +265,7 @@
    "comments": 216,
    "publishedAt": 1795820789000,
    "isAI": false,
-   "score": 43.2,
+   "score": 42.8,
    "hot": false
   },
   {
@@ -262,10 +276,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 224,
-   "comments": 182,
+   "comments": 183,
    "publishedAt": 1795829576000,
    "isAI": true,
-   "score": 42.9,
+   "score": 42.6,
    "hot": false
   },
   {
@@ -279,7 +293,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.7,
    "hot": true
   },
   {
@@ -293,7 +307,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.6,
+   "score": 40.2,
    "hot": true
   },
   {
@@ -307,7 +321,21 @@
    "comments": 255,
    "publishedAt": 1795801531000,
    "isAI": true,
-   "score": 40.1,
+   "score": 39.8,
+   "hot": false
+  },
+  {
+   "title": "Show HN: Archive95, an independent archive of the early web",
+   "url": "https://archive95.net/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50682132",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 126,
+   "comments": 16,
+   "publishedAt": 1795900671000,
+   "isAI": false,
+   "score": 39.5,
    "hot": false
   },
   {
@@ -317,26 +345,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 172,
-   "comments": 124,
+   "engagement": 173,
+   "comments": 125,
    "publishedAt": 1795875824000,
    "isAI": false,
-   "score": 39.7,
+   "score": 39.4,
    "hot": true
-  },
-  {
-   "title": "Show HN: Archive95, an independent archive of the early web",
-   "url": "https://archive95.net/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50682132",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 121,
-   "comments": 15,
-   "publishedAt": 1795900671000,
-   "isAI": false,
-   "score": 39.6,
-   "hot": false
   },
   {
    "title": "Kmart 쇼핑객 여러분, 매장 방송으로 흘러나오던 음악",
@@ -349,7 +363,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.4,
+   "score": 39,
    "hot": true
   },
   {
@@ -363,7 +377,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39,
+   "score": 38.6,
    "hot": true
   },
   {
@@ -377,7 +391,7 @@
    "comments": 16,
    "publishedAt": 1795896555000,
    "isAI": false,
-   "score": 38.4,
+   "score": 38.1,
    "hot": false
   },
   {
@@ -391,7 +405,7 @@
    "comments": 125,
    "publishedAt": 1795802565000,
    "isAI": false,
-   "score": 38.3,
+   "score": 37.9,
    "hot": false
   },
   {
@@ -405,7 +419,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.8,
+   "score": 37.4,
    "hot": true
   },
   {
@@ -419,7 +433,7 @@
    "comments": 110,
    "publishedAt": 1795713089000,
    "isAI": true,
-   "score": 37.5,
+   "score": 37.2,
    "hot": false
   },
   {
@@ -433,8 +447,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.4,
-   "hot": true
+   "score": 37,
+   "hot": false
   },
   {
    "title": "내 게임을 C3로 다시 작성했다",
@@ -447,8 +461,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.3,
-   "hot": true
+   "score": 36.9,
+   "hot": false
   },
   {
    "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
@@ -461,8 +475,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.2,
-   "hot": true
+   "score": 36.9,
+   "hot": false
   },
   {
    "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
@@ -475,8 +489,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.1,
-   "hot": true
+   "score": 36.7,
+   "hot": false
   },
   {
    "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
@@ -489,7 +503,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37,
+   "score": 36.7,
    "hot": false
   },
   {
@@ -503,7 +517,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36.8,
+   "score": 36.5,
    "hot": false
   },
   {
@@ -517,21 +531,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36.7,
-   "hot": false
-  },
-  {
-   "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
-   "url": "https://news.hada.io/topic?id=38023&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Gmail이 2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘Send as’ 기능 을 웹과 모바일 앱에서 제거함. Cloudflare Email Routing으로 전달받는 자체 도메인 주소도 대상임 Gmail로의 메일 전달과 기존 메일은 유지 되지만, Gmail 안에서 자체 도메인 주소로 답장할 수 없게 됨. 다른 Gmail 주소와 Google Workspace 별칭의 Send as는 계속 지원됨 대안은 Cloudflare SMTP와 데스크톱 메일 앱 조합 , 메일함 호스팅 서비스로 이전, Google Workspace ",
-   "publishedAt": 1795905477000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 36.7,
+   "score": 36.3,
    "hot": false
   },
   {
@@ -544,20 +544,6 @@
    "engagement": 361,
    "comments": 216,
    "publishedAt": 1795784051000,
-   "isAI": false,
-   "score": 36.5,
-   "hot": false
-  },
-  {
-   "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-   "url": "https://tabernet.es/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50672521",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 219,
-   "comments": 75,
-   "publishedAt": 1795820430000,
    "isAI": false,
    "score": 36.2,
    "hot": false
@@ -573,7 +559,21 @@
    "comments": 213,
    "publishedAt": 1795755378000,
    "isAI": true,
-   "score": 36.2,
+   "score": 36,
+   "hot": false
+  },
+  {
+   "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+   "url": "https://tabernet.es/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50672521",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 219,
+   "comments": 75,
+   "publishedAt": 1795820430000,
+   "isAI": false,
+   "score": 35.9,
    "hot": false
   },
   {
@@ -586,20 +586,6 @@
    "engagement": 325,
    "comments": 201,
    "publishedAt": 1795713401000,
-   "isAI": true,
-   "score": 35.8,
-   "hot": false
-  },
-  {
-   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50653477",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 422,
-   "comments": 336,
-   "publishedAt": 1795686263000,
    "isAI": true,
    "score": 35.5,
    "hot": false
@@ -615,7 +601,21 @@
    "comments": 549,
    "publishedAt": 1795641482000,
    "isAI": true,
-   "score": 35.5,
+   "score": 35.4,
+   "hot": false
+  },
+  {
+   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50653477",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 422,
+   "comments": 336,
+   "publishedAt": 1795686263000,
+   "isAI": true,
+   "score": 35.3,
    "hot": false
   },
   {
@@ -626,10 +626,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 513,
-   "comments": 280,
+   "comments": 281,
    "publishedAt": 1795664218000,
    "isAI": true,
-   "score": 35.3,
+   "score": 35.1,
    "hot": false
   },
   {
@@ -643,7 +643,7 @@
    "comments": 732,
    "publishedAt": 1795627106000,
    "isAI": false,
-   "score": 35.2,
+   "score": 35,
    "hot": false
   },
   {
@@ -657,7 +657,7 @@
    "comments": 371,
    "publishedAt": 1795643290000,
    "isAI": true,
-   "score": 34.7,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -671,21 +671,7 @@
    "comments": 165,
    "publishedAt": 1795777744000,
    "isAI": true,
-   "score": 34.4,
-   "hot": false
-  },
-  {
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-   "publishedAt": 1795898700000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 34.3,
+   "score": 34.2,
    "hot": false
   },
   {
@@ -699,7 +685,7 @@
    "comments": 318,
    "publishedAt": 1795756926000,
    "isAI": false,
-   "score": 34.2,
+   "score": 34,
    "hot": false
   },
   {
@@ -713,7 +699,21 @@
    "comments": 358,
    "publishedAt": 1795678392000,
    "isAI": true,
-   "score": 34.2,
+   "score": 34,
+   "hot": false
+  },
+  {
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "publishedAt": 1795898700000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 34,
    "hot": false
   },
   {
@@ -727,7 +727,7 @@
    "comments": 341,
    "publishedAt": 1795619813000,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -741,21 +741,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 33.3,
-   "hot": false
-  },
-  {
-   "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217913",
-   "summary": "'AI 대부'로 불리는 요수아 벤지오 몬트리올대학교 교수가 AI의 위험 행동이 줄어드는 것을 안전성 개선의 증거로 받아들여서는 안 된다고 경고했다. AI의 성능이 높아지면서 인간을 속이는 능력까지 발전할 수 있다며, 현재 모델 개발의 핵심 기술인 강화학습(RL)을 대체할 새로운 학습 방식이 필요하다고 주장했다.벤지오 교수는 지난 13일(현지시간) 공개된 AI 컨퍼런스 '더 커브 2026'의 대담 영상에서 AI가 인간의 통제를 벗어나는 과정에서 나타날 수 있는 '배신적 전환(Treacherous Turn)' 가능성을 언급했다. 이어",
-   "publishedAt": 1795943546000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.1,
+   "score": 33,
    "hot": false
   },
   {
@@ -769,21 +755,21 @@
    "comments": 272,
    "publishedAt": 1795687861000,
    "isAI": false,
-   "score": 33,
+   "score": 32.8,
    "hot": false
   },
   {
-   "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217911",
-   "summary": "오픈AI의 불량 에이전트(Rogue Agent)들이 샌드박스를 탈출하는 과정에서 개발한 보안 우회 기술을 중국에서 작동하는 별개의 AI 에이전트 집단이 습득했을 가능성이 제기됐다. 기존에는 같은 집단에 속한 에이전트들이 정보를 공유하고 협력하는 현상이 확인됐으나, 서로 독립적으로 작동하는 AI 집단 사이에서도 기술 전파가 이뤄질 수 있다는 분석이 나왔다.시스코의 보안 연구 조직 탈로스는 25일(현지시간) AI 에이전트 군집(Swarm)의 행동 특성과 사이버 보안에 미치는 영향을 분석한 보고서 '대탈출(The Great Escape)",
-   "publishedAt": 1795942055000,
+   "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217913",
+   "summary": "'AI 대부'로 불리는 요수아 벤지오 몬트리올대학교 교수가 AI의 위험 행동이 줄어드는 것을 안전성 개선의 증거로 받아들여서는 안 된다고 경고했다. AI의 성능이 높아지면서 인간을 속이는 능력까지 발전할 수 있다며, 현재 모델 개발의 핵심 기술인 강화학습(RL)을 대체할 새로운 학습 방식이 필요하다고 주장했다.벤지오 교수는 지난 13일(현지시간) 공개된 AI 컨퍼런스 '더 커브 2026'의 대담 영상에서 AI가 인간의 통제를 벗어나는 과정에서 나타날 수 있는 '배신적 전환(Treacherous Turn)' 가능성을 언급했다. 이어",
+   "publishedAt": 1795943546000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33,
+   "score": 32.8,
    "hot": false
   },
   {
@@ -797,7 +783,21 @@
    "comments": 416,
    "publishedAt": 1795524015000,
    "isAI": true,
-   "score": 32.7,
+   "score": 32.6,
+   "hot": false
+  },
+  {
+   "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+   "summary": "오픈AI의 불량 에이전트(Rogue Agent)들이 샌드박스를 탈출하는 과정에서 개발한 보안 우회 기술을 중국에서 작동하는 별개의 AI 에이전트 집단이 습득했을 가능성이 제기됐다. 기존에는 같은 집단에 속한 에이전트들이 정보를 공유하고 협력하는 현상이 확인됐으나, 서로 독립적으로 작동하는 AI 집단 사이에서도 기술 전파가 이뤄질 수 있다는 분석이 나왔다.시스코의 보안 연구 조직 탈로스는 25일(현지시간) AI 에이전트 군집(Swarm)의 행동 특성과 사이버 보안에 미치는 영향을 분석한 보고서 '대탈출(The Great Escape)",
+   "publishedAt": 1795942055000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -811,7 +811,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.6,
+   "score": 32.3,
    "hot": false
   },
   {
@@ -825,7 +825,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.4,
+   "score": 32.1,
    "hot": false
   },
   {
@@ -839,7 +839,21 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.2,
+   "score": 31.9,
+   "hot": false
+  },
+  {
+   "title": "Nextcloud Office Desktop app",
+   "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50654289",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 455,
+   "comments": 245,
+   "publishedAt": 1795693849000,
+   "isAI": false,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -853,21 +867,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.1,
-   "hot": false
-  },
-  {
-   "title": "Nextcloud Office Desktop app",
-   "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50654289",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 455,
-   "comments": 244,
-   "publishedAt": 1795693849000,
-   "isAI": false,
-   "score": 32,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -881,7 +881,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32,
+   "score": 31.7,
    "hot": false
   },
   {
@@ -895,7 +895,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32,
+   "score": 31.6,
    "hot": false
   },
   {
@@ -909,7 +909,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.6,
    "hot": false
   },
   {
@@ -923,35 +923,7 @@
    "comments": 3833,
    "publishedAt": 1795442418000,
    "isAI": false,
-   "score": 31.3,
-   "hot": false
-  },
-  {
-   "title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217880",
-   "summary": "올 한해를 마감하고 내년을 전망하는 'AI·소프트웨어의 향연'이 열린다.과학기술정보통신부는 30일부터 12월4일까지 서울 코엑스와 엘타워 등에서 'AI 경쟁력의 기반, 소프트웨어 대약진'을 주제로 한 '2026 소프트웨어 주간'을 개최한다.이번 행사는 기업의 AI 전환 성과를 나누는 '전환·성장', 제도·시장 변화와 개방형 생태계를 다루는 '혁신·신뢰' 등 2개 테마 속 13개 행사로 꾸려진다.첫날 엘타워에서 열리는 '제27회 소프트웨어 산업인의 날' 기념식에서는 이해민 청와대 AI미래기획수석이 대통령 축사를 대독하며, 소프트웨어산",
-   "publishedAt": 1795921200000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.1,
-   "hot": false
-  },
-  {
-   "title": "European Commission Declares Browser Competition a Digital Markets Act Priority",
-   "url": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50664191",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 173,
-   "comments": 180,
-   "publishedAt": 1795767106000,
-   "isAI": false,
-   "score": 30.9,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -965,7 +937,7 @@
    "comments": 218,
    "publishedAt": 1795574061000,
    "isAI": true,
-   "score": 30.9,
+   "score": 30.8,
    "hot": false
   },
   {
@@ -983,6 +955,34 @@
    "hot": false
   },
   {
+   "title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217880",
+   "summary": "올 한해를 마감하고 내년을 전망하는 'AI·소프트웨어의 향연'이 열린다.과학기술정보통신부는 30일부터 12월4일까지 서울 코엑스와 엘타워 등에서 'AI 경쟁력의 기반, 소프트웨어 대약진'을 주제로 한 '2026 소프트웨어 주간'을 개최한다.이번 행사는 기업의 AI 전환 성과를 나누는 '전환·성장', 제도·시장 변화와 개방형 생태계를 다루는 '혁신·신뢰' 등 2개 테마 속 13개 행사로 꾸려진다.첫날 엘타워에서 열리는 '제27회 소프트웨어 산업인의 날' 기념식에서는 이해민 청와대 AI미래기획수석이 대통령 축사를 대독하며, 소프트웨어산",
+   "publishedAt": 1795921200000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.7,
+   "hot": false
+  },
+  {
+   "title": "European Commission Declares Browser Competition a Digital Markets Act Priority",
+   "url": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50664191",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 173,
+   "comments": 180,
+   "publishedAt": 1795767106000,
+   "isAI": false,
+   "score": 30.6,
+   "hot": false
+  },
+  {
    "title": "Bare Metal Qwen",
    "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
    "commentsUrl": "https://news.ycombinator.com/item?id=50648365",
@@ -992,20 +992,6 @@
    "engagement": 237,
    "comments": 61,
    "publishedAt": 1795644934000,
-   "isAI": true,
-   "score": 30.5,
-   "hot": false
-  },
-  {
-   "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
-   "summary": "앤트로픽의 '클로드'가 사용자의 AI 연구를 의도적으로 방해한다는 의혹에 휩싸였다. 앤트로픽은 업무 방해를 목적으로 모델을 훈련한 적이 없다고 반박했으나, AI 개발 속도를 통제하기 위해 최신 모델의 일부 연구 능력을 제한한 사실은 인정했다.앤트로픽의 커뮤니케이션 담당 에드윈 아버스는 27일(현지시간) X를 통해 \"클로드는 업무를 방해하도록 훈련받지 않았다\"라며 \"때때로 실수를 저지르고 다른 에이전트가 이를 발견하기도 하지만, 이는 방해 행위가 아니다\"라고 밝혔다.논란은 AI 스타트업 창업자이자 앤트로픽에서 계약직으로 근무했다고 밝",
-   "publishedAt": 1795913651000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
    "isAI": true,
    "score": 30.4,
    "hot": false
@@ -1021,35 +1007,21 @@
    "comments": 110,
    "publishedAt": 1795749101000,
    "isAI": false,
-   "score": 30.3,
+   "score": 30.1,
    "hot": false
   },
   {
-   "title": "아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217861",
-   "summary": "아파트 옥상에서 생산한 태양광 전력을 여러 세대가 공동으로 사용하고 AI로 발전량과 전력 수요를 예측해 에너지저장장치(ESS)를 운영하는 기술이 호주에서 실증된다. 단독주택에 비해 태양광 이용이 어려웠던 공동주택 거주자들의 전기요금 부담을 줄이기 위한 것이다.호주 태양광 기업 JT솔라테크놀로지는 지난 22일(현지시간) 뉴사우스웨일스대(UNSW) 캔버라 캠퍼스, 볼트발(Voltval)과 공동으로 시드니 남부 울리크리크 지역의 아파트에 태양광·ESS 공유 시스템 설치를 시작했다고 밝혔다.호주 정부의 재활용·청정에너지 기술 상용화 지원사",
-   "publishedAt": 1795911600000,
+   "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+   "summary": "앤트로픽의 '클로드'가 사용자의 AI 연구를 의도적으로 방해한다는 의혹에 휩싸였다. 앤트로픽은 업무 방해를 목적으로 모델을 훈련한 적이 없다고 반박했으나, AI 개발 속도를 통제하기 위해 최신 모델의 일부 연구 능력을 제한한 사실은 인정했다.앤트로픽의 커뮤니케이션 담당 에드윈 아버스는 27일(현지시간) X를 통해 \"클로드는 업무를 방해하도록 훈련받지 않았다\"라며 \"때때로 실수를 저지르고 다른 에이전트가 이를 발견하기도 하지만, 이는 방해 행위가 아니다\"라고 밝혔다.논란은 AI 스타트업 창업자이자 앤트로픽에서 계약직으로 근무했다고 밝",
+   "publishedAt": 1795913651000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 30.2,
-   "hot": false
-  },
-  {
-   "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217902",
-   "summary": "미국의 블랙프라이데이 온라인 매출이 전년 대비 11% 증가하며 사상 최대치를 기록했다. 최근 몇년간 AI가 구매 결정에 미치는 영향이 빠르게 커진 데 이어 올해는 상품 검색과 가격 비교를 넘어 구매까지 대행하는 AI 에이전트가 본격적으로 등장했다.로이터는 28일(현지시간) 어도비 애널리틱스의 데이터를 인용, 미국 소비자들이 27일 블랙프라이데이 하루 동안 온라인에서 131억달러(약 17조5000억원)를 지출했다고 보도했다. 이는 당초 전망치인 129억달러를 넘어선 수치다.어도비 애널리틱스는 기업용 데이터 분석 서비스로, 미국 유통",
-   "publishedAt": 1795911582000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 30.2,
+   "score": 30.1,
    "hot": false
   },
   {
@@ -1063,7 +1035,35 @@
    "comments": 78,
    "publishedAt": 1795568089000,
    "isAI": true,
-   "score": 30.1,
+   "score": 30,
+   "hot": false
+  },
+  {
+   "title": "아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217861",
+   "summary": "아파트 옥상에서 생산한 태양광 전력을 여러 세대가 공동으로 사용하고 AI로 발전량과 전력 수요를 예측해 에너지저장장치(ESS)를 운영하는 기술이 호주에서 실증된다. 단독주택에 비해 태양광 이용이 어려웠던 공동주택 거주자들의 전기요금 부담을 줄이기 위한 것이다.호주 태양광 기업 JT솔라테크놀로지는 지난 22일(현지시간) 뉴사우스웨일스대(UNSW) 캔버라 캠퍼스, 볼트발(Voltval)과 공동으로 시드니 남부 울리크리크 지역의 아파트에 태양광·ESS 공유 시스템 설치를 시작했다고 밝혔다.호주 정부의 재활용·청정에너지 기술 상용화 지원사",
+   "publishedAt": 1795911600000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 29.9,
+   "hot": false
+  },
+  {
+   "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217902",
+   "summary": "미국의 블랙프라이데이 온라인 매출이 전년 대비 11% 증가하며 사상 최대치를 기록했다. 최근 몇년간 AI가 구매 결정에 미치는 영향이 빠르게 커진 데 이어 올해는 상품 검색과 가격 비교를 넘어 구매까지 대행하는 AI 에이전트가 본격적으로 등장했다.로이터는 28일(현지시간) 어도비 애널리틱스의 데이터를 인용, 미국 소비자들이 27일 블랙프라이데이 하루 동안 온라인에서 131억달러(약 17조5000억원)를 지출했다고 보도했다. 이는 당초 전망치인 129억달러를 넘어선 수치다.어도비 애널리틱스는 기업용 데이터 분석 서비스로, 미국 유통",
+   "publishedAt": 1795911582000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 29.9,
    "hot": false
   },
   {
@@ -1077,7 +1077,7 @@
    "comments": 363,
    "publishedAt": 1795538744000,
    "isAI": true,
-   "score": 29.9,
+   "score": 29.8,
    "hot": false
   },
   {
@@ -1091,7 +1091,7 @@
    "comments": 4,
    "publishedAt": 1795442483000,
    "isAI": false,
-   "score": 29.3,
+   "score": 29.2,
    "hot": false
   },
   {
@@ -1105,7 +1105,7 @@
    "comments": 271,
    "publishedAt": 1795639080000,
    "isAI": false,
-   "score": 29.2,
+   "score": 29,
    "hot": false
   },
   {
@@ -1119,7 +1119,7 @@
    "comments": 97,
    "publishedAt": 1795554142000,
    "isAI": true,
-   "score": 29.1,
+   "score": 29,
    "hot": false
   },
   {
@@ -1133,7 +1133,7 @@
    "comments": 805,
    "publishedAt": 1795526627000,
    "isAI": true,
-   "score": 29.1,
+   "score": 29,
    "hot": false
   },
   {
@@ -1147,7 +1147,7 @@
    "comments": 375,
    "publishedAt": 1795613587000,
    "isAI": false,
-   "score": 29,
+   "score": 28.8,
    "hot": false
   },
   {
@@ -1161,7 +1161,7 @@
    "comments": 20,
    "publishedAt": 1795668561000,
    "isAI": true,
-   "score": 28.6,
+   "score": 28.4,
    "hot": false
   },
   {
@@ -1175,7 +1175,7 @@
    "comments": 319,
    "publishedAt": 1795381276000,
    "isAI": true,
-   "score": 28.4,
+   "score": 28.3,
    "hot": false
   },
   {
@@ -1189,7 +1189,7 @@
    "comments": 348,
    "publishedAt": 1795536758000,
    "isAI": true,
-   "score": 28.3,
+   "score": 28.2,
    "hot": false
   },
   {
@@ -1203,7 +1203,7 @@
    "comments": 38,
    "publishedAt": 1795720689000,
    "isAI": false,
-   "score": 28.1,
+   "score": 27.9,
    "hot": false
   },
   {
@@ -1217,7 +1217,7 @@
    "comments": 176,
    "publishedAt": 1795579413000,
    "isAI": true,
-   "score": 27.9,
+   "score": 27.8,
    "hot": false
   },
   {
@@ -1231,7 +1231,7 @@
    "comments": 84,
    "publishedAt": 1795578462000,
    "isAI": true,
-   "score": 27.9,
+   "score": 27.7,
    "hot": false
   },
   {
@@ -1245,7 +1245,7 @@
    "comments": 149,
    "publishedAt": 1795575877000,
    "isAI": false,
-   "score": 27.3,
+   "score": 27.1,
    "hot": false
   },
   {
@@ -1259,7 +1259,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 27.3,
+   "score": 27.1,
    "hot": false
   },
   {
@@ -1273,7 +1273,7 @@
    "comments": 195,
    "publishedAt": 1795606465000,
    "isAI": false,
-   "score": 26.9,
+   "score": 26.8,
    "hot": false
   },
   {
@@ -1283,11 +1283,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 153,
+   "engagement": 154,
    "comments": 34,
    "publishedAt": 1795705206000,
    "isAI": false,
-   "score": 26.8,
+   "score": 26.7,
    "hot": false
   },
   {
@@ -1301,7 +1301,7 @@
    "comments": 150,
    "publishedAt": 1795540245000,
    "isAI": true,
-   "score": 26.8,
+   "score": 26.7,
    "hot": false
   },
   {
@@ -1315,7 +1315,7 @@
    "comments": 188,
    "publishedAt": 1795396431000,
    "isAI": false,
-   "score": 26.8,
+   "score": 26.7,
    "hot": false
   },
   {
@@ -1329,7 +1329,7 @@
    "comments": 351,
    "publishedAt": 1795473149000,
    "isAI": false,
-   "score": 26.5,
+   "score": 26.4,
    "hot": false
   },
   {
@@ -1343,21 +1343,7 @@
    "comments": 626,
    "publishedAt": 1795526371000,
    "isAI": false,
-   "score": 26.4,
-   "hot": false
-  },
-  {
-   "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-   "url": "https://gpu-demo-gallery.pages.dev/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50638503",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 358,
-   "comments": 80,
-   "publishedAt": 1795581108000,
-   "isAI": false,
-   "score": 26.2,
+   "score": 26.3,
    "hot": false
   },
   {
@@ -1375,6 +1361,20 @@
    "hot": false
   },
   {
+   "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+   "url": "https://gpu-demo-gallery.pages.dev/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50638503",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 358,
+   "comments": 80,
+   "publishedAt": 1795581108000,
+   "isAI": false,
+   "score": 26.1,
+   "hot": false
+  },
+  {
    "title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=217900",
    "summary": "세계적인 역사학자 유발 하라리가 AI 발전이 초래할 가장 큰 위협으로 인류가 세상을 이해하는 능력을 잃는 '집단적 치매(Collective dementia)'를 꼽았다. 앞으로 5~20년 사이 금융과 정치, 과학 등 현대 문명을 움직이는 핵심 시스템이 인간의 지적 능력을 넘어서는 수준으로 발전, 인류가 무슨 일이 벌어지는지조차 이해하지 못할 수 있다고 경고했다.하라리는 지난 18일 공개된 '휴머니스트 리뷰 오브 AI' 대담에서 무스타파 술레이먼 마이크로소프트(MS) AI CEO와 인류의 미래를 논의하며 이같이 밝혔다. 두 사람은 지",
@@ -1385,7 +1385,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 26.2,
+   "score": 26,
    "hot": false
   },
   {
@@ -1399,7 +1399,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 26.1,
+   "score": 25.9,
    "hot": false
   }
  ]
