@@ -1,21 +1,7 @@
 {
- "updatedAt": 1796135871502,
+ "updatedAt": 1796139516124,
  "week": "2026-W49",
  "items": [
-  {
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "url": "https://cirg.org/statements/1/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50707834",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 735,
-   "comments": 378,
-   "publishedAt": 1796079332000,
-   "isAI": true,
-   "score": 60.4,
-   "hot": true
-  },
   {
    "title": "Hetzner Inference API",
    "url": "https://www.hetzner.com/ai/inference-api/",
@@ -23,9 +9,23 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 342,
-   "comments": 119,
+   "engagement": 393,
+   "comments": 136,
    "publishedAt": 1796115107000,
+   "isAI": true,
+   "score": 60.6,
+   "hot": true
+  },
+  {
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50707834",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 746,
+   "comments": 391,
+   "publishedAt": 1796079332000,
    "isAI": true,
    "score": 60,
    "hot": true
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1081,
-   "comments": 366,
+   "engagement": 1084,
+   "comments": 369,
    "publishedAt": 1796040568000,
    "isAI": true,
-   "score": 57.4,
+   "score": 56.9,
    "hot": false
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 533,
-   "comments": 203,
+   "engagement": 547,
+   "comments": 208,
    "publishedAt": 1796068081000,
    "isAI": true,
-   "score": 56.1,
+   "score": 55.8,
    "hot": true
   },
   {
@@ -65,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 151,
-   "comments": 96,
+   "engagement": 177,
+   "comments": 123,
    "publishedAt": 1796127180000,
    "isAI": true,
-   "score": 54.6,
+   "score": 55.4,
    "hot": true
   },
   {
@@ -79,11 +79,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 553,
-   "comments": 761,
+   "engagement": 554,
+   "comments": 762,
    "publishedAt": 1796053296000,
    "isAI": true,
-   "score": 54.2,
+   "score": 53.7,
    "hot": true
   },
   {
@@ -93,11 +93,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 516,
-   "comments": 175,
+   "engagement": 517,
+   "comments": 178,
    "publishedAt": 1796043619000,
    "isAI": true,
-   "score": 52.4,
+   "score": 51.9,
    "hot": false
   },
   {
@@ -107,12 +107,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 375,
-   "comments": 63,
+   "engagement": 398,
+   "comments": 66,
    "publishedAt": 1796057117000,
    "isAI": true,
    "score": 51.8,
    "hot": true
+  },
+  {
+   "title": "Show HN: A GUI for polishing the text your coding agent writes",
+   "url": "https://draftmux.raine.dev/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50713581",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 115,
+   "comments": 40,
+   "publishedAt": 1796124590000,
+   "isAI": true,
+   "score": 51.1,
+   "hot": false
   },
   {
    "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
@@ -121,8 +135,8 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 222,
-   "comments": 87,
+   "engagement": 236,
+   "comments": 88,
    "publishedAt": 1796077639000,
    "isAI": true,
    "score": 50.5,
@@ -135,12 +149,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 907,
-   "comments": 449,
+   "engagement": 909,
+   "comments": 451,
    "publishedAt": 1796041487000,
    "isAI": false,
-   "score": 50.1,
+   "score": 49.7,
    "hot": false
+  },
+  {
+   "title": "Show GN: 순수 Swift HTML5·Readability 패키지 OozooHTML과 웹 리더에서 분리한 Swift 패키지 3종",
+   "url": "https://news.hada.io/topic?id=38195&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "웹에서 본 글을 아이폰에서 오프라인 Markdown으로 읽고 싶어 12일간 iOS·macOS 앱 Ribbonpage(https://oozoofrog.dev/ribbonpage/support/ko/)를 만들었습니다. 기획과 디자인을 맡고 구현은 AI 코딩 에이전트와 함께 진행했으며, 앱 안의 추출·파싱·리더 모듈을 도메인별 SwiftPM 공개 저장소 3종으로 분리해 공개합니다. 공개 저장소 3종과 기술적 특징 OozooHTML (https://github.com/oozoofrog/OozooHTML): WebKit·libxml2·JS ",
+   "publishedAt": 1796135398000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.4,
+   "hot": true
   },
   {
    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
@@ -149,11 +177,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 249,
-   "comments": 193,
+   "engagement": 254,
+   "comments": 195,
    "publishedAt": 1796062305000,
    "isAI": true,
-   "score": 49.4,
+   "score": 49,
+   "hot": true
+  },
+  {
+   "title": "Bob의 회사",
+   "url": "https://news.hada.io/topic?id=38194&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "자동차 분야 틈새 소프트웨어 회사를 운영하는 Bob이라는 가상의 사례 에서, 경영자는 Claude와 Codex에 몰입한 뒤 엔지니어 16명 중 3명만 남기고 해고함 Bob은 주말에 에이전트에 요구사항을 말로 전달하고, 남은 엔지니어들은 월요일마다 쏟아지는 저품질 PR을 검토 함 모델이 과거 수년에 걸쳐 알아내야 했던 지식을 이미 대부분 알고 있어, 인력을 대체하려는 도구가 동시에 회사 자체를 대체할 경쟁자의 진입 도 쉽게 만듦 남은 엔지니어 3명도 이러한 위협을 알고 있으며, 의욕이 낮아 회사를 떠날 가능성 이 있음 회사가 더 작고",
+   "publishedAt": 1796131959000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 48.9,
    "hot": true
   },
   {
@@ -167,7 +209,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49,
+   "score": 48.4,
    "hot": true
   },
   {
@@ -181,7 +223,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.4,
+   "score": 47.9,
+   "hot": true
+  },
+  {
+   "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+   "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50714812",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 165,
+   "comments": 66,
+   "publishedAt": 1796132175000,
+   "isAI": false,
+   "score": 47.8,
    "hot": true
   },
   {
@@ -195,7 +251,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48,
+   "score": 47.5,
    "hot": true
   },
   {
@@ -209,7 +265,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.4,
    "hot": true
   },
   {
@@ -219,11 +275,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 254,
-   "comments": 262,
+   "engagement": 256,
+   "comments": 268,
    "publishedAt": 1796043400000,
    "isAI": true,
-   "score": 47.1,
+   "score": 46.8,
    "hot": false
   },
   {
@@ -233,11 +289,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 692,
+   "engagement": 693,
    "comments": 226,
    "publishedAt": 1796030921000,
    "isAI": false,
-   "score": 46.9,
+   "score": 46.5,
+   "hot": false
+  },
+  {
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50693649",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 526,
+   "comments": 199,
+   "publishedAt": 1795995577000,
+   "isAI": true,
+   "score": 46.4,
    "hot": false
   },
   {
@@ -251,22 +321,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.9,
+   "score": 46.4,
    "hot": true
-  },
-  {
-   "title": "Claude and I found a dwarf planet candidate",
-   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50693649",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 524,
-   "comments": 199,
-   "publishedAt": 1795995577000,
-   "isAI": true,
-   "score": 46.8,
-   "hot": false
   },
   {
    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
@@ -276,10 +332,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 644,
-   "comments": 609,
+   "comments": 612,
    "publishedAt": 1795982042000,
    "isAI": true,
-   "score": 46.7,
+   "score": 46.3,
    "hot": false
   },
   {
@@ -289,11 +345,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 322,
-   "comments": 141,
+   "engagement": 332,
+   "comments": 143,
    "publishedAt": 1796073964000,
    "isAI": false,
-   "score": 46.3,
+   "score": 46.1,
    "hot": true
   },
   {
@@ -303,11 +359,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 291,
-   "comments": 152,
+   "engagement": 294,
+   "comments": 155,
    "publishedAt": 1796079642000,
    "isAI": false,
-   "score": 46.2,
+   "score": 45.8,
    "hot": true
   },
   {
@@ -321,7 +377,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.9,
+   "score": 45.4,
    "hot": true
   },
   {
@@ -331,11 +387,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 198,
+   "engagement": 200,
    "comments": 28,
    "publishedAt": 1796042517000,
    "isAI": true,
-   "score": 45.2,
+   "score": 44.9,
    "hot": false
   },
   {
@@ -349,7 +405,7 @@
    "comments": 449,
    "publishedAt": 1795993347000,
    "isAI": false,
-   "score": 45.1,
+   "score": 44.7,
    "hot": false
   },
   {
@@ -359,11 +415,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 397,
+   "engagement": 399,
    "comments": 46,
    "publishedAt": 1796044532000,
    "isAI": false,
-   "score": 44.4,
+   "score": 44,
    "hot": false
   },
   {
@@ -373,11 +429,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 595,
+   "engagement": 596,
    "comments": 373,
    "publishedAt": 1795960867000,
    "isAI": true,
-   "score": 44.1,
+   "score": 43.8,
    "hot": false
   },
   {
@@ -391,21 +447,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44,
-   "hot": false
-  },
-  {
-   "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
-   "url": "https://news.hada.io/topic?id=38169&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "응용 AI 엔지니어 채용에서는 실제 사용자 문제를 풀고, 서비스 규모에 맞게 시스템을 설계하는 능력 을 중요하게 봄. 기존 소프트웨어 개발 경험도 여기에 활용할 수 있음 포트폴리오는 실제 사용자가 있는 문제 하나를 깊게 파고들어 만들 것. 작은 프로젝트라도 직접 써 본 사람의 피드백을 받아 개선한 과정이 있으면 설계 판단을 보여줄 수 있음 이력서에는 내가 맡은 일과 그 결과 를 구체적으로 적음. 어떤 데이터와 지표로 평가했고, 내가 바꾼 부분이 결과를 얼마나 개선했는지 드러내는 게 중요함 영상에서 소개한 OpenAI 채용 사 …",
-   "publishedAt": 1796091001000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 43.9,
+   "score": 43.5,
    "hot": false
   },
   {
@@ -419,9 +461,23 @@
    "comments": 321,
    "publishedAt": 1795949191000,
    "isAI": true,
-   "score": 43.7,
+   "score": 43.4,
    "hot": false,
    "lastWeekRank": 2
+  },
+  {
+   "title": "Post-quantum cryptography is still safe",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50709585",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 187,
+   "comments": 34,
+   "publishedAt": 1796088871000,
+   "isAI": false,
+   "score": 43.2,
+   "hot": true
   },
   {
    "title": "Netomi unlocks the agentic web for the enterprise",
@@ -434,22 +490,8 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 42.9,
+   "score": 42.5,
    "hot": false
-  },
-  {
-   "title": "Post-quantum cryptography is still safe",
-   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50709585",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 169,
-   "comments": 32,
-   "publishedAt": 1796088871000,
-   "isAI": false,
-   "score": 42.8,
-   "hot": true
   },
   {
    "title": "How agents are reshaping software engineering",
@@ -462,7 +504,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 42.6,
+   "score": 42.2,
    "hot": false
   },
   {
@@ -476,7 +518,7 @@
    "comments": 202,
    "publishedAt": 1795988762000,
    "isAI": true,
-   "score": 42.3,
+   "score": 41.9,
    "hot": false
   },
   {
@@ -490,7 +532,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 41.8,
+   "score": 41.4,
    "hot": false
   },
   {
@@ -504,7 +546,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.7,
    "hot": true
   },
   {
@@ -514,11 +556,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 179,
-   "comments": 85,
+   "engagement": 183,
+   "comments": 87,
    "publishedAt": 1796066294000,
    "isAI": false,
-   "score": 40.7,
+   "score": 40.5,
    "hot": true
   },
   {
@@ -532,7 +574,7 @@
    "comments": 7,
    "publishedAt": 1796067615000,
    "isAI": false,
-   "score": 40.5,
+   "score": 40.1,
    "hot": true
   },
   {
@@ -546,7 +588,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.3,
+   "score": 39.9,
    "hot": true
   },
   {
@@ -560,7 +602,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 40.1,
+   "score": 39.8,
+   "hot": false
+  },
+  {
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+   "publishedAt": 1796137822000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 39.8,
    "hot": false
   },
   {
@@ -574,21 +630,7 @@
    "comments": 243,
    "publishedAt": 1795995108000,
    "isAI": false,
-   "score": 39.9,
-   "hot": false
-  },
-  {
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-   "publishedAt": 1796133600000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 39.7,
+   "score": 39.5,
    "hot": false
   },
   {
@@ -602,7 +644,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 39.7,
+   "score": 39.3,
    "hot": false
   },
   {
@@ -616,7 +658,7 @@
    "comments": 398,
    "publishedAt": 1795862260000,
    "isAI": true,
-   "score": 39.4,
+   "score": 39.2,
    "hot": false,
    "lastWeekRank": 1
   },
@@ -631,7 +673,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.4,
+   "score": 38.9,
    "hot": true
   },
   {
@@ -645,7 +687,7 @@
    "comments": 2,
    "publishedAt": 1796067484000,
    "isAI": false,
-   "score": 39,
+   "score": 38.6,
    "hot": false
   },
   {
@@ -659,7 +701,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.4,
+   "score": 38,
    "hot": true
   },
   {
@@ -673,7 +715,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.4,
+   "score": 38,
    "hot": true
   },
   {
@@ -684,10 +726,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 327,
-   "comments": 185,
+   "comments": 186,
    "publishedAt": 1795995379000,
    "isAI": false,
-   "score": 38.1,
+   "score": 37.8,
    "hot": false
   },
   {
@@ -701,21 +743,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38,
-   "hot": true
-  },
-  {
-   "title": "usb2shell: USB 연결만으로 Linux에서 root 권한 획득",
-   "url": "https://news.hada.io/topic?id=38179&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "CVE-2026-98232 취약점은 Linux에서 조작된 USB 저장장치를 연결하면, 로그인이나 마운트 없이 자동 장치 인식 과정에서 root 권한으로 코드를 실행할 수 있음 패치하지 않은 Linux 6.5 이상 에서 USB 대용량 저장장치 지원이 활성화되어 있고, 공격자가 USB 포트에 잠시 물리적으로 접근할 수 있으면 노출되며, 사용자 조작이나 마운트는 필요 없음 공격 장치는 커널 스택 최대 64바이트 유출 과 스택 1바이트 덮어쓰기 가 가능하며, 실제 USB 포트와 기본 Debian 커널을 사용한 실증에서 KASLR이 켜진 상",
-   "publishedAt": 1796099570000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37.8,
+   "score": 37.7,
    "hot": true
   },
   {
@@ -729,8 +757,22 @@
    "comments": 246,
    "publishedAt": 1796000007000,
    "isAI": false,
-   "score": 37.7,
+   "score": 37.4,
    "hot": false
+  },
+  {
+   "title": "usb2shell: USB 연결만으로 Linux에서 root 권한 획득",
+   "url": "https://news.hada.io/topic?id=38179&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "CVE-2026-98232 취약점은 Linux에서 조작된 USB 저장장치를 연결하면, 로그인이나 마운트 없이 자동 장치 인식 과정에서 root 권한으로 코드를 실행할 수 있음 패치하지 않은 Linux 6.5 이상 에서 USB 대용량 저장장치 지원이 활성화되어 있고, 공격자가 USB 포트에 잠시 물리적으로 접근할 수 있으면 노출되며, 사용자 조작이나 마운트는 필요 없음 공격 장치는 커널 스택 최대 64바이트 유출 과 스택 1바이트 덮어쓰기 가 가능하며, 실제 USB 포트와 기본 Debian 커널을 사용한 실증에서 KASLR이 켜진 상",
+   "publishedAt": 1796099570000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 37.4,
+   "hot": true
   },
   {
    "title": "Show GN: HimitsuObfuscator - LLVM 17 기반의 GPL 제약 없는 화이트리스트 방식 C/C++ 난독화 도구",
@@ -743,7 +785,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.7,
+   "score": 37.3,
    "hot": true
   },
   {
@@ -757,7 +799,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 37.5,
+   "score": 37.1,
    "hot": false
   },
   {
@@ -771,7 +813,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 37.3,
+   "score": 36.9,
    "hot": false
   },
   {
@@ -785,7 +827,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37,
+   "score": 36.7,
    "hot": false
   },
   {
@@ -799,7 +841,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37,
+   "score": 36.7,
    "hot": false
   },
   {
@@ -813,35 +855,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36.9,
-   "hot": false
-  },
-  {
-   "title": "Show GN: 데이북스 - 읽은 날 달력에 스탬프를 찍는 독서 습관 앱",
-   "url": "https://news.hada.io/topic?id=38170&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "책 속 문장과 생각을 노션에 적어 두고 있었는데 꾸준히 하기엔 번거로웠어요. 써 본 독서 앱들은 \"다 읽었나\"를 기록하는 쪽이라, 하루 한 쪽만 읽은 날은 기록할 곳이 마땅치 않았고요. 그래서 \"오늘 조금이라도 읽었나\"만 남기는 앱을 직접 만들었습니다. iOS·Android로 낸 1인 개발 앱이에요. 이렇게 씁니다 책을 읽은 날 달력에 스탬프를 찍습니다. 몇 쪽까지 읽었는지는 10초면 적어요. 연속으로 읽은 날, 최고 기록, 하루하루 칸이 채워지는 독서 잔디를 보여 줍니다. 독서 알림을 켜면 스탬프를 안 찍은 날 저녁에만 마스코트 ",
-   "publishedAt": 1796091356000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 36.9,
-   "hot": false
-  },
-  {
-   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50689389",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 371,
-   "comments": 103,
-   "publishedAt": 1795969467000,
-   "isAI": false,
-   "score": 36.8,
+   "score": 36.6,
    "hot": false
   },
   {
@@ -851,11 +865,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 113,
+   "engagement": 114,
    "comments": 25,
    "publishedAt": 1796062085000,
    "isAI": false,
-   "score": 36.7,
+   "score": 36.5,
+   "hot": false
+  },
+  {
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50689389",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 372,
+   "comments": 104,
+   "publishedAt": 1795969467000,
+   "isAI": false,
+   "score": 36.5,
    "hot": false
   },
   {
@@ -869,7 +897,7 @@
    "comments": 159,
    "publishedAt": 1795976891000,
    "isAI": false,
-   "score": 36.7,
+   "score": 36.4,
    "hot": false
   },
   {
@@ -883,8 +911,23 @@
    "comments": 171,
    "publishedAt": 1795973169000,
    "isAI": false,
-   "score": 36,
+   "score": 35.7,
    "hot": false
+  },
+  {
+   "title": "Michael Nielsen took down his book on neural nets",
+   "url": "https://neuralnetworksanddeeplearning.com/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50670757",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 683,
+   "comments": 548,
+   "publishedAt": 1795807861000,
+   "isAI": true,
+   "score": 34.5,
+   "hot": false,
+   "lastWeekRank": 8
   },
   {
    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
@@ -897,23 +940,8 @@
    "comments": 84,
    "publishedAt": 1795972322000,
    "isAI": false,
-   "score": 34.7,
+   "score": 34.4,
    "hot": false
-  },
-  {
-   "title": "Michael Nielsen took down his book on neural nets",
-   "url": "https://neuralnetworksanddeeplearning.com/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50670757",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 683,
-   "comments": 547,
-   "publishedAt": 1795807861000,
-   "isAI": true,
-   "score": 34.6,
-   "hot": false,
-   "lastWeekRank": 8
   },
   {
    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
@@ -926,21 +954,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 34.6,
-   "hot": false
-  },
-  {
-   "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-   "url": "https://github.com/0xSufi/fieldforge",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50698780",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 102,
-   "comments": 18,
-   "publishedAt": 1796040344000,
-   "isAI": false,
-   "score": 34,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -954,7 +968,7 @@
    "comments": 99,
    "publishedAt": 1795867024000,
    "isAI": true,
-   "score": 34,
+   "score": 33.8,
    "hot": false,
    "lastWeekRank": 3
   },
@@ -969,9 +983,23 @@
    "comments": 556,
    "publishedAt": 1795729665000,
    "isAI": true,
-   "score": 33.9,
+   "score": 33.8,
    "hot": false,
    "lastWeekRank": 18
+  },
+  {
+   "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+   "url": "https://github.com/0xSufi/fieldforge",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50698780",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 102,
+   "comments": 18,
+   "publishedAt": 1796040344000,
+   "isAI": false,
+   "score": 33.7,
+   "hot": false
   },
   {
    "title": "Claude sabotaging ML research tasks?",
@@ -984,7 +1012,7 @@
    "comments": 344,
    "publishedAt": 1795768088000,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.7,
    "hot": false,
    "lastWeekRank": 12
   },
@@ -999,7 +1027,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -1013,7 +1041,7 @@
    "comments": 299,
    "publishedAt": 1795761874000,
    "isAI": true,
-   "score": 33.1,
+   "score": 33,
    "hot": false,
    "lastWeekRank": 16
   },
@@ -1028,21 +1056,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 33.1,
-   "hot": false
-  },
-  {
-   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-   "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-   "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, an",
-   "publishedAt": 1796125721000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33,
+   "score": 32.8,
    "hot": false
   },
   {
@@ -1056,9 +1070,23 @@
    "comments": 366,
    "publishedAt": 1795808545000,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.7,
    "hot": false,
    "lastWeekRank": 11
+  },
+  {
+   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+   "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+   "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, an",
+   "publishedAt": 1796125721000,
+   "source": "The Verge",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.6,
+   "hot": false
   },
   {
    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
@@ -1071,7 +1099,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -1085,7 +1113,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -1099,7 +1127,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.7,
    "hot": false
   },
   {
@@ -1113,7 +1141,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32,
+   "score": 31.7,
    "hot": false
   },
   {
@@ -1127,7 +1155,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32,
+   "score": 31.7,
    "hot": false
   },
   {
@@ -1141,21 +1169,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.9,
-   "hot": false
-  },
-  {
-   "title": "사카나 AI CEO \"파운데이션 모델, 사상 가장 빠른 가치 하락 자산\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217994",
-   "summary": "데이비드 하 사카나 AI CEO가 파운데이션 모델을 인류 역사상 가장 빠르게 가치가 하락하는 자산 중 하나로 꼽았다. AI가 연구와 모델 개발에 직접 참여하면서 학습 비용을 크게 낮출 수 있게 됐으며, 이는 막대한 자본을 투입하는 기존 AI 기업들의 투자 수익성에도 영향을 미칠 수 있다는 분석이다.하 CEO는 30일(현지시간) CNBC와의 인터뷰에서 \"파운데이션 모델은 인류 역사상 가장 빠르게 가치가 하락하는 자산 중 하나라고 생각한다\"라며 \"이제는 이런 모델을 처음부터 학습하는 것도 현실적으로 가능한 시점에 이르렀다\"라고 말했다.",
-   "publishedAt": 1796113800000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.9,
+   "score": 31.6,
    "hot": false
   },
   {
@@ -1169,7 +1183,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.5,
    "hot": false
   },
   {
@@ -1183,7 +1197,21 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.5,
+   "hot": false
+  },
+  {
+   "title": "사카나 AI CEO \"파운데이션 모델, 사상 가장 빠른 가치 하락 자산\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217994",
+   "summary": "데이비드 하 사카나 AI CEO가 파운데이션 모델을 인류 역사상 가장 빠르게 가치가 하락하는 자산 중 하나로 꼽았다. AI가 연구와 모델 개발에 직접 참여하면서 학습 비용을 크게 낮출 수 있게 됐으며, 이는 막대한 자본을 투입하는 기존 AI 기업들의 투자 수익성에도 영향을 미칠 수 있다는 분석이다.하 CEO는 30일(현지시간) CNBC와의 인터뷰에서 \"파운데이션 모델은 인류 역사상 가장 빠르게 가치가 하락하는 자산 중 하나라고 생각한다\"라며 \"이제는 이런 모델을 처음부터 학습하는 것도 현실적으로 가능한 시점에 이르렀다\"라고 말했다.",
+   "publishedAt": 1796113800000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31.5,
    "hot": false
   },
   {
@@ -1197,7 +1225,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.5,
    "hot": false
   },
   {
@@ -1211,7 +1239,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.5,
    "hot": false
   },
   {
@@ -1225,7 +1253,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.5,
    "hot": false
   },
   {
@@ -1239,7 +1267,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1253,63 +1281,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.7,
-   "hot": false
-  },
-  {
-   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-   "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-   "publishedAt": 1796051153000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 31.6,
-   "hot": false
-  },
-  {
-   "title": "광주 자율주행 실증 시작…보행자 원본 영상 AI 학습 가능, 5년 지나면 파기",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218000",
-   "summary": "광주 도심에서 자율주행차 실증 운행이 시작됐다. 올해 6월부터 자율주행차 임시운행허가를 받은 기업은 보행자의 얼굴 등 개인정보가 담긴 원본 영상을 자율주행 AI 개발에 활용할 수 있지만, 해당 영상은 수집한 날부터 5년이 지나면 파기해야 한다.국토교통부와 전남광주통합특별시는 지난달 30일 광주 자율주행 실증도시의 1호 차량을 실제 도로에 투입했다. 초기에는 시험운전자가 운전석에 탑승하며 연말까지 실증차량 120대를 투입할 계획이다.현대자동차와 오토노머스에이투지(A2Z), 라이드플럭스가 참여하는 이 사업은 카메라와 각종 센서를 통해",
-   "publishedAt": 1796111537000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.6,
-   "hot": false
-  },
-  {
-   "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217998",
-   "summary": "크래프톤(대표 김창한)이 그동안 빌려 쓰던 AI 연산자원을 직접 사들여 운영에 나선다. 자체 GPU 확보와 함께 향후 AI 데이터센터(AIDC) 구축 및 운영을 전담할 자회사 설립 등에 총 5270억원을 투입한다.크래프톤은 1일 이사회를 열고 AI 신사업 확장을 위한 계획을 확정하고 GPU 확보에 2770억원, AIDC 전담 자회사 설립에 2500억원을 투자하기로 했다고 밝혔다. 이번 투자 금액은 크래프톤의 2025년 말 연결 기준 자산총액(9조4336억원)의 5.59%에 해당한다. GPU 취득이 2.94%, 자회사 출자가 2.65",
-   "publishedAt": 1796110679000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.6,
-   "hot": false
-  },
-  {
-   "title": "'슬로파간다', 옥스퍼드 올해의 단어 선정...\"AI로 만든 저품질 선전물\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217999",
-   "summary": "AI로 만든 저품질 선전물을 뜻하는 '슬로파간다(Slopaganda)'가 옥스퍼드 사전의 올해의 단어로 선정됐다. AI로 대량 생산한 콘텐츠가 조회수와 광고 수익을 올리는 데 그치지 않고, 사람들의 감정을 자극하고 여론에 영향을 미치는 수단으로 활용되는 현실을 반영했다.옥스퍼드대 출판부(OUP)는 1일(현지시간) AI가 생성한 저품질 콘텐츠를 뜻하는 '슬롭(slop)'과 선전을 뜻하는 '프로파간다(propaganda)'를 합친 슬로파간다를 2026년 올해의 단어로 선정했다고 발표했다.지난해 학술 논문에서 현재의 의미로 사용되기 시작",
-   "publishedAt": 1796110514000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.6,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1323,23 +1295,9 @@
    "comments": 132,
    "publishedAt": 1795914872000,
    "isAI": false,
-   "score": 31.5,
+   "score": 31.3,
    "hot": false,
    "lastWeekRank": 15
-  },
-  {
-   "title": "LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217992",
-   "summary": "LG전자가 로봇사업 진출 후 처음으로 두 발로 선 휴머노이드 로봇을 공개한다.LG전자(대표 류재철)는 내년 1월 CES 2027 개막에 앞서 개최하는 글로벌 프레스 콘퍼런스 'LG 월드 프리미어' 초청장에서 이족보행 기반 휴머노이드 로봇 'LG 클로이드(CLOiD)'의 새 모습을 선보였다.지난 1월 CES 2026에서 바퀴형 하체를 가진 홈 로봇으로 등장했던 '클로이드'가 두 다리를 가진 휴머노이드로 재탄생한 것이다. 회사 측은 \"고객의 일상 공간으로 성큼 걸어 들어오는 클로이드를 통해 일상에 자연스럽게 자리하는 피지컬 AI 비전을",
-   "publishedAt": 1796109554000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.5,
-   "hot": false
   },
   {
    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
@@ -1352,9 +1310,65 @@
    "comments": 172,
    "publishedAt": 1795835960000,
    "isAI": false,
-   "score": 31.4,
+   "score": 31.3,
    "hot": false,
    "lastWeekRank": 13
+  },
+  {
+   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+   "publishedAt": 1796051153000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 31.3,
+   "hot": false
+  },
+  {
+   "title": "광주 자율주행 실증 시작…보행자 원본 영상 AI 학습 가능, 5년 지나면 파기",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218000",
+   "summary": "광주 도심에서 자율주행차 실증 운행이 시작됐다. 올해 6월부터 자율주행차 임시운행허가를 받은 기업은 보행자의 얼굴 등 개인정보가 담긴 원본 영상을 자율주행 AI 개발에 활용할 수 있지만, 해당 영상은 수집한 날부터 5년이 지나면 파기해야 한다.국토교통부와 전남광주통합특별시는 지난달 30일 광주 자율주행 실증도시의 1호 차량을 실제 도로에 투입했다. 초기에는 시험운전자가 운전석에 탑승하며 연말까지 실증차량 120대를 투입할 계획이다.현대자동차와 오토노머스에이투지(A2Z), 라이드플럭스가 참여하는 이 사업은 카메라와 각종 센서를 통해",
+   "publishedAt": 1796111537000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31.3,
+   "hot": false
+  },
+  {
+   "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217998",
+   "summary": "크래프톤(대표 김창한)이 그동안 빌려 쓰던 AI 연산자원을 직접 사들여 운영에 나선다. 자체 GPU 확보와 함께 향후 AI 데이터센터(AIDC) 구축 및 운영을 전담할 자회사 설립 등에 총 5270억원을 투입한다.크래프톤은 1일 이사회를 열고 AI 신사업 확장을 위한 계획을 확정하고 GPU 확보에 2770억원, AIDC 전담 자회사 설립에 2500억원을 투자하기로 했다고 밝혔다. 이번 투자 금액은 크래프톤의 2025년 말 연결 기준 자산총액(9조4336억원)의 5.59%에 해당한다. GPU 취득이 2.94%, 자회사 출자가 2.65",
+   "publishedAt": 1796110679000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31.2,
+   "hot": false
+  },
+  {
+   "title": "'슬로파간다', 옥스퍼드 올해의 단어 선정...\"AI로 만든 저품질 선전물\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217999",
+   "summary": "AI로 만든 저품질 선전물을 뜻하는 '슬로파간다(Slopaganda)'가 옥스퍼드 사전의 올해의 단어로 선정됐다. AI로 대량 생산한 콘텐츠가 조회수와 광고 수익을 올리는 데 그치지 않고, 사람들의 감정을 자극하고 여론에 영향을 미치는 수단으로 활용되는 현실을 반영했다.옥스퍼드대 출판부(OUP)는 1일(현지시간) AI가 생성한 저품질 콘텐츠를 뜻하는 '슬롭(slop)'과 선전을 뜻하는 '프로파간다(propaganda)'를 합친 슬로파간다를 2026년 올해의 단어로 선정했다고 발표했다.지난해 학술 논문에서 현재의 의미로 사용되기 시작",
+   "publishedAt": 1796110514000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31.2,
+   "hot": false
   },
   {
    "title": "This startup uses AI to predict building and bridge collapses from space",
@@ -1367,7 +1381,21 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.4,
+   "score": 31.1,
+   "hot": false
+  },
+  {
+   "title": "LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217992",
+   "summary": "LG전자가 로봇사업 진출 후 처음으로 두 발로 선 휴머노이드 로봇을 공개한다.LG전자(대표 류재철)는 내년 1월 CES 2027 개막에 앞서 개최하는 글로벌 프레스 콘퍼런스 'LG 월드 프리미어' 초청장에서 이족보행 기반 휴머노이드 로봇 'LG 클로이드(CLOiD)'의 새 모습을 선보였다.지난 1월 CES 2026에서 바퀴형 하체를 가진 홈 로봇으로 등장했던 '클로이드'가 두 다리를 가진 휴머노이드로 재탄생한 것이다. 회사 측은 \"고객의 일상 공간으로 성큼 걸어 들어오는 클로이드를 통해 일상에 자연스럽게 자리하는 피지컬 AI 비전을",
+   "publishedAt": 1796109554000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31.1,
    "hot": false
   },
   {
@@ -1381,35 +1409,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.2,
-   "hot": false
-  },
-  {
-   "title": "영국 총리 \"AI 발전, 인간 통제 능력 앞지를 수도\"...국제 공동 대응 추진",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217990",
-   "summary": "최첨단 AI의 발전 속도에 대한 AI 업계의 경고가 정부 차원의 국제 공동 대응 논의로 이어지고 있다. 영국 정부가 AI의 재귀적 자기개선(RSI) 가능성을 주요 위험 요인으로 지목하고, 인간의 통제권을 유지하기 위한 국제 안전 기준 마련에 나섰다.로이터에 따르면, 앤디 버넘 영국 총리는 30일(현지시간) 의회 위원회에 출석, AI의 발전 속도가 인간의 감독 및 통제 능력을 앞지를 수 있다며 국제적인 대응을 촉구했다.버넘 총리는 전날 영국 AI 보안연구소(UK AISI)로부터 받은 서한을 근거로 주요 AI 기업들이 이미 차세대 모델",
-   "publishedAt": 1796106182000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.2,
-   "hot": false
-  },
-  {
-   "title": "아르토에이아이, 산업용 온디바이스 '음성 AI'로 시드 투자 유치",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217973",
-   "summary": "음성 AI 전문 아르토에이아이(대표 김정호)는 매쉬업벤처스로부터 시드 투자를 유치했다고 1일 밝혔다. 투자 금액은 비공개이다.아르토에이아이가 개발하는 음성 대화 에이전트는 소음이 크고 폐쇄망으로 운영되는 항공·방산 유지·보수·정비(MRO) 등 산업현장에 맞춰 설계됐다. 화자 분리와 전문 용어 학습을 적용한 자체 음성인식 모델로 90~110데시벨(dB) 환경에서도 90% 이상의 인식 정확도를 기록했으며, 모든 과정을 기기 내에서 처리한다. 90~110dB는 장시간 노출시 청력손상이 우려되는 수치이다.정비사가 음성으로 질문하면 태블릿",
-   "publishedAt": 1796104126000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31,
+   "score": 30.9,
    "hot": false
   }
  ]
