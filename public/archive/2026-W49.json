@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796190641010,
+ "updatedAt": 1796194296115,
  "week": "2026-W49",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1236,
-   "comments": 501,
+   "engagement": 1299,
+   "comments": 531,
    "publishedAt": 1796147550000,
    "isAI": false,
-   "score": 60,
+   "score": 59.8,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 457,
-   "comments": 340,
+   "engagement": 460,
+   "comments": 341,
    "publishedAt": 1796139710000,
    "isAI": true,
-   "score": 57.5,
+   "score": 56.9,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 365,
-   "comments": 165,
+   "engagement": 372,
+   "comments": 167,
    "publishedAt": 1796142479000,
    "isAI": true,
-   "score": 56,
+   "score": 55.6,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 537,
-   "comments": 178,
+   "engagement": 541,
+   "comments": 180,
    "publishedAt": 1796115107000,
    "isAI": true,
-   "score": 55,
+   "score": 54.6,
    "hot": true
   },
   {
@@ -65,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 802,
+   "engagement": 803,
    "comments": 436,
    "publishedAt": 1796079332000,
    "isAI": true,
-   "score": 53.1,
+   "score": 52.6,
    "hot": false
   },
   {
@@ -79,12 +79,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 525,
-   "comments": 123,
+   "engagement": 545,
+   "comments": 125,
    "publishedAt": 1796144120000,
    "isAI": false,
-   "score": 52.3,
+   "score": 52.1,
    "hot": true
+  },
+  {
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 114,
+   "comments": 68,
+   "publishedAt": 1796176571000,
+   "isAI": true,
+   "score": 50.6,
+   "hot": false
   },
   {
    "title": "People report Claude sabotages any ML-related projects/tasks",
@@ -97,7 +111,7 @@
    "comments": 373,
    "publishedAt": 1796040568000,
    "isAI": true,
-   "score": 50.5,
+   "score": 50.1,
    "hot": false
   },
   {
@@ -111,8 +125,64 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 50.5,
+   "score": 50,
    "hot": false
+  },
+  {
+   "title": "Voxtral Transcribe 3: 내부 구조 살펴보기",
+   "url": "https://news.hada.io/topic?id=38230&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Mistral에서 2026년 12월 1일에 mistral.ai 에 올린 글임. Voxtral Transcribe 3 와 Voxtral Transcribe Realtime 3 의 구조와 학습 방법을 설명하고 받아쓰기와 화자 구분에서 최고 수준 점수를 낸다고 함. 화자 구분에서는 시간으로 측정하는 기존 지표의 부족한 점을 언급하며 받아쓰기로 측정하는 지표를 사용하자고 하며 받아쓰기 지표에서는 Voxtral Transcribe 3 가 앞선 결과를 낸다고 함. 지원 언어는 53개로 늘었고 유럽연합 공식 언어 22개와 함께 아시아 쪽 언어가",
+   "publishedAt": 1796191686000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.6,
+   "hot": true
+  },
+  {
+   "title": "Show GN: Equalang - 수식·표 레이아웃을 유지하는 PDF 번역과 웹·영상·통화 대조 번역기",
+   "url": "https://news.hada.io/topic?id=38229&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "안녕하세요, 다국어 논문·문서와 기술 영상을 볼 때 원문 맥락과 수식·표가 깨지는 문제를 해결하기 위해 개발한 AI 대조 번역 도구 Equalang(이퀄랭)을 소개합니다. 주요 기능 및 특징: 레이아웃 보존 문서 번역: PDF(2단 논문·도표·캡션 연결 포함), Word, PPT, Excel(수식 참조 시트명 보존), EPUB의 레이아웃과 LaTeX 수식·표를 원래 자리에 유지한 채 번역하며, 원문+번역문 나란히 보기 PDF도 출력합니다. Zotero 7/8 오픈소스 플러그인: 논문 열람 중 클릭 한 번으로 원문 레이아웃을 살린 대",
+   "publishedAt": 1796191647000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.6,
+   "hot": true
+  },
+  {
+   "title": "AI Slop : 리뷰에서 같은 질문이 돌아올 때",
+   "url": "https://news.hada.io/topic?id=38228&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Codex 팀에서 일한 Kiriti의 인터뷰를 보고, 리뷰에서 반복되는 질문을 제품 동작과 테스트로 어떻게 남길지 정리했습니다. 특히 제가 지금 기여하고있는 트레이스라는 제품에 빗대어 생각해보았는데 글을 오랜만에 쓰는것도 있지만 글을 쓸때마다 시대에대한 불안과 기대, 회의감이 공존하는것 같습니다 ㅎㅎ",
+   "publishedAt": 1796190698000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.5,
+   "hot": true
+  },
+  {
+   "title": "Show GN: vibe-check: 내 2026년 Claude Code / Codex 사용패턴 결산을 영수증 한 장으로 뽑아드립니다!",
+   "url": "https://news.hada.io/topic?id=38227&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "사이트의 프롬프트를 붙여 넣으면 에이전트가 내 로컬에 있는 Claude Code와 Codex 사용 기록을 집계해 영수증으로 만들어 줍니다. 영수증에는 지금까지 보낸 프롬프트 개수, 잔디밭, 사용 패턴, '아니'나 욕이 포함된 프롬프트 비율, 칭호 등등이 포함되며, 사이트에서 실제로 제가 올해 사용한 기록으로 만든 예시 영수증을 보실 수 있습니다. 저는 올해 약 2만개의 프롬프트를 보냈고 욕설이 포함된 프롬프트 비율이 6.4%입니다.. 에이전트가 집계한 통계를 정해진 규칙에 맞춰서 Github Pages에서 호스팅되는 정적 영수증 생",
+   "publishedAt": 1796190501000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.4,
+   "hot": true
   },
   {
    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
@@ -121,11 +191,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 217,
+   "engagement": 218,
    "comments": 184,
    "publishedAt": 1796127180000,
    "isAI": true,
-   "score": 49.6,
+   "score": 49.2,
    "hot": true
   },
   {
@@ -135,11 +205,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 588,
+   "engagement": 590,
    "comments": 238,
    "publishedAt": 1796068081000,
    "isAI": true,
-   "score": 49.5,
+   "score": 49.1,
    "hot": false
   },
   {
@@ -149,11 +219,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 201,
-   "comments": 93,
+   "engagement": 203,
+   "comments": 94,
    "publishedAt": 1796124590000,
    "isAI": true,
-   "score": 48.7,
+   "score": 48.3,
    "hot": true
   },
   {
@@ -163,11 +233,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 407,
-   "comments": 173,
+   "engagement": 409,
+   "comments": 174,
    "publishedAt": 1796132175000,
    "isAI": false,
-   "score": 48.6,
+   "score": 48.1,
    "hot": true
   },
   {
@@ -181,7 +251,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.1,
+   "score": 47.6,
    "hot": true
   },
   {
@@ -191,11 +261,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 557,
+   "engagement": 558,
    "comments": 772,
    "publishedAt": 1796053296000,
    "isAI": true,
-   "score": 47.5,
+   "score": 47.1,
    "hot": false
   },
   {
@@ -209,7 +279,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.2,
+   "score": 46.7,
    "hot": true
   },
   {
@@ -223,7 +293,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47,
+   "score": 46.5,
    "hot": true
   },
   {
@@ -237,7 +307,7 @@
    "comments": 76,
    "publishedAt": 1796057117000,
    "isAI": true,
-   "score": 46.3,
+   "score": 46,
    "hot": false
   },
   {
@@ -247,11 +317,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 528,
+   "engagement": 529,
    "comments": 183,
    "publishedAt": 1796043619000,
    "isAI": true,
-   "score": 46.1,
+   "score": 45.8,
    "hot": false
   },
   {
@@ -265,7 +335,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.4,
+   "score": 45,
    "hot": true
   },
   {
@@ -279,7 +349,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.4,
+   "score": 45,
    "hot": true
   },
   {
@@ -293,7 +363,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.4,
+   "score": 44.9,
    "hot": true
   },
   {
@@ -307,7 +377,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45,
+   "score": 44.6,
    "hot": true
   },
   {
@@ -317,40 +387,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 256,
-   "comments": 99,
+   "engagement": 258,
+   "comments": 100,
    "publishedAt": 1796077639000,
    "isAI": true,
-   "score": 44.9,
+   "score": 44.5,
    "hot": false
-  },
-  {
-   "title": "블랙프라이데이 직후, 주력으로 사용하던 Claude 모델 이용이 정지됐다",
-   "url": "https://news.hada.io/topic?id=38201&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "온라인 상점용 AI 고객지원 서비스를 운영하는 Konvo AI 는 배송 문의와 반품이 몰리는 블랙프라이데이 직후 Claude Opus 5.5 이용이 정지됐다 고 밝힘 일주일 전 추론 제공업체가 정책 위반 가능성을 알리며 24시간 내 해명을 요구함. Konvo AI는 의심받은 요청이 에이전트 변경 전후의 답변을 비교하는 회귀 테스트 였다고 밝혔으며, 구체적인 정지 사유는 전달받지 못함 팀은 몇 시간 안에 트래픽과 사용 목적을 설명하고 코드와 로그 제공까지 제안했지만, 일주일 동안 답변을 받지 못한 채 이용이 정지됨 모든 호출에 다른 ",
-   "publishedAt": 1796150381000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 44.5,
-   "hot": true
-  },
-  {
-   "title": "암호화의 종말? ‘AI가 RSA를 깼다’는 소문은 어떻게 퍼졌나",
-   "url": "https://news.hada.io/topic?id=38200&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "AI 기업이 2048비트 RSA를 해독했다는 소문 과 달리, Anthropic이 공개한 결과는 특정 양자내성 암호 제안을 겨냥한 순수 이론적 양자 알고리듬이었음 새 양자 알고리듬은 일부 격자 문제에서 이론적 개선을 보였지만, 현행 ML-KEM과 ML-DSA에 적용하면 기존 공격보다 훨씬 많은 연산 이 필요함 이론 컴퓨터과학자 Scott Aaronson 이 암호학에서 큰 결과가 나올 수 있다고 언급한 뒤, 소셜미디어에서 2048비트 RSA 해독설 이 퍼짐. Aaronson은 당시 구체적인 성과는 확인하지 못했다고 밝혔음 32년 전 S",
-   "publishedAt": 1796150200000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 44.5,
-   "hot": true
   },
   {
    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
@@ -359,25 +401,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 933,
+   "engagement": 935,
    "comments": 463,
    "publishedAt": 1796041487000,
    "isAI": false,
-   "score": 44.2,
-   "hot": false
-  },
-  {
-   "title": "양자내성암호는 여전히 안전하다",
-   "url": "https://news.hada.io/topic?id=38199&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Anthropic이 격자 기반 암호 문제를 푸는 새로운 양자 알고리듬 연구 를 공개했지만, 순수 이론 연구로 현재 배포된 ML-KEM과 ML-DSA의 보안에는 영향을 주지 않음 공격을 단순하게 구현해도 최소 수십억 개의 논리 큐비트 가 필요하며, 이를 실행할 양자컴퓨터는 아직 존재하지 않음 새 공격은 실제 사용 중인 매개변수에서 기존 최선의 고전적 공격보다 훨씬 느리며 , 이론적 속도 향상은 극도로 큰 규모에서만 나타남 이번 결과는 ML-KEM이나 ML-DSA의 근본적 결함 을 보여주지 않으며, 암호 표준은 개선된 공격에도 견디도록",
-   "publishedAt": 1796146698000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 44,
+   "score": 43.8,
    "hot": false
   },
   {
@@ -391,7 +419,7 @@
    "comments": 4,
    "publishedAt": 1796147577000,
    "isAI": false,
-   "score": 43.6,
+   "score": 43.2,
    "hot": true
   },
   {
@@ -405,21 +433,7 @@
    "comments": 210,
    "publishedAt": 1796062305000,
    "isAI": true,
-   "score": 43.5,
-   "hot": false
-  },
-  {
-   "title": "AI is now smarter than me",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50699176",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 266,
-   "comments": 280,
-   "publishedAt": 1796043400000,
-   "isAI": true,
-   "score": 41.7,
+   "score": 43.1,
    "hot": false
   },
   {
@@ -433,7 +447,7 @@
    "comments": 202,
    "publishedAt": 1795995577000,
    "isAI": true,
-   "score": 41.7,
+   "score": 41.4,
    "hot": false
   },
   {
@@ -447,7 +461,21 @@
    "comments": 626,
    "publishedAt": 1795982042000,
    "isAI": true,
-   "score": 41.7,
+   "score": 41.4,
+   "hot": false
+  },
+  {
+   "title": "AI is now smarter than me",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50699176",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 266,
+   "comments": 280,
+   "publishedAt": 1796043400000,
+   "isAI": true,
+   "score": 41.3,
    "hot": false
   },
   {
@@ -457,11 +485,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 700,
+   "engagement": 701,
    "comments": 228,
    "publishedAt": 1796030921000,
    "isAI": false,
-   "score": 41.3,
+   "score": 41,
    "hot": false
   },
   {
@@ -475,7 +503,7 @@
    "comments": 173,
    "publishedAt": 1796073964000,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.7,
    "hot": false
   },
   {
@@ -489,7 +517,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41,
+   "score": 40.5,
    "hot": true
   },
   {
@@ -503,7 +531,7 @@
    "comments": 162,
    "publishedAt": 1796079642000,
    "isAI": false,
-   "score": 40.5,
+   "score": 40.2,
    "hot": false
   },
   {
@@ -517,7 +545,7 @@
    "comments": 456,
    "publishedAt": 1795993347000,
    "isAI": false,
-   "score": 40.2,
+   "score": 39.9,
    "hot": false
   },
   {
@@ -531,7 +559,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.1,
+   "score": 39.7,
    "hot": true
   },
   {
@@ -545,7 +573,7 @@
    "comments": 28,
    "publishedAt": 1796042517000,
    "isAI": true,
-   "score": 39.9,
+   "score": 39.5,
    "hot": false
   },
   {
@@ -559,7 +587,7 @@
    "comments": 373,
    "publishedAt": 1795960867000,
    "isAI": true,
-   "score": 39.7,
+   "score": 39.4,
    "hot": false
   },
   {
@@ -573,35 +601,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.7,
-   "hot": true
-  },
-  {
-   "title": "Show GN: 지역별 용달 요금 – 실제 화물 운송 5년 데이터 기반 요금 통계",
-   "url": "https://news.hada.io/topic?id=38214&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "안녕하세요. 화물운송 플랫폼 센디에서 프론트엔드 개발을 하고 있습니다. 센디에 축적된 실제 화물 운송 데이터를 활용해 지역별·노선별 용달 요금 통계를 확인할 수 있는 페이지를 만들었습니다! 만든 배경 용달 운송은 이동 거리, 차량 종류, 운반 옵션 등에 따라 가격이 달라지기 때문에, 이용 경험이 없는 사람은 어느 정도의 비용이 적정한지 판단하기 어렵습니다. 플랫폼 내부에 축적된 운송 데이터를 집계하고 시각화하면 이러한 정보 비대칭을 조금이나마 해소할 수 있지 않을까 생각했습니다. 확인할 수 있는 데이터 전국 17개 …",
-   "publishedAt": 1796170844000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 39.6,
-   "hot": true
-  },
-  {
-   "title": "Ask GN: Flutter/RN 앱을 iOS 로 처음 내보낼 때 제일 오래 걸린 단계가 뭐였나요?",
-   "url": "https://news.hada.io/topic?id=38213&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "안드로이드는 금방 올렸는데 iOS 로 넘어가면 시간이 확 늘어나는 걸 자주 봅니다. 인증서와 프로비저닝 프로필, 실기기에서만 나는 버그, TestFlight 처리 대기, 스크린샷 규격, 첫 심사 반려 같은 단계들이요. 혼자 개발하시는 분이든 팀이든, 가장 시간을 많이 잡아먹은 단계 하나와 지금은 어떻게 넘기고 계신지 듣고 싶습니다. 맥이 한 대뿐인 팀이나 맥 없이 하시는 분들 얘기도 궁금해요.",
-   "publishedAt": 1796170660000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 39.6,
+   "score": 39.3,
    "hot": true
   },
   {
@@ -615,9 +615,37 @@
    "comments": 321,
    "publishedAt": 1795949191000,
    "isAI": true,
-   "score": 39.4,
+   "score": 39.2,
    "hot": false,
    "lastWeekRank": 2
+  },
+  {
+   "title": "Show GN: 지역별 용달 요금 – 실제 화물 운송 5년 데이터 기반 요금 통계",
+   "url": "https://news.hada.io/topic?id=38214&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "안녕하세요. 화물운송 플랫폼 센디에서 프론트엔드 개발을 하고 있습니다. 센디에 축적된 실제 화물 운송 데이터를 활용해 지역별·노선별 용달 요금 통계를 확인할 수 있는 페이지를 만들었습니다! 만든 배경 용달 운송은 이동 거리, 차량 종류, 운반 옵션 등에 따라 가격이 달라지기 때문에, 이용 경험이 없는 사람은 어느 정도의 비용이 적정한지 판단하기 어렵습니다. 플랫폼 내부에 축적된 운송 데이터를 집계하고 시각화하면 이러한 정보 비대칭을 조금이나마 해소할 수 있지 않을까 생각했습니다. 확인할 수 있는 데이터 전국 17개 …",
+   "publishedAt": 1796170844000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 39.2,
+   "hot": true
+  },
+  {
+   "title": "Ask GN: Flutter/RN 앱을 iOS 로 처음 내보낼 때 제일 오래 걸린 단계가 뭐였나요?",
+   "url": "https://news.hada.io/topic?id=38213&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "안드로이드는 금방 올렸는데 iOS 로 넘어가면 시간이 확 늘어나는 걸 자주 봅니다. 인증서와 프로비저닝 프로필, 실기기에서만 나는 버그, TestFlight 처리 대기, 스크린샷 규격, 첫 심사 반려 같은 단계들이요. 혼자 개발하시는 분이든 팀이든, 가장 시간을 많이 잡아먹은 단계 하나와 지금은 어떻게 넘기고 계신지 듣고 싶습니다. 맥이 한 대뿐인 팀이나 맥 없이 하시는 분들 얘기도 궁금해요.",
+   "publishedAt": 1796170660000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 39.2,
+   "hot": true
   },
   {
    "title": "Post-quantum cryptography is still safe",
@@ -626,11 +654,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 231,
+   "engagement": 232,
    "comments": 41,
    "publishedAt": 1796088871000,
    "isAI": false,
-   "score": 39.3,
+   "score": 39,
    "hot": false
   },
   {
@@ -644,7 +672,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.3,
+   "score": 38.9,
    "hot": true
   },
   {
@@ -658,7 +686,7 @@
    "comments": 49,
    "publishedAt": 1796044532000,
    "isAI": false,
-   "score": 39,
+   "score": 38.7,
    "hot": false
   },
   {
@@ -672,7 +700,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.9,
+   "score": 38.5,
    "hot": true
   },
   {
@@ -686,7 +714,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.5,
+   "score": 38.1,
    "hot": true
   },
   {
@@ -700,7 +728,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 37.9,
+   "score": 37.6,
    "hot": false
   },
   {
@@ -714,21 +742,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.9,
-   "hot": true
-  },
-  {
-   "title": "마이클 케인 별세",
-   "url": "https://news.hada.io/topic?id=38202&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "영국 배우 Michael Caine이 런던 자택에서 93세로 별세 했으며, 소속사 Creative Artists Agency가 사망을 확인함 전후 빈곤한 노동계급 가정 출신으로 100편이 넘는 영화 에 출연했으며, 코미디부터 첩보물, 드라마, 역사 대작까지 폭넓은 배역을 소화함 아카데미상 후보에 여섯 차례 올랐고, 《Hannah and Her Sisters》와 《The Cider House Rules》로 남우조연상을 두 차례 수상함 《Zulu》와 《Alfie》로 입지를 굳힌 뒤 절제된 연기 로 다양한 인물을 구현했으며, 노동계급의 ",
-   "publishedAt": 1796154718000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37.8,
+   "score": 37.5,
    "hot": true
   },
   {
@@ -742,7 +756,7 @@
    "comments": 203,
    "publishedAt": 1795988762000,
    "isAI": true,
-   "score": 37.7,
+   "score": 37.4,
    "hot": false
   },
   {
@@ -756,7 +770,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 37.4,
+   "score": 37,
    "hot": false
   },
   {
@@ -770,7 +784,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 37.2,
+   "score": 36.9,
    "hot": false
   },
   {
@@ -784,21 +798,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 36.6,
-   "hot": false
-  },
-  {
-   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-   "publishedAt": 1796160089000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 36.6,
+   "score": 36.3,
    "hot": false
   },
   {
@@ -812,9 +812,23 @@
    "comments": 398,
    "publishedAt": 1795862260000,
    "isAI": true,
-   "score": 36.4,
+   "score": 36.2,
    "hot": false,
    "lastWeekRank": 1
+  },
+  {
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+   "publishedAt": 1796160089000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 36.2,
+   "hot": false
   },
   {
    "title": "There’s a lot of open-source robotics data all of a sudden",
@@ -827,7 +841,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 36.4,
+   "score": 36,
    "hot": false
   },
   {
@@ -841,7 +855,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 36.1,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -855,7 +869,7 @@
    "comments": 93,
    "publishedAt": 1796066294000,
    "isAI": false,
-   "score": 36,
+   "score": 35.7,
    "hot": false
   },
   {
@@ -869,21 +883,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 35.7,
-   "hot": false
-  },
-  {
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-   "publishedAt": 1796151565000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 35.7,
+   "score": 35.4,
    "hot": false
   },
   {
@@ -897,7 +897,21 @@
    "comments": 246,
    "publishedAt": 1795995108000,
    "isAI": false,
-   "score": 35.5,
+   "score": 35.3,
+   "hot": false
+  },
+  {
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+   "publishedAt": 1796151565000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 35.3,
    "hot": false
   },
   {
@@ -911,7 +925,7 @@
    "comments": 7,
    "publishedAt": 1796067615000,
    "isAI": false,
-   "score": 35.4,
+   "score": 35.1,
    "hot": false
   },
   {
@@ -925,7 +939,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35.3,
+   "score": 34.9,
    "hot": false
   },
   {
@@ -939,7 +953,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35.1,
+   "score": 34.7,
    "hot": false
   },
   {
@@ -953,7 +967,20 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 34.7,
+   "score": 34.3,
+   "hot": false
+  },
+  {
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "url": "https://huggingface.co/papers/2612.02428",
+   "source": "HF Daily Papers",
+   "sourceType": "paper",
+   "lang": "en",
+   "engagement": 65,
+   "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, ref",
+   "publishedAt": 1796065200000,
+   "isAI": true,
+   "score": 34,
    "hot": false
   },
   {
@@ -967,7 +994,35 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 34.4,
+   "score": 34,
+   "hot": false
+  },
+  {
+   "title": "트위그팜, K-콘텐츠 전용 지식 그래프 서비스 '케이 아틀라스' 출시",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218010",
+   "summary": "트위그팜(대표 백선호)은 K-콘텐츠의 정보와 관계를 연결하는 AI 기반 콘텐츠 인텔리전스 서비스 '케이 아틀라스(K-Atlas)'를 출시했다고 2일 밝혔다.케이 아틀라스는 AI와 디지털 자산 관리(DAM) 기술을 기반으로 영화·드라마·웹툰·음악·소설 등 콘텐츠와 배우·감독·작가·캐릭터·제작사 정보를 하나의 지식 그래프로 연결한 서비스다.사용자는 자연어 질의응답으로 콘텐츠 간 관계를 지도 형태로 탐색할 수 있으며, 원작과 각색 작품 등 각종 정보와 지식재산권(IP)의 확장 흐름까지 종합적으로 파악할 수 있다.특히 대형언어모델(LLM)",
+   "publishedAt": 1796194154000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 34,
+   "hot": false
+  },
+  {
+   "title": "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218021",
+   "summary": "엔비디아 반도체 밀수 의혹의 핵심 기업인 싱가포르 메가스피드가 첨단 AI 반도체와 관련해 133억달러(약 18조원) 규모의 계약 등을 기록한 것으로 드러났다. 최근 관련 보도가 잇따르는 가운데 중국 주요 기업과 연결된 구체적인 거래 정황도 속속 드러나고 있다.로이터는 1일(현지시간) 메가스피드의 내부 문건을 확보, 2024~2025년 승인된 거래 110건의 내역을 공개했다. 거래 상대에는 중국 알리바바의 싱가포르 자회사와 미국의 제재 대상인 서버 제조업체 인스퍼와 연관된 기업 등이 포함됐다.133억달러에는 장비 주문과 고객 선급금,",
+   "publishedAt": 1796193343000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.9,
    "hot": false
   },
   {
@@ -981,7 +1036,7 @@
    "comments": 2,
    "publishedAt": 1796067484000,
    "isAI": false,
-   "score": 34,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -995,7 +1050,35 @@
    "comments": 188,
    "publishedAt": 1795995379000,
    "isAI": false,
-   "score": 34,
+   "score": 33.7,
+   "hot": false
+  },
+  {
+   "title": "정부, AI 홍수예보 해외 적용 추진…동남아 연구서 예측오차 최대 13.8% 감소",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218013",
+   "summary": "정부가 유엔환경계획(UNEP)과 협력해 아시아 개발도상국의 홍수 예·경보에 AI 기술을 활용하는 방안을 추진한다. 국내 연구진은 지난해 인도네시아와 필리핀의 하천 관측자료를 활용한 AI 홍수예측 연구에서 실시간 오차 보정 기술을 개발해 필리핀 관측소의 1시간 뒤 수위 예측오차를 13.82% 줄였다.기후에너지환경부는 지난 1일 서울 대한상공회의소에서 '글로벌 AI 환경 허브 전문가 간담회'를 개최한다고 밝히고 UNEP와의 협력사업 추진 방향을 공개했다.UNEP가 축적한 글로벌 환경데이터에 한국의 환경정책 경험과 AI 기술을 결합하는",
+   "publishedAt": 1796191775000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.7,
+   "hot": false
+  },
+  {
+   "title": "수학 AI 스타트업 액시엄, 잇단 연구 성과...발견 넘어 검증·축적까지",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218027",
+   "summary": "오픈AI와 앤트로픽에 이어 수학에 특화한 AI 스타트업도 잇달아 연구 성과를 내놓고 있다. 미국의 액시엄 매스(Axiom Math)는 새로운 증명을 찾아내는 데 그치지 않고 인류가 축적해 온 수학 지식을 컴퓨터로 검증 가능한 형태로 전환, 이를 다시 새로운 연구에 활용하는 방식으로 주목받고 있다.액시엄은 지난달 30일(현지시간) 자체 AI 증명 시스템 '액시엄 프로버(Axiom Prover)'와 수학 증명 검증 도구 '린(Lean)'을 활용해 '라마누잔-페테르손 정리(Ramanujan–Petersson Theorem)'의 형식 증명",
+   "publishedAt": 1796191044000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -1009,7 +1092,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 34,
+   "score": 33.6,
    "hot": false
   },
   {
@@ -1023,7 +1106,35 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.4,
+   "hot": false
+  },
+  {
+   "title": "장성 폐광산에 AI 데이터센터 추진…지하 냉각 활용해 연 전기료 80억 절감 추산",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218019",
+   "summary": "전라남도 장성군이 석회석 폐광산에 1조2500억원 규모의 AI 데이터센터 구축을 추진한다. 엠젠솔루션은 연중 온도 변화가 적은 지하 갱도에 수냉식 공조와 외기 냉방을 적용해 연간 약 80억원의 전기료를 절감할 수 있을 것으로 추산했다.엠젠솔루션은 1일 장성군, 석세스뱅크장성과 황룡면 와룡리 건동광산에 지하 AI 데이터센터를 구축하기 위한 업무협약을 지난달 30일 체결했다고 밝혔다.건동광산은 시멘트 원료를 채굴하던 석회석 광산으로 지하 채굴장의 깊이는 221m, 총길이는 55km에 달한다. 사업 측은 약 53만㎡ 규모의 광산 부지와",
+   "publishedAt": 1796187900000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.4,
+   "hot": false
+  },
+  {
+   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50694304",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 289,
+   "comments": 249,
+   "publishedAt": 1796000007000,
+   "isAI": false,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -1037,7 +1148,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -1051,21 +1162,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.6,
-   "hot": false
-  },
-  {
-   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50694304",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 289,
-   "comments": 247,
-   "publishedAt": 1796000007000,
-   "isAI": false,
-   "score": 33.5,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -1079,7 +1176,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -1093,7 +1190,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -1107,21 +1204,7 @@
    "comments": 105,
    "publishedAt": 1795969467000,
    "isAI": false,
-   "score": 33,
-   "hot": false
-  },
-  {
-   "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218008",
-   "summary": "도널드 트럼프 미국 대통령이 연방정부 차원에서 엔비디아 지분을 확보하는 방안을 검토 중인 것으로 알려졌다. 지난해 인텔에 이어 세계 최대 AI 반도체 기업에도 직접 투자할 가능성이 제기되면서 미국 정부의 반도체 산업 개입이 어디까지 이어질지 주목된다.세마포는 1일(현지시간) 백악관 고위 관계자와 참모들을 인용, 엔비디아 지분 인수에 관한 트럼프 대통령의 최근 발언을 진지하게 받아들여야 한다고 보도했다. 아직 트럼프 대통령은 엔비디아 측에 이 문제를 제기하지는 않은 것으로 알려졌다.트럼프 대통령은 지난달 24일 뉴욕포스트와의 인터뷰에",
-   "publishedAt": 1796180360000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33,
+   "score": 32.8,
    "hot": false
   },
   {
@@ -1135,7 +1218,21 @@
    "comments": 159,
    "publishedAt": 1795976891000,
    "isAI": false,
-   "score": 32.9,
+   "score": 32.7,
+   "hot": false
+  },
+  {
+   "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218008",
+   "summary": "도널드 트럼프 미국 대통령이 연방정부 차원에서 엔비디아 지분을 확보하는 방안을 검토 중인 것으로 알려졌다. 지난해 인텔에 이어 세계 최대 AI 반도체 기업에도 직접 투자할 가능성이 제기되면서 미국 정부의 반도체 산업 개입이 어디까지 이어질지 주목된다.세마포는 1일(현지시간) 백악관 고위 관계자와 참모들을 인용, 엔비디아 지분 인수에 관한 트럼프 대통령의 최근 발언을 진지하게 받아들여야 한다고 보도했다. 아직 트럼프 대통령은 엔비디아 측에 이 문제를 제기하지는 않은 것으로 알려졌다.트럼프 대통령은 지난달 24일 뉴욕포스트와의 인터뷰에",
+   "publishedAt": 1796180360000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -1149,7 +1246,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -1163,7 +1260,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.5,
    "hot": false
   },
   {
@@ -1177,7 +1274,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.5,
    "hot": false
   },
   {
@@ -1191,23 +1288,9 @@
    "comments": 550,
    "publishedAt": 1795807861000,
    "isAI": true,
-   "score": 32.4,
+   "score": 32.3,
    "hot": false,
    "lastWeekRank": 8
-  },
-  {
-   "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
-   "url": "https://github.com/maam00/fujikit",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50703504",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 118,
-   "comments": 26,
-   "publishedAt": 1796062085000,
-   "isAI": false,
-   "score": 32.3,
-   "hot": false
   },
   {
    "title": "AI made self-hosting fun again",
@@ -1220,9 +1303,23 @@
    "comments": 557,
    "publishedAt": 1795729665000,
    "isAI": true,
-   "score": 32.3,
+   "score": 32.2,
    "hot": false,
    "lastWeekRank": 18
+  },
+  {
+   "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+   "url": "https://github.com/maam00/fujikit",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50703504",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 118,
+   "comments": 26,
+   "publishedAt": 1796062085000,
+   "isAI": false,
+   "score": 32.1,
+   "hot": false
   },
   {
    "title": "Nearly 2B credentials exposed in a publicly accessible database",
@@ -1235,7 +1332,7 @@
    "comments": 173,
    "publishedAt": 1795973169000,
    "isAI": false,
-   "score": 32.2,
+   "score": 32,
    "hot": false
   },
   {
@@ -1249,21 +1346,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.2,
-   "hot": false
-  },
-  {
-   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-   "publishedAt": 1796112000000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 32.1,
+   "score": 31.9,
    "hot": false
   },
   {
@@ -1277,9 +1360,23 @@
    "comments": 344,
    "publishedAt": 1795768088000,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.8,
    "hot": false,
    "lastWeekRank": 12
+  },
+  {
+   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+   "publishedAt": 1796112000000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 31.8,
+   "hot": false
   },
   {
    "title": "[AI리더의 서가] 이상한 AI 속이는 AI 위험한 AI",
@@ -1289,34 +1386,6 @@
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.9,
-   "hot": false
-  },
-  {
-   "title": "Congress passed a giant infrastructure bill",
-   "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-   "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data c",
-   "publishedAt": 1796165941000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.6,
-   "hot": false
-  },
-  {
-   "title": "Jensen Huang’s congressional gauntlet is just getting started",
-   "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-   "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export contro",
-   "publishedAt": 1796165634000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
@@ -1330,83 +1399,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 179,
-   "comments": 42,
+   "engagement": 187,
+   "comments": 44,
    "publishedAt": 1796012725000,
    "isAI": false,
    "score": 31.5,
-   "hot": false
-  },
-  {
-   "title": "Google will allow you to opt out of AI training without losing your search history",
-   "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-   "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" o",
-   "publishedAt": 1796163333000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.4,
-   "hot": false
-  },
-  {
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50676752",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 323,
-   "comments": 99,
-   "publishedAt": 1795867024000,
-   "isAI": true,
-   "score": 31.3,
-   "hot": false,
-   "lastWeekRank": 3
-  },
-  {
-   "title": "Group chat where your AI talks behind your back",
-   "url": "https://construct22.com/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50663595",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 745,
-   "comments": 299,
-   "publishedAt": 1795761874000,
-   "isAI": true,
-   "score": 31.3,
-   "hot": false,
-   "lastWeekRank": 16
-  },
-  {
-   "title": "[12월1일] AI가 불러온 암호 해독 공포…예상보다 빨리 찾아온 위협",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217975",
-   "summary": "지난달 16~17일(현지시간) 미국 MIT에서는 세계적인 암호학자들이 참석하는 워크숍이 열렸습니다. 행사 일정에는 앤트로픽의 연구 결과를 논의하는 시간도 포함돼 있었습니다. 그리고 약 2주 뒤인 29일 암호학자 21명이 중대한 암호학적 발견을 검토하고 공개 방식과 대응책을 자문하는 독립 조직을 결성했다는 사실이 알려졌습니다.이런 가운데 지난 주말 소셜미디어에서는 AI가 현대 암호 기술의 대표 격인 'RSA-2048'을 해독했다는 소문이 돌았습니다. 일론 머스크 CEO도 몇몇 사람에게 이런 이야기를 들었다고 밝혔습니다. 비트코인을 비",
-   "publishedAt": 1796162400000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.3,
-   "hot": false
-  },
-  {
-   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-   "url": "https://arxiv.org/abs/2611.27425",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50689903",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 256,
-   "comments": 84,
-   "publishedAt": 1795972322000,
-   "isAI": false,
-   "score": 31.1,
    "hot": false
   }
  ]
