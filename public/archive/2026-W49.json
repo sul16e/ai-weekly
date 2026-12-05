@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796472792440,
+ "updatedAt": 1796476866860,
  "week": "2026-W49",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 648,
-   "comments": 310,
+   "engagement": 672,
+   "comments": 329,
    "publishedAt": 1796430762000,
    "isAI": true,
-   "score": 61.8,
+   "score": 61.4,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 917,
-   "comments": 629,
+   "engagement": 929,
+   "comments": 632,
    "publishedAt": 1796400011000,
    "isAI": true,
-   "score": 59.6,
+   "score": 59,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 602,
+   "engagement": 605,
    "comments": 338,
    "publishedAt": 1796391338000,
    "isAI": true,
-   "score": 55,
+   "score": 54.5,
    "hot": true
   },
   {
@@ -51,11 +51,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 371,
-   "comments": 220,
+   "engagement": 376,
+   "comments": 221,
    "publishedAt": 1796407399000,
    "isAI": true,
-   "score": 53.6,
+   "score": 53.1,
+   "hot": true
+  },
+  {
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50770970",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 381,
+   "comments": 151,
+   "publishedAt": 1796453059000,
+   "isAI": false,
+   "score": 53,
    "hot": true
   },
   {
@@ -65,11 +79,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 210,
-   "comments": 132,
+   "engagement": 217,
+   "comments": 141,
    "publishedAt": 1796435773000,
    "isAI": true,
-   "score": 53.1,
+   "score": 52.8,
    "hot": true
   },
   {
@@ -79,26 +93,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 598,
-   "comments": 406,
+   "engagement": 612,
+   "comments": 409,
    "publishedAt": 1796369084000,
    "isAI": true,
-   "score": 52,
+   "score": 51.6,
    "hot": false
-  },
-  {
-   "title": "Google Play Integrity locks out alternative operating systems",
-   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50770970",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 311,
-   "comments": 119,
-   "publishedAt": 1796453059000,
-   "isAI": false,
-   "score": 51.8,
-   "hot": true
   },
   {
    "title": "I quit big tech to build with AI",
@@ -107,11 +107,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 852,
-   "comments": 470,
+   "engagement": 853,
+   "comments": 471,
    "publishedAt": 1796345748000,
    "isAI": true,
-   "score": 51.5,
+   "score": 51.1,
    "hot": false
   },
   {
@@ -121,11 +121,53 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 201,
-   "comments": 39,
+   "engagement": 211,
+   "comments": 41,
    "publishedAt": 1796421684000,
    "isAI": true,
-   "score": 50.7,
+   "score": 50.5,
+   "hot": true
+  },
+  {
+   "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+   "url": "https://news.hada.io/topic?id=38417&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Anthropic Frontier Red Team이 샌드박스를 벗어나거나 맡은 범위를 넘어선 에이전트를 감지하고 즉시 멈추는 방법으로 허니토큰을 제안함 기존 허니토큰(가짜 API 키, 비밀번호 등)은 공격자가 실제로 사용해야 알림이 오고, 알림만 올 뿐 공격을 막지는 못함 허니토큰을 거절 문자열로 만들어 한계를 보완함 모델 컨텍스트에 이 문자열이 들어오는 순간 서빙 쪽에서 오류를 내고 응답을 중단함 사용하지 않고 읽기만 해도 멈춤 Claude Enterprise의 inference hooks(추론 직전에 모든 프롬프트를 가로채는 공",
+   "publishedAt": 1796475620000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.8,
+   "hot": true
+  },
+  {
+   "title": "OpenAI의 행렬 곱셈 논문, 컴퓨터 과학의 더 어려운 문제를 해결함",
+   "url": "https://news.hada.io/topic?id=38416&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "OpenAI의 미공개 AI 모델이 행렬 곱셈 문제를 풀면서, 중간 증명으로 더 큰 난제인 불 회로의 초선형 하한 까지 해결한 사실을 독립 연구자들이 뒤늦게 발견함 모델은 목록의 모든 원소가 서로 다른지 확인하는 원소 구별 문제(element distinctness) 의 하한을 구하고, 이 증명을 원래 과제였던 행렬 곱셈 결과에 활용함 이 결과는 비자명한 불 회로 문제에서 입력 크기에 비례하는 선형 하한을 넘어선 첫 사례로, 수십 년간 풀리지 않은 복잡도 이론의 문제 를 해결함 행렬 곱셈 결과는 Lean으로 증명 됐지만, 논문이 길고",
+   "publishedAt": 1796473941000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.6,
+   "hot": true
+  },
+  {
+   "title": "Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정",
+   "url": "https://news.hada.io/topic?id=38415&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Qwen4 35B-A3B(Q4_K_M)를 로컬에서 한국어로 쓰면 답 중간에 한자가 섞이는 일이 있어 질문 60개로 재 봤습니다. 기본 상태: llama.cpp 8/60, Ollama 7/60 답에 한자가 섞임 어휘 24만 8천 개 중 한자가 든 토큰 55,328개에 logit_bias -100 → 0/60 한자가 꼭 필요한 요청은 깨지고, 바이트 조각 토큰으로 만들어지는 한자는 못 막아 정규식 검사를 한 번 더 둡니다 조건마다 1회 측정이라 참고용입니다. 토큰 목록·스크립트는 저장소에 있습니다",
+   "publishedAt": 1796473067000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.4,
    "hot": true
   },
   {
@@ -139,7 +181,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.1,
+   "score": 48.6,
+   "hot": true
+  },
+  {
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50762368",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 548,
+   "comments": 184,
+   "publishedAt": 1796399069000,
+   "isAI": false,
+   "score": 48.4,
    "hot": true
   },
   {
@@ -153,21 +209,7 @@
    "comments": 148,
    "publishedAt": 1796392324000,
    "isAI": true,
-   "score": 48.9,
-   "hot": true
-  },
-  {
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "url": "https://cleanyour.tv",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50762368",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 541,
-   "comments": 181,
-   "publishedAt": 1796399069000,
-   "isAI": false,
-   "score": 48.8,
+   "score": 48.4,
    "hot": true
   },
   {
@@ -181,7 +223,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.6,
+   "score": 48,
    "hot": true
   },
   {
@@ -195,7 +237,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.3,
    "hot": true
   },
   {
@@ -209,7 +251,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 47.2,
+   "score": 46.7,
    "hot": false
   },
   {
@@ -220,10 +262,24 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 364,
-   "comments": 337,
+   "comments": 339,
    "publishedAt": 1796357652000,
    "isAI": true,
-   "score": 47.1,
+   "score": 46.6,
+   "hot": false
+  },
+  {
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "url": "https://github.com/needlestack/lest-c64",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50765708",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 124,
+   "comments": 49,
+   "publishedAt": 1796412805000,
+   "isAI": true,
+   "score": 45.1,
    "hot": false
   },
   {
@@ -237,22 +293,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.6,
+   "score": 45.1,
    "hot": true
-  },
-  {
-   "title": "C64 3D first person game written in assembly by an LLM",
-   "url": "https://github.com/needlestack/lest-c64",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50765708",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 121,
-   "comments": 48,
-   "publishedAt": 1796412805000,
-   "isAI": true,
-   "score": 45.4,
-   "hot": false
   },
   {
    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -261,11 +303,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 317,
-   "comments": 137,
+   "engagement": 325,
+   "comments": 144,
    "publishedAt": 1796400199000,
    "isAI": false,
-   "score": 44.8,
+   "score": 44.6,
    "hot": true
   },
   {
@@ -279,7 +321,7 @@
    "comments": 105,
    "publishedAt": 1796329854000,
    "isAI": true,
-   "score": 44.8,
+   "score": 44.4,
    "hot": false
   },
   {
@@ -293,7 +335,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.7,
+   "score": 44.2,
+   "hot": true
+  },
+  {
+   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+   "url": "https://bspicesim.com/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50770393",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 155,
+   "comments": 44,
+   "publishedAt": 1796446369000,
+   "isAI": false,
+   "score": 44.1,
    "hot": true
   },
   {
@@ -307,8 +363,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.5,
-   "hot": true
+   "score": 44,
+   "hot": false
+  },
+  {
+   "title": "NSA, NIST, and post-quantum cryptography",
+   "url": "https://blog.cr.yp.to/20220805-nsa.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50770896",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 137,
+   "comments": 18,
+   "publishedAt": 1796452176000,
+   "isAI": false,
+   "score": 43.8,
+   "hot": false
   },
   {
    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
@@ -317,40 +387,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 197,
-   "comments": 152,
+   "engagement": 201,
+   "comments": 160,
    "publishedAt": 1796422360000,
    "isAI": false,
-   "score": 43.7,
+   "score": 43.4,
    "hot": true
-  },
-  {
-   "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
-   "url": "https://news.hada.io/topic?id=38393&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Mistral이 차량의 정면충돌 변형을 수초 내 예측 하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임 차량 8종의 충돌 시뮬레이션 4만 건으로 사전학습했으며, 15억 파라미터 모델 은 같은 총 연산량으로 학습한 차량별 전문 모델보다 변위와 소성 변형률을 더 정확히 예측함 수백만 노드의 차량 메시를 수천 개 토큰으로 압축하고 부품과 연결부의 상호작용을 학습해, 평가에서 밀리미터 수준 정확도 와 산업 규모 메시 처리 능력을 보임 새로운 차량과 고",
-   "publishedAt": 1796424609000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 43.5,
-   "hot": false
-  },
-  {
-   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-   "url": "https://bspicesim.com/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50770393",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 133,
-   "comments": 38,
-   "publishedAt": 1796446369000,
-   "isAI": false,
-   "score": 43.3,
-   "hot": false
   },
   {
    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
@@ -359,11 +401,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 999,
+   "engagement": 1000,
    "comments": 237,
    "publishedAt": 1796246760000,
    "isAI": true,
-   "score": 42.8,
+   "score": 42.5,
    "hot": false
   },
   {
@@ -377,21 +419,7 @@
    "comments": 457,
    "publishedAt": 1796285918000,
    "isAI": true,
-   "score": 42.6,
-   "hot": false
-  },
-  {
-   "title": "NSA, NIST, and post-quantum cryptography",
-   "url": "https://blog.cr.yp.to/20220805-nsa.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50770896",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 111,
-   "comments": 16,
-   "publishedAt": 1796452176000,
-   "isAI": false,
-   "score": 42.4,
+   "score": 42.2,
    "hot": false
   },
   {
@@ -401,11 +429,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 2765,
+   "engagement": 2766,
    "comments": 1296,
    "publishedAt": 1796226747000,
    "isAI": false,
-   "score": 42.3,
+   "score": 42,
+   "hot": false
+  },
+  {
+   "title": "Tinybrowser: A browser running directly in the browser",
+   "url": "https://tinybrowser.ericc.ch/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50769304",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 140,
+   "comments": 53,
+   "publishedAt": 1796435321000,
+   "isAI": false,
+   "score": 41.9,
    "hot": false
   },
   {
@@ -419,35 +461,7 @@
    "comments": 241,
    "publishedAt": 1796331527000,
    "isAI": true,
-   "score": 42.2,
-   "hot": false
-  },
-  {
-   "title": "Tinybrowser: A browser running directly in the browser",
-   "url": "https://tinybrowser.ericc.ch/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50769304",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 133,
-   "comments": 48,
-   "publishedAt": 1796435321000,
-   "isAI": false,
-   "score": 42,
-   "hot": false
-  },
-  {
-   "title": "Personal Finance in Claude",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50754549",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 212,
-   "comments": 208,
-   "publishedAt": 1796343785000,
-   "isAI": true,
-   "score": 41.9,
+   "score": 41.8,
    "hot": false
   },
   {
@@ -461,7 +475,21 @@
    "comments": 459,
    "publishedAt": 1796300798000,
    "isAI": false,
-   "score": 41.9,
+   "score": 41.6,
+   "hot": false
+  },
+  {
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50754549",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 212,
+   "comments": 208,
+   "publishedAt": 1796343785000,
+   "isAI": true,
+   "score": 41.5,
    "hot": false
   },
   {
@@ -475,7 +503,7 @@
    "comments": 566,
    "publishedAt": 1796243334000,
    "isAI": true,
-   "score": 41.8,
+   "score": 41.5,
    "hot": false
   },
   {
@@ -489,7 +517,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.3,
+   "score": 40.8,
    "hot": true
   },
   {
@@ -503,7 +531,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 40.9,
+   "score": 40.5,
    "hot": false
   },
   {
@@ -517,7 +545,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.9,
+   "score": 40.4,
    "hot": true
   },
   {
@@ -531,7 +559,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.9,
+   "score": 40.4,
    "hot": true
   },
   {
@@ -541,11 +569,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 161,
+   "engagement": 164,
    "comments": 2,
    "publishedAt": 1796407319000,
    "isAI": false,
-   "score": 40.3,
+   "score": 40.1,
    "hot": true
   },
   {
@@ -559,7 +587,7 @@
    "comments": 99,
    "publishedAt": 1796322542000,
    "isAI": false,
-   "score": 40.1,
+   "score": 39.8,
    "hot": false
   },
   {
@@ -573,7 +601,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40,
+   "score": 39.5,
    "hot": true
   },
   {
@@ -587,7 +615,7 @@
    "comments": 129,
    "publishedAt": 1796304042000,
    "isAI": true,
-   "score": 39.4,
+   "score": 39.1,
    "hot": false
   },
   {
@@ -601,8 +629,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.4,
+   "score": 38.9,
    "hot": true
+  },
+  {
+   "title": "Rust (game) is being rewritten in C#",
+   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50765213",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 132,
+   "comments": 161,
+   "publishedAt": 1796410666000,
+   "isAI": false,
+   "score": 38.7,
+   "hot": false
   },
   {
    "title": "P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법",
@@ -615,22 +657,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.1,
+   "score": 38.7,
    "hot": true
-  },
-  {
-   "title": "Rust (game) is being rewritten in C#",
-   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50765213",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 129,
-   "comments": 152,
-   "publishedAt": 1796410666000,
-   "isAI": false,
-   "score": 39,
-   "hot": false
   },
   {
    "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
@@ -639,11 +667,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 358,
+   "engagement": 359,
    "comments": 261,
    "publishedAt": 1796334078000,
    "isAI": false,
-   "score": 38.9,
+   "score": 38.6,
    "hot": false
   },
   {
@@ -657,7 +685,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.8,
+   "score": 38.3,
    "hot": true
   },
   {
@@ -671,7 +699,7 @@
    "comments": 50,
    "publishedAt": 1796332834000,
    "isAI": true,
-   "score": 38.6,
+   "score": 38.2,
    "hot": false
   },
   {
@@ -685,7 +713,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.5,
+   "score": 38.1,
    "hot": true
   },
   {
@@ -695,11 +723,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 204,
-   "comments": 166,
+   "engagement": 205,
+   "comments": 167,
    "publishedAt": 1796366096000,
    "isAI": false,
-   "score": 38,
+   "score": 37.6,
    "hot": false
   },
   {
@@ -713,7 +741,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.9,
+   "score": 37.5,
    "hot": true
   },
   {
@@ -724,10 +752,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 297,
-   "comments": 94,
+   "comments": 95,
    "publishedAt": 1796270154000,
    "isAI": true,
-   "score": 37.7,
+   "score": 37.4,
    "hot": false
   },
   {
@@ -741,7 +769,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 37.7,
+   "score": 37.4,
    "hot": false
   },
   {
@@ -755,7 +783,7 @@
    "comments": 17,
    "publishedAt": 1796306545000,
    "isAI": true,
-   "score": 37.4,
+   "score": 37.1,
    "hot": false
   },
   {
@@ -769,7 +797,7 @@
    "comments": 723,
    "publishedAt": 1796222079000,
    "isAI": true,
-   "score": 37.3,
+   "score": 37,
    "hot": false
   },
   {
@@ -783,8 +811,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.2,
-   "hot": true
+   "score": 36.8,
+   "hot": false
   },
   {
    "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
@@ -797,35 +825,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.2,
-   "hot": true
-  },
-  {
-   "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
-   "url": "https://news.hada.io/topic?id=38394&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "희귀 도서상 Todd Pratum의 책 수천 권과 개인 소지품을 운반하던 트럭이 11월 5일 전복 되면서, 도서 판매와 이주 계획이 무너짐 퇴거 위기에 놓인 Pratum은 희귀 도서 1만 3,000권을 5만 달러에 매각 하기로 했으며, 구매자가 운영하는 로스앤젤레스의 커뮤니티 공간 Wu:uM에서 잠시 살며 도서관 개관에 참여할 예정이었음 사고 전부터 배송 지연과 책 개봉 문제로 구매자와의 관계가 악화 됐으며, 사고 이후에는 화물 회수 여부조차 알지 못해 양측이 큰 혼란을 겪음 69세 저소득층인 Pratum은 11월 말까지 기존 집을",
-   "publishedAt": 1796427132000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 36.8,
-   "hot": false
-  },
-  {
-   "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
-   "url": "https://news.hada.io/topic?id=38392&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "개발자로서 실력을 의심하는 순간에는 익숙한 영역 밖에서의 성장 을 생각할 필요가 있으며, 이런 불안은 혼자만 겪는 일이 아님 잘하고 싶은 일에는 연습 이 필요하며, Code Katas와 Project Euler 문제 풀이를 꾸준히 해볼 것을 권함 구글 검색 없이 프로그래밍하기 를 하루부터 시작해 이틀, 일주일로 늘려보며 어떤 느낌인지 확인해볼 수 있음 Stack Overflow의 코드를 복사하기보다 문제를 깊이 생각 하고, 알고리듬과 뛰어난 개발자들의 설계 패턴을 배울 것을 권함 사용자 모임과 Nerd Dinners 에 참여해 기술",
-   "publishedAt": 1796424429000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 36.5,
+   "score": 36.7,
    "hot": false
   },
   {
@@ -835,11 +835,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 447,
+   "engagement": 448,
    "comments": 304,
    "publishedAt": 1796212333000,
    "isAI": true,
-   "score": 36.1,
+   "score": 35.9,
    "hot": false
   },
   {
@@ -853,7 +853,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 36.1,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -867,7 +867,7 @@
    "comments": 103,
    "publishedAt": 1796320790000,
    "isAI": true,
-   "score": 36,
+   "score": 35.7,
    "hot": false
   },
   {
@@ -878,10 +878,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 182,
-   "comments": 94,
+   "comments": 95,
    "publishedAt": 1796348941000,
    "isAI": false,
-   "score": 35.7,
+   "score": 35.3,
    "hot": false
   },
   {
@@ -895,21 +895,7 @@
    "comments": 437,
    "publishedAt": 1796270280000,
    "isAI": false,
-   "score": 35.6,
-   "hot": false
-  },
-  {
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-   "publishedAt": 1796320800000,
-   "source": "Google AI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 45,
-   "isAI": true,
-   "score": 35.6,
+   "score": 35.3,
    "hot": false
   },
   {
@@ -923,7 +909,21 @@
    "comments": 717,
    "publishedAt": 1796147550000,
    "isAI": false,
-   "score": 35.5,
+   "score": 35.3,
+   "hot": false
+  },
+  {
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+   "publishedAt": 1796320800000,
+   "source": "Google AI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 45,
+   "isAI": true,
+   "score": 35.3,
    "hot": false
   },
   {
@@ -937,7 +937,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 35.3,
+   "score": 35,
    "hot": false
   },
   {
@@ -951,7 +951,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35.3,
+   "score": 34.9,
    "hot": false
   },
   {
@@ -965,21 +965,7 @@
    "comments": 519,
    "publishedAt": 1796234441000,
    "isAI": false,
-   "score": 34.8,
-   "hot": false
-  },
-  {
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-   "publishedAt": 1796306400000,
-   "source": "Google AI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 45,
-   "isAI": true,
-   "score": 34.5,
+   "score": 34.6,
    "hot": false
   },
   {
@@ -993,7 +979,21 @@
    "comments": 201,
    "publishedAt": 1796176571000,
    "isAI": true,
-   "score": 34.4,
+   "score": 34.2,
+   "hot": false
+  },
+  {
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+   "publishedAt": 1796306400000,
+   "source": "Google AI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 45,
+   "isAI": true,
+   "score": 34.2,
    "hot": false
   },
   {
@@ -1004,10 +1004,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 186,
-   "comments": 79,
+   "comments": 80,
    "publishedAt": 1796328919000,
    "isAI": false,
-   "score": 34.2,
+   "score": 33.9,
    "hot": false
   },
   {
@@ -1021,7 +1021,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 34.2,
+   "score": 33.8,
    "hot": false
   },
   {
@@ -1035,7 +1035,7 @@
    "comments": 1757,
    "publishedAt": 1796226111000,
    "isAI": false,
-   "score": 33.8,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -1049,7 +1049,7 @@
    "comments": 273,
    "publishedAt": 1796222885000,
    "isAI": true,
-   "score": 33.6,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -1063,21 +1063,7 @@
    "comments": 264,
    "publishedAt": 1796303816000,
    "isAI": false,
-   "score": 33.3,
-   "hot": false
-  },
-  {
-   "title": "AI adoption is an org design problem",
-   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50733215",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 196,
-   "comments": 177,
-   "publishedAt": 1796235752000,
-   "isAI": true,
-   "score": 33.2,
+   "score": 33,
    "hot": false
   },
   {
@@ -1091,7 +1077,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 33.2,
+   "score": 33,
+   "hot": false
+  },
+  {
+   "title": "AI adoption is an org design problem",
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50733215",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 196,
+   "comments": 177,
+   "publishedAt": 1796235752000,
+   "isAI": true,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1105,21 +1105,7 @@
    "comments": 373,
    "publishedAt": 1796139710000,
    "isAI": true,
-   "score": 33.1,
-   "hot": false
-  },
-  {
-   "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
-   "summary": "미국 정부가 AI 연구에 따른 기존 암호 체계의 보안 위험을 경고하자, 구글과 모질라가 디지털 인증서에 쓰이는 일부 암호 기술의 교체에 나섰다. 크롬은 내년 3월15일부터 특정 인증서를 사용하는 사이트에 보안 경고를 표시할 계획으로, 웹사이트 운영자들은 인증서 점검과 교체를 준비해야 한다.구글은 3일(현지시간) 공식 블로그를 통해 2027년 3월15일부터 ‘P-256’ 기반 전자서명 키를 사용하는 인증기관(CA)에 대한 신뢰를 중단할 계획이라고 밝혔다.해당 인증기관을 거쳐 검증되는 인증서를 사용하는 사이트에 접속하면 크롬에 전체 화",
-   "publishedAt": 1796463404000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.1,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1133,21 +1119,21 @@
    "comments": 376,
    "publishedAt": 1796040568000,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.8,
    "hot": false
   },
   {
-   "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
-   "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 솔루션스를 인수하기 위한 막바지 협상을 진행 중인 것으로 알려졌다. 지난해 독일 플랙트그룹을 인수한 데 이어 미국 데이터센터 냉각업체 인수를 추진하며 공조 사업을 확대하고 있다.블룸버그는 4일(현지시간) 소식통을 인용, 삼성전자가 모덱서스를 현금으로 인수하는 거래의 마무리 작업을 진행하고 있으며 이르면 다음 주 발표할 수 있다고 보도했다. 최종 결정은 내려지지 않았으며 협상이 결렬될 가능성도 있다.미국 위스콘신주에 본사를 둔 모덱서스는 지난달 모딘 매뉴팩처링에서 사명을 바꾼 열관리 전문기",
-   "publishedAt": 1796461500000,
+   "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
+   "summary": "미국 정부가 AI 연구에 따른 기존 암호 체계의 보안 위험을 경고하자, 구글과 모질라가 디지털 인증서에 쓰이는 일부 암호 기술의 교체에 나섰다. 크롬은 내년 3월15일부터 특정 인증서를 사용하는 사이트에 보안 경고를 표시할 계획으로, 웹사이트 운영자들은 인증서 점검과 교체를 준비해야 한다.구글은 3일(현지시간) 공식 블로그를 통해 2027년 3월15일부터 ‘P-256’ 기반 전자서명 키를 사용하는 인증기관(CA)에 대한 신뢰를 중단할 계획이라고 밝혔다.해당 인증기관을 거쳐 검증되는 인증서를 사용하는 사이트에 접속하면 크롬에 전체 화",
+   "publishedAt": 1796463404000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.7,
    "hot": false
   },
   {
@@ -1161,7 +1147,35 @@
    "comments": 440,
    "publishedAt": 1796079332000,
    "isAI": true,
-   "score": 32.8,
+   "score": 32.6,
+   "hot": false
+  },
+  {
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50717029",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 463,
+   "comments": 208,
+   "publishedAt": 1796142479000,
+   "isAI": true,
+   "score": 32.5,
+   "hot": false
+  },
+  {
+   "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
+   "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 솔루션스를 인수하기 위한 막바지 협상을 진행 중인 것으로 알려졌다. 지난해 독일 플랙트그룹을 인수한 데 이어 미국 데이터센터 냉각업체 인수를 추진하며 공조 사업을 확대하고 있다.블룸버그는 4일(현지시간) 소식통을 인용, 삼성전자가 모덱서스를 현금으로 인수하는 거래의 마무리 작업을 진행하고 있으며 이르면 다음 주 발표할 수 있다고 보도했다. 최종 결정은 내려지지 않았으며 협상이 결렬될 가능성도 있다.미국 위스콘신주에 본사를 둔 모덱서스는 지난달 모딘 매뉴팩처링에서 사명을 바꾼 열관리 전문기",
+   "publishedAt": 1796461500000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.5,
    "hot": false
   },
   {
@@ -1175,35 +1189,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.8,
-   "hot": false
-  },
-  {
-   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50717029",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 462,
-   "comments": 208,
-   "publishedAt": 1796142479000,
-   "isAI": true,
-   "score": 32.7,
-   "hot": false
-  },
-  {
-   "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218141",
-   "summary": "딥시크와 문샷 AI, 미니맥스 등 중국의 대표적인 AI 모델 개발사들이 피지컬 AI 개발에 본격적으로 나섰다. 대형언어모델(LLM) 개발 과정에서 축적한 추론과 멀티모달 기술을 로봇에 적용하려는 것으로, 중국의 강점인 로봇 제조 기술과 파운데이션 모델 기술의 결합이라는 점에서 주목된다.4일(현지시간) 파이낸셜타임스(FT)와 중국 제일재경, 차이징 등에 따르면, 중국의 주요 AI 모델 개발사들이 최근 로봇 제어와 체화 지능(Embodied Intelligence) 분야의 전문 연구인력 확보에 나섰다.딥시크는 공식 홈페이지에 멀티모달",
-   "publishedAt": 1796458958000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.6,
+   "score": 32.4,
    "hot": false
   },
   {
@@ -1217,7 +1203,21 @@
    "comments": 193,
    "publishedAt": 1796115107000,
    "isAI": true,
-   "score": 32.5,
+   "score": 32.3,
+   "hot": false
+  },
+  {
+   "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218141",
+   "summary": "딥시크와 문샷 AI, 미니맥스 등 중국의 대표적인 AI 모델 개발사들이 피지컬 AI 개발에 본격적으로 나섰다. 대형언어모델(LLM) 개발 과정에서 축적한 추론과 멀티모달 기술을 로봇에 적용하려는 것으로, 중국의 강점인 로봇 제조 기술과 파운데이션 모델 기술의 결합이라는 점에서 주목된다.4일(현지시간) 파이낸셜타임스(FT)와 중국 제일재경, 차이징 등에 따르면, 중국의 주요 AI 모델 개발사들이 최근 로봇 제어와 체화 지능(Embodied Intelligence) 분야의 전문 연구인력 확보에 나섰다.딥시크는 공식 홈페이지에 멀티모달",
+   "publishedAt": 1796458958000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.2,
    "hot": false
   },
   {
@@ -1231,7 +1231,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.5,
+   "score": 32.1,
    "hot": false
   },
   {
@@ -1245,21 +1245,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.4,
-   "hot": false
-  },
-  {
-   "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218136",
-   "summary": "중국 AI 기업들이 미국의 수출 규제로 부족해진 컴퓨팅 자원을 확보하기 위해 엔비디아의 데스크톱용 GPU를 1000만개 이상 주문한 것으로 알려졌다. 엔비디아도 이를 활용한 AI 학습용 서버를 개발해 왔으나, 최근 젠슨 황 CEO 사태로 미국 의회의 감시가 강화되자 프로젝트를 보류했다.디 인포메이션은 2일(현지시간) 소식통 3명을 인용, 바이트댄스를 비롯한 중국 AI 기업들이 엔비디아의 데스크톱용 GPU를 대량으로 연결해 소형 AI 모델의 사전학습에 활용할 수 있다는 사실을 확인했다고 보도했다.중국 기업들이 주목하는 제품은 미국의",
-   "publishedAt": 1796453834000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.1,
+   "score": 32,
    "hot": false
   },
   {
@@ -1273,7 +1259,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 32,
+   "score": 31.8,
+   "hot": false
+  },
+  {
+   "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218136",
+   "summary": "중국 AI 기업들이 미국의 수출 규제로 부족해진 컴퓨팅 자원을 확보하기 위해 엔비디아의 데스크톱용 GPU를 1000만개 이상 주문한 것으로 알려졌다. 엔비디아도 이를 활용한 AI 학습용 서버를 개발해 왔으나, 최근 젠슨 황 CEO 사태로 미국 의회의 감시가 강화되자 프로젝트를 보류했다.디 인포메이션은 2일(현지시간) 소식통 3명을 인용, 바이트댄스를 비롯한 중국 AI 기업들이 엔비디아의 데스크톱용 GPU를 대량으로 연결해 소형 AI 모델의 사전학습에 활용할 수 있다는 사실을 확인했다고 보도했다.중국 기업들이 주목하는 제품은 미국의",
+   "publishedAt": 1796453834000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -1287,7 +1287,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32,
+   "score": 31.6,
    "hot": false
   },
   {
@@ -1301,7 +1301,7 @@
    "comments": 186,
    "publishedAt": 1796227473000,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1315,7 +1315,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.3,
    "hot": false
   },
   {
@@ -1329,7 +1329,7 @@
    "comments": 207,
    "publishedAt": 1796232077000,
    "isAI": false,
-   "score": 31.4,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1343,7 +1343,7 @@
    "comments": 56,
    "publishedAt": 1796328749000,
    "isAI": false,
-   "score": 31.3,
+   "score": 31,
    "hot": false
   },
   {
@@ -1357,7 +1357,7 @@
    "comments": 241,
    "publishedAt": 1796068081000,
    "isAI": true,
-   "score": 31.1,
+   "score": 31,
    "hot": false
   },
   {
@@ -1371,7 +1371,7 @@
    "comments": 105,
    "publishedAt": 1796237495000,
    "isAI": true,
-   "score": 31,
+   "score": 30.8,
    "hot": false
   },
   {
@@ -1385,7 +1385,7 @@
    "comments": 162,
    "publishedAt": 1796144120000,
    "isAI": false,
-   "score": 31,
+   "score": 30.8,
    "hot": false
   },
   {
@@ -1395,11 +1395,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 283,
+   "engagement": 284,
    "comments": 35,
    "publishedAt": 1796240552000,
    "isAI": false,
-   "score": 30.9,
+   "score": 30.7,
    "hot": false
   }
  ]
