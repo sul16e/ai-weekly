@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796500378158,
+ "updatedAt": 1796506108076,
  "week": "2026-W49",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 414,
-   "comments": 361,
+   "engagement": 608,
+   "comments": 485,
    "publishedAt": 1796491351000,
    "isAI": true,
-   "score": 63.9,
+   "score": 66.3,
    "hot": true
   },
   {
@@ -23,11 +23,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 787,
-   "comments": 403,
+   "engagement": 788,
+   "comments": 406,
    "publishedAt": 1796430762000,
    "isAI": true,
-   "score": 58.9,
+   "score": 58,
+   "hot": true
+  },
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50774578",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 231,
+   "comments": 88,
+   "publishedAt": 1796485116000,
+   "isAI": true,
+   "score": 56.4,
    "hot": true
   },
   {
@@ -37,26 +51,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 971,
-   "comments": 655,
+   "engagement": 975,
+   "comments": 659,
    "publishedAt": 1796400011000,
    "isAI": true,
-   "score": 55.9,
+   "score": 55.2,
    "hot": false
-  },
-  {
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50774578",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 173,
-   "comments": 61,
-   "publishedAt": 1796485116000,
-   "isAI": true,
-   "score": 54.8,
-   "hot": true
   },
   {
    "title": "Google Play Integrity locks out alternative operating systems",
@@ -65,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 674,
-   "comments": 309,
+   "engagement": 739,
+   "comments": 369,
    "publishedAt": 1796453059000,
    "isAI": false,
-   "score": 54.3,
+   "score": 54.2,
    "hot": true
   },
   {
@@ -79,12 +79,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 148,
-   "comments": 75,
+   "engagement": 152,
+   "comments": 76,
    "publishedAt": 1796479466000,
    "isAI": true,
-   "score": 52.5,
-   "hot": false
+   "score": 51.8,
+   "hot": true
   },
   {
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -97,8 +97,8 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 51.7,
-   "hot": true
+   "score": 50.9,
+   "hot": false
   },
   {
    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
@@ -108,10 +108,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 610,
-   "comments": 346,
+   "comments": 347,
    "publishedAt": 1796391338000,
    "isAI": true,
-   "score": 51.4,
+   "score": 50.7,
    "hot": false
   },
   {
@@ -125,7 +125,7 @@
    "comments": 155,
    "publishedAt": 1796435773000,
    "isAI": true,
-   "score": 50.6,
+   "score": 49.8,
    "hot": true
   },
   {
@@ -135,12 +135,40 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 395,
+   "engagement": 399,
    "comments": 234,
    "publishedAt": 1796407399000,
    "isAI": true,
-   "score": 50.3,
+   "score": 49.7,
    "hot": false
+  },
+  {
+   "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+   "url": "https://news.hada.io/topic?id=38433&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Mistral Vibe 는 기존 Le Chat 기반 업무용 AI 비서와 코딩 에이전트를 하나로 통합한 제품으로, 팀의 지식과 도구를 활용하는 장시간 작업을 지원함 코드베이스 전반의 코드 작성, 테스트, 배포 를 지원하며, 비동기 에이전트에 작업을 맡겨 팀이 오프라인인 동안에도 구현과 PR 생성을 진행할 수 있음 서비스, API, 모듈 간 관계와 팀의 개발 규칙을 파악하고, GitHub, GitLab, Jira 등의 맥락을 코딩 작업에 활용함 레거시 코드의 언어와 아키텍처 전환, 데이터베이스 마이그레이션, 의존성 일괄 업데이트를 지원",
+   "publishedAt": 1796502775000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.5,
+   "hot": true
+  },
+  {
+   "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+   "url": "https://news.hada.io/topic?id=38430&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Anthropic과 OpenAI가 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호 체계의 취약점을 각각 발견함. 새로 생긴 결함이 아니라 기반 수학에 원래부터 존재하던 약점임 발견한 취약점은 NIST의 양자 내성 암호 표준에 영향을 주지 않으며 , 대중에게 즉각적인 위협이 되지는 않음 양사는 취약점을 미국 정부에 신속히 보고 하고 공개 범위와 시점을 긴밀히 협의해 왔으며, 정부의 양자 내성 암호 전환 가속화 요청을 지지함 자체 시스템의 양자 내성 암호 전환 을 수년 뒤에서 2027년 상반기 로 앞당기고 있으며, 핵심 시스템",
+   "publishedAt": 1796499430000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49,
+   "hot": true
   },
   {
    "title": "Intellectual Debt After Generative AI",
@@ -149,11 +177,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 669,
-   "comments": 451,
+   "engagement": 674,
+   "comments": 458,
    "publishedAt": 1796369084000,
    "isAI": true,
-   "score": 49.4,
+   "score": 48.8,
    "hot": false
   },
   {
@@ -167,7 +195,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.8,
+   "score": 48,
    "hot": true
   },
   {
@@ -177,11 +205,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 862,
-   "comments": 479,
+   "engagement": 865,
+   "comments": 480,
    "publishedAt": 1796345748000,
    "isAI": true,
-   "score": 48.5,
+   "score": 47.9,
    "hot": false
   },
   {
@@ -195,7 +223,7 @@
    "comments": 51,
    "publishedAt": 1796421684000,
    "isAI": true,
-   "score": 48.4,
+   "score": 47.6,
    "hot": true
   },
   {
@@ -209,7 +237,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.2,
+   "score": 47.4,
    "hot": true
   },
   {
@@ -223,7 +251,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.8,
+   "score": 47,
    "hot": true
   },
   {
@@ -237,7 +265,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.5,
+   "score": 46.7,
    "hot": true
   },
   {
@@ -251,7 +279,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.7,
+   "score": 46,
+   "hot": true
+  },
+  {
+   "title": "Why not rewrite ESLint in Rust?",
+   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50773224",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 185,
+   "comments": 186,
+   "publishedAt": 1796476795000,
+   "isAI": false,
+   "score": 45.8,
    "hot": true
   },
   {
@@ -265,7 +307,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.5,
+   "score": 45.7,
    "hot": true
   },
   {
@@ -279,7 +321,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.5,
+   "score": 45.7,
    "hot": true
   },
   {
@@ -293,7 +335,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.3,
+   "score": 45.5,
    "hot": true
   },
   {
@@ -303,11 +345,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 583,
-   "comments": 199,
+   "engagement": 585,
+   "comments": 200,
    "publishedAt": 1796399069000,
    "isAI": false,
-   "score": 46.1,
+   "score": 45.4,
    "hot": false
   },
   {
@@ -321,21 +363,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.1,
-   "hot": true
-  },
-  {
-   "title": "Why not rewrite ESLint in Rust?",
-   "url": "https://github.com/eslint/eslint/discussions/21626",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50773224",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 167,
-   "comments": 162,
-   "publishedAt": 1796476795000,
-   "isAI": false,
-   "score": 45.7,
+   "score": 45.4,
    "hot": true
   },
   {
@@ -346,10 +374,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 267,
-   "comments": 150,
+   "comments": 151,
    "publishedAt": 1796392324000,
    "isAI": true,
-   "score": 45.7,
+   "score": 45.1,
    "hot": false
   },
   {
@@ -363,21 +391,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.3,
-   "hot": true
-  },
-  {
-   "title": "코딩과 바이브 코딩 사이의 스펙트럼",
-   "url": "https://news.hada.io/topic?id=38410&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "LLM 활용은 사용 여부의 이분법이 아니라 사람이 설계와 코드를 얼마나 이해하고 책임지는지 에 따른 연속적인 스펙트럼이며, 프로젝트 안에서도 작업별로 적절한 수준을 선택해야 함 기본 작업 방식으로는 LLM이 코드를 작성하고 사람이 전부 검토하며 설계와 구현을 책임지는 vibetyping 을 권장함 LLM은 코드 생성에는 능숙하지만 잘못된 추상화와 과잉 설계 를 선택할 수 있어, 장기간 발전시킬 프로덕션 시스템의 아키텍처를 감독 없이 맡기면 기술 부채가 빠르게 쌓일 수 있음 사람과 LLM이 독립적으로 설계를 구상해 비교 하고, 구현 ",
-   "publishedAt": 1796463378000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 44.9,
+   "score": 44.6,
    "hot": true
   },
   {
@@ -387,11 +401,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 366,
-   "comments": 344,
+   "engagement": 367,
+   "comments": 345,
    "publishedAt": 1796357652000,
    "isAI": true,
-   "score": 44.2,
+   "score": 43.6,
    "hot": false
   },
   {
@@ -405,7 +419,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 44,
+   "score": 43.4,
    "hot": false
   },
   {
@@ -415,11 +429,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 188,
-   "comments": 22,
+   "engagement": 192,
+   "comments": 23,
    "publishedAt": 1796452176000,
    "isAI": false,
-   "score": 43.6,
+   "score": 43.1,
    "hot": true
   },
   {
@@ -429,25 +443,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 125,
+   "engagement": 126,
    "comments": 52,
    "publishedAt": 1796412805000,
    "isAI": true,
-   "score": 42.5,
-   "hot": false
-  },
-  {
-   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-   "url": "https://github.com/weavon/weavon",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50762625",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 335,
-   "comments": 153,
-   "publishedAt": 1796400199000,
-   "isAI": false,
-   "score": 42.2,
+   "score": 41.9,
    "hot": false
   },
   {
@@ -461,8 +461,36 @@
    "comments": 106,
    "publishedAt": 1796329854000,
    "isAI": true,
-   "score": 42.2,
+   "score": 41.7,
    "hot": false
+  },
+  {
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50762625",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 335,
+   "comments": 155,
+   "publishedAt": 1796400199000,
+   "isAI": false,
+   "score": 41.6,
+   "hot": false
+  },
+  {
+   "title": "내 이름을 딴 Tailscale 백도어가 설치된 중고 5G 라우터를 샀다",
+   "url": "https://news.hada.io/topic?id=38431&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "중고로 구매한 Telstra 5G Modem 2 가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음 Tailscale 노드 등록 은 구매자가 판매자에게 처음 문의한 날, 거래에 합의하기도 전에 이뤄졌으며 키 만료도 비활성화돼 있었음 펌웨어에는 모든 인터페이스에서 접속을 받는 인증 없는 root Telnet 셸 도 있었으며, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음 같은 네트워크에서 다른 성을 붙",
+   "publishedAt": 1796499610000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.2,
+   "hot": true
   },
   {
    "title": "Git과 SSH에 PQC를 활성화했을 때 무엇이 망가졌나",
@@ -475,7 +503,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.4,
+   "score": 40.7,
    "hot": true
   },
   {
@@ -485,12 +513,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 210,
-   "comments": 178,
+   "engagement": 212,
+   "comments": 179,
    "publishedAt": 1796422360000,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.5,
    "hot": true
+  },
+  {
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50736464",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1000,
+   "comments": 238,
+   "publishedAt": 1796246760000,
+   "isAI": true,
+   "score": 40.4,
+   "hot": false
   },
   {
    "title": "BetterSPICE, 무료 오픈소스 SPICE 회로 시뮬레이터",
@@ -503,7 +545,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41,
+   "score": 40.3,
    "hot": true
   },
   {
@@ -517,22 +559,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41,
+   "score": 40.3,
    "hot": true
-  },
-  {
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50736464",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1000,
-   "comments": 237,
-   "publishedAt": 1796246760000,
-   "isAI": true,
-   "score": 40.8,
-   "hot": false
   },
   {
    "title": "Tinybrowser: A browser running directly in the browser",
@@ -541,11 +569,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 166,
+   "engagement": 170,
    "comments": 60,
    "publishedAt": 1796435321000,
    "isAI": false,
-   "score": 40.6,
+   "score": 40.2,
    "hot": true
   },
   {
@@ -559,7 +587,7 @@
    "comments": 1296,
    "publishedAt": 1796226747000,
    "isAI": false,
-   "score": 40.4,
+   "score": 40,
    "hot": false
   },
   {
@@ -570,10 +598,38 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 547,
-   "comments": 459,
+   "comments": 460,
    "publishedAt": 1796285918000,
    "isAI": true,
-   "score": 40.3,
+   "score": 39.9,
+   "hot": false
+  },
+  {
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50735572",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 880,
+   "comments": 567,
+   "publishedAt": 1796243334000,
+   "isAI": true,
+   "score": 39.5,
+   "hot": false
+  },
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "publishedAt": 1796502160000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 39.5,
    "hot": false
   },
   {
@@ -587,22 +643,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.2,
+   "score": 39.5,
    "hot": true
-  },
-  {
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50735572",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 880,
-   "comments": 567,
-   "publishedAt": 1796243334000,
-   "isAI": true,
-   "score": 39.9,
-   "hot": false
   },
   {
    "title": "Redmond WA Police secretly implemented AI mass surveillance",
@@ -615,7 +657,21 @@
    "comments": 242,
    "publishedAt": 1796331527000,
    "isAI": true,
-   "score": 39.7,
+   "score": 39.2,
+   "hot": false
+  },
+  {
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50744609",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 918,
+   "comments": 460,
+   "publishedAt": 1796300798000,
+   "isAI": false,
+   "score": 39.2,
    "hot": false
   },
   {
@@ -629,7 +685,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.7,
+   "score": 39.1,
    "hot": true
   },
   {
@@ -643,21 +699,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.7,
+   "score": 39,
    "hot": true
   },
   {
-   "title": "Cloudflare will be fully post-quantum in 2027",
-   "url": "https://blog.cloudflare.com/project-quantum-leap/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50744609",
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50754549",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 918,
-   "comments": 460,
-   "publishedAt": 1796300798000,
-   "isAI": false,
-   "score": 39.6,
+   "engagement": 213,
+   "comments": 211,
+   "publishedAt": 1796343785000,
+   "isAI": true,
+   "score": 38.9,
    "hot": false
   },
   {
@@ -671,21 +727,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 39.6,
-   "hot": false
-  },
-  {
-   "title": "Personal Finance in Claude",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50754549",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 212,
-   "comments": 211,
-   "publishedAt": 1796343785000,
-   "isAI": true,
-   "score": 39.4,
+   "score": 38.9,
    "hot": false
   },
   {
@@ -699,7 +741,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 38.4,
+   "score": 38,
    "hot": false
   },
   {
@@ -713,7 +755,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.1,
+   "score": 37.5,
    "hot": true
   },
   {
@@ -723,11 +765,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 511,
+   "engagement": 512,
    "comments": 99,
    "publishedAt": 1796322542000,
    "isAI": false,
-   "score": 37.9,
+   "score": 37.4,
    "hot": false
   },
   {
@@ -741,36 +783,8 @@
    "comments": 2,
    "publishedAt": 1796407319000,
    "isAI": false,
-   "score": 37.8,
+   "score": 37.3,
    "hot": false
-  },
-  {
-   "title": "Show GN: EyeChase - Mac과 Windows에서 쓸 수 있는 눈 운동 앱",
-   "url": "https://news.hada.io/topic?id=38412&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "안녕하세요. 지난번에 Mac용 눈 운동 앱 EyeGym을 소개했던 개발자입니다. EyeGym을 처음 출시했을 때는 Mac에서만 쓸 수 있었습니다. Windows를 사용하는 분들도 작업 중에 잠깐씩 눈을 쉬어갈 수 있으면 좋겠다고 생각해서, 이번에는 EyeChase라는 이름으로 앱을 처음부터 다시 만들었습니다. 운동을 시작하면 지금 쓰고 있는 화면 위에 움직이는 점이 나타납니다. 잠깐 그 점을 눈으로 따라가면 됩니다. Mac과 Windows를 오가며 쓰시는 분은 같은 계정으로 운동 기록을 이어서 볼 수 있습니다. 두 버전 모두 홈페이",
-   "publishedAt": 1796463745000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37.7,
-   "hot": true
-  },
-  {
-   "title": "Nvidia, 내부통제의 중대한 취약점으로 분기 보고서 제출 지연",
-   "url": "https://news.hada.io/topic?id=38411&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Nvidia 가 내부통제의 중대한 취약점으로 미국 증권거래위원회(SEC)에 분기 보고서를 기한 내 제출하지 못했다고 밝힘 Jensen Huang CEO 와 또 다른 고위 임원의 행위로 내부통제 취약점이 드러남 제출 지연 통지서 에서 경영진과 외부 감사인이 작성한 일부 과거 보고서를 더 이상 신뢰해서는 안 된다고 밝힘 해당 외부 감사인은 PricewaterhouseCoopers(PwC) 임 신뢰할 수 없다고 밝힌 보고서는 Nvidia의 내부 회계통제 효과성 을 확인한 보고서임 분기 보고서 제출 지연 Nvidia는 내부통제의 중대한 취",
-   "publishedAt": 1796463558000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37.7,
-   "hot": true
   },
   {
    "title": "Transferring human thoughts into Qwen",
@@ -783,7 +797,7 @@
    "comments": 130,
    "publishedAt": 1796304042000,
    "isAI": true,
-   "score": 37.4,
+   "score": 36.9,
    "hot": false
   },
   {
@@ -793,11 +807,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 142,
-   "comments": 185,
+   "engagement": 143,
+   "comments": 189,
    "publishedAt": 1796410666000,
    "isAI": false,
-   "score": 36.9,
+   "score": 36.5,
    "hot": false
   },
   {
@@ -811,7 +825,7 @@
    "comments": 261,
    "publishedAt": 1796334078000,
    "isAI": false,
-   "score": 36.6,
+   "score": 36.2,
    "hot": false
   },
   {
@@ -821,11 +835,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 151,
+   "engagement": 152,
    "comments": 50,
    "publishedAt": 1796332834000,
    "isAI": true,
-   "score": 36.4,
+   "score": 36,
    "hot": false
   },
   {
@@ -839,35 +853,7 @@
    "comments": 98,
    "publishedAt": 1796270154000,
    "isAI": true,
-   "score": 35.8,
-   "hot": false
-  },
-  {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "publishedAt": 1796306400000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 35.7,
-   "hot": false
-  },
-  {
-   "title": "Future of Software Is Open Source",
-   "url": "https://bexx.io/post/future-of-software-is-open-source/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50757204",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 205,
-   "comments": 167,
-   "publishedAt": 1796366096000,
-   "isAI": false,
-   "score": 35.6,
+   "score": 35.5,
    "hot": false
   },
   {
@@ -881,7 +867,35 @@
    "comments": 723,
    "publishedAt": 1796222079000,
    "isAI": true,
-   "score": 35.6,
+   "score": 35.3,
+   "hot": false
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "publishedAt": 1796306400000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": true,
+   "score": 35.3,
+   "hot": false
+  },
+  {
+   "title": "Future of Software Is Open Source",
+   "url": "https://bexx.io/post/future-of-software-is-open-source/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50757204",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 206,
+   "comments": 167,
+   "publishedAt": 1796366096000,
+   "isAI": false,
+   "score": 35.2,
    "hot": false
   },
   {
@@ -895,7 +909,7 @@
    "comments": 19,
    "publishedAt": 1796306545000,
    "isAI": true,
-   "score": 35.3,
+   "score": 34.9,
    "hot": false
   },
   {
@@ -909,7 +923,7 @@
    "comments": 304,
    "publishedAt": 1796212333000,
    "isAI": true,
-   "score": 34.6,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -923,7 +937,7 @@
    "comments": 717,
    "publishedAt": 1796147550000,
    "isAI": false,
-   "score": 34.2,
+   "score": 34,
    "hot": false
   },
   {
@@ -937,7 +951,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 34.2,
+   "score": 33.8,
    "hot": false
   },
   {
@@ -951,7 +965,7 @@
    "comments": 103,
    "publishedAt": 1796320790000,
    "isAI": true,
-   "score": 33.9,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -962,10 +976,38 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 474,
-   "comments": 437,
+   "comments": 438,
    "publishedAt": 1796270280000,
    "isAI": false,
-   "score": 33.8,
+   "score": 33.5,
+   "hot": false
+  },
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
+   "publishedAt": 1796500172000,
+   "source": "The Verge",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.4,
+   "hot": false
+  },
+  {
+   "title": "Am I a developer or just a good Googler? (2013)",
+   "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50755297",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 185,
+   "comments": 96,
+   "publishedAt": 1796348941000,
+   "isAI": false,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -979,21 +1021,21 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 33.6,
+   "score": 33.2,
    "hot": false
   },
   {
-   "title": "Am I a developer or just a good Googler? (2013)",
-   "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50755297",
+   "title": "The end of freelance web development",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50732864",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 184,
-   "comments": 96,
-   "publishedAt": 1796348941000,
+   "engagement": 628,
+   "comments": 522,
+   "publishedAt": 1796234441000,
    "isAI": false,
-   "score": 33.5,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1007,21 +1049,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 33.3,
-   "hot": false
-  },
-  {
-   "title": "The end of freelance web development",
-   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50732864",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 628,
-   "comments": 521,
-   "publishedAt": 1796234441000,
-   "isAI": false,
-   "score": 33.2,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1035,7 +1063,7 @@
    "comments": 201,
    "publishedAt": 1796176571000,
    "isAI": true,
-   "score": 33.1,
+   "score": 32.8,
    "hot": false
   },
   {
@@ -1049,7 +1077,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.7,
+   "score": 32.3,
    "hot": false
   },
   {
@@ -1063,7 +1091,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 32.6,
+   "score": 32.2,
    "hot": false
   },
   {
@@ -1077,49 +1105,7 @@
    "comments": 1758,
    "publishedAt": 1796226111000,
    "isAI": false,
-   "score": 32.3,
-   "hot": false
-  },
-  {
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self",
-   "publishedAt": 1796482800000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.3,
-   "hot": false
-  },
-  {
-   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50751763",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 187,
-   "comments": 80,
-   "publishedAt": 1796328919000,
-   "isAI": false,
-   "score": 32.2,
-   "hot": false
-  },
-  {
-   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50729675",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 243,
-   "comments": 273,
-   "publishedAt": 1796222885000,
-   "isAI": true,
-   "score": 32.1,
+   "score": 32,
    "hot": false
   },
   {
@@ -1133,7 +1119,35 @@
    "comments": 376,
    "publishedAt": 1796040568000,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.9,
+   "hot": false
+  },
+  {
+   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50751763",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 187,
+   "comments": 81,
+   "publishedAt": 1796328919000,
+   "isAI": false,
+   "score": 31.8,
+   "hot": false
+  },
+  {
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50729675",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 243,
+   "comments": 274,
+   "publishedAt": 1796222885000,
+   "isAI": true,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -1147,7 +1161,7 @@
    "comments": 373,
    "publishedAt": 1796139710000,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.7,
    "hot": false
   },
   {
@@ -1161,21 +1175,21 @@
    "comments": 440,
    "publishedAt": 1796079332000,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.7,
    "hot": false
   },
   {
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-   "publishedAt": 1796418162000,
-   "source": "TechCrunch AI",
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self",
+   "publishedAt": 1796482800000,
+   "source": "The Verge",
    "sourceType": "media",
    "lang": "en",
    "engagement": null,
-   "baseWeight": 32,
+   "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.7,
    "hot": false
   },
   {
@@ -1185,25 +1199,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 197,
-   "comments": 177,
+   "engagement": 198,
+   "comments": 179,
    "publishedAt": 1796235752000,
    "isAI": true,
-   "score": 31.7,
-   "hot": false
-  },
-  {
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "publishedAt": 1796241600000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 31.7,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1217,21 +1217,21 @@
    "comments": 208,
    "publishedAt": 1796142479000,
    "isAI": true,
-   "score": 31.6,
+   "score": 31.4,
    "hot": false
   },
   {
-   "title": "All software sucks (2007)",
-   "url": "https://harmful.cat-v.org/software/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50745164",
-   "source": "Hacker News",
-   "sourceType": "community",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "publishedAt": 1796241600000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
    "lang": "en",
-   "engagement": 218,
-   "comments": 264,
-   "publishedAt": 1796303816000,
-   "isAI": false,
-   "score": 31.5,
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": true,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1245,7 +1245,35 @@
    "comments": 193,
    "publishedAt": 1796115107000,
    "isAI": true,
-   "score": 31.5,
+   "score": 31.3,
+   "hot": false
+  },
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "publishedAt": 1796418162000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 31.3,
+   "hot": false
+  },
+  {
+   "title": "All software sucks (2007)",
+   "url": "https://harmful.cat-v.org/software/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50745164",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 218,
+   "comments": 264,
+   "publishedAt": 1796303816000,
+   "isAI": false,
+   "score": 31.1,
    "hot": false
   },
   {
@@ -1259,34 +1287,6 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": false,
-   "score": 30.9,
-   "hot": false
-  },
-  {
-   "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
-   "summary": "미국 정부가 AI 연구에 따른 기존 암호 체계의 보안 위험을 경고하자, 구글과 모질라가 디지털 인증서에 쓰이는 일부 암호 기술의 교체에 나섰다. 크롬은 내년 3월15일부터 특정 인증서를 사용하는 사이트에 보안 경고를 표시할 계획으로, 웹사이트 운영자들은 인증서 점검과 교체를 준비해야 한다.구글은 3일(현지시간) 공식 블로그를 통해 2027년 3월15일부터 ‘P-256’ 기반 전자서명 키를 사용하는 인증기관(CA)에 대한 신뢰를 중단할 계획이라고 밝혔다.해당 인증기관을 거쳐 검증되는 인증서를 사용하는 사이트에 접속하면 크롬에 전체 화",
-   "publishedAt": 1796463404000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 30.5,
-   "hot": false
-  },
-  {
-   "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
-   "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 솔루션스를 인수하기 위한 막바지 협상을 진행 중인 것으로 알려졌다. 지난해 독일 플랙트그룹을 인수한 데 이어 미국 데이터센터 냉각업체 인수를 추진하며 공조 사업을 확대하고 있다.블룸버그는 4일(현지시간) 소식통을 인용, 삼성전자가 모덱서스를 현금으로 인수하는 거래의 마무리 작업을 진행하고 있으며 이르면 다음 주 발표할 수 있다고 보도했다. 최종 결정은 내려지지 않았으며 협상이 결렬될 가능성도 있다.미국 위스콘신주에 본사를 둔 모덱서스는 지난달 모딘 매뉴팩처링에서 사명을 바꾼 열관리 전문기",
-   "publishedAt": 1796461500000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
    "score": 30.4,
    "hot": false
   },
@@ -1301,35 +1301,7 @@
    "comments": 241,
    "publishedAt": 1796068081000,
    "isAI": true,
-   "score": 30.3,
-   "hot": false
-  },
-  {
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "publishedAt": 1796299200000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": false,
-   "score": 30.3,
-   "hot": false
-  },
-  {
-   "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218142",
-   "summary": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 AI의 재귀적 자기개선(RSI)이 이미 시작됐으며, 앞으로 12개월 동안의 결정이 인류의 미래를 좌우할 것이라고 밝혔다. AI가 자체 연구개발에 본격적으로 활용되면 기존의 지수적 성장을 넘어 성능 개선 속도 자체가 급격하게 빨라질 수 있다는 전망도 나왔다.술레이먼 CEO는 지난달 30일 공개된 '포워드 퓨처' 인터뷰에서 AI의 RSI가 시작됐느냐는 질문에 \"이미 시작됐다\"고 답했다.특히 MS에서도 모델 개발 과정 전반에 AI 에이전트를 활용하고 있다고 밝혔다. AI가 데이터를 생",
-   "publishedAt": 1796460541000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 30.3,
+   "score": 30.1,
    "hot": false
   },
   {
@@ -1343,21 +1315,63 @@
    "comments": 186,
    "publishedAt": 1796227473000,
    "isAI": true,
-   "score": 30.2,
+   "score": 30,
    "hot": false
   },
   {
-   "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218141",
-   "summary": "딥시크와 문샷 AI, 미니맥스 등 중국의 대표적인 AI 모델 개발사들이 피지컬 AI 개발에 본격적으로 나섰다. 대형언어모델(LLM) 개발 과정에서 축적한 추론과 멀티모달 기술을 로봇에 적용하려는 것으로, 중국의 강점인 로봇 제조 기술과 파운데이션 모델 기술의 결합이라는 점에서 주목된다.4일(현지시간) 파이낸셜타임스(FT)와 중국 제일재경, 차이징 등에 따르면, 중국의 주요 AI 모델 개발사들이 최근 로봇 제어와 체화 지능(Embodied Intelligence) 분야의 전문 연구인력 확보에 나섰다.딥시크는 공식 홈페이지에 멀티모달",
-   "publishedAt": 1796458958000,
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "publishedAt": 1796299200000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": false,
+   "score": 30,
+   "hot": false
+  },
+  {
+   "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
+   "summary": "미국 정부가 AI 연구에 따른 기존 암호 체계의 보안 위험을 경고하자, 구글과 모질라가 디지털 인증서에 쓰이는 일부 암호 기술의 교체에 나섰다. 크롬은 내년 3월15일부터 특정 인증서를 사용하는 사이트에 보안 경고를 표시할 계획으로, 웹사이트 운영자들은 인증서 점검과 교체를 준비해야 한다.구글은 3일(현지시간) 공식 블로그를 통해 2027년 3월15일부터 ‘P-256’ 기반 전자서명 키를 사용하는 인증기관(CA)에 대한 신뢰를 중단할 계획이라고 밝혔다.해당 인증기관을 거쳐 검증되는 인증서를 사용하는 사이트에 접속하면 크롬에 전체 화",
+   "publishedAt": 1796463404000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 30.1,
+   "score": 30,
+   "hot": false
+  },
+  {
+   "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
+   "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 솔루션스를 인수하기 위한 막바지 협상을 진행 중인 것으로 알려졌다. 지난해 독일 플랙트그룹을 인수한 데 이어 미국 데이터센터 냉각업체 인수를 추진하며 공조 사업을 확대하고 있다.블룸버그는 4일(현지시간) 소식통을 인용, 삼성전자가 모덱서스를 현금으로 인수하는 거래의 마무리 작업을 진행하고 있으며 이르면 다음 주 발표할 수 있다고 보도했다. 최종 결정은 내려지지 않았으며 협상이 결렬될 가능성도 있다.미국 위스콘신주에 본사를 둔 모덱서스는 지난달 모딘 매뉴팩처링에서 사명을 바꾼 열관리 전문기",
+   "publishedAt": 1796461500000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 29.9,
+   "hot": false
+  },
+  {
+   "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218142",
+   "summary": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 AI의 재귀적 자기개선(RSI)이 이미 시작됐으며, 앞으로 12개월 동안의 결정이 인류의 미래를 좌우할 것이라고 밝혔다. AI가 자체 연구개발에 본격적으로 활용되면 기존의 지수적 성장을 넘어 성능 개선 속도 자체가 급격하게 빨라질 수 있다는 전망도 나왔다.술레이먼 CEO는 지난달 30일 공개된 '포워드 퓨처' 인터뷰에서 AI의 RSI가 시작됐느냐는 질문에 \"이미 시작됐다\"고 답했다.특히 MS에서도 모델 개발 과정 전반에 AI 에이전트를 활용하고 있다고 밝혔다. AI가 데이터를 생",
+   "publishedAt": 1796460541000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 29.8,
    "hot": false
   },
   {
@@ -1371,21 +1385,7 @@
    "comments": 207,
    "publishedAt": 1796232077000,
    "isAI": false,
-   "score": 30,
-   "hot": false
-  },
-  {
-   "title": "오픈AI, 직접 선정한 외부 안전성 평가기관의 접근 권한 제한 논란",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218140",
-   "summary": "오픈AI가 독립적인 AI 안전성 검증을 위해 직접 선정한 외부 평가기관으로부터 접근 권한을 제한하고 있다는 비판을 받았다. 최첨단 AI 모델의 학습 과정까지 외부에 개방하겠다고 발표한 지 한달도 지나지 않아 평가의 독립성과 기업의 영업비밀 보호 문제가 충돌했다.테크크런치는 4일(현지시간) AI 안전성 평가 전문기관인 아폴로 리서치와 오픈AI가 차세대 모델의 평가 범위를 놓고 공개적으로 갈등을 빚고 있다고 보도했다.알렉스 마인케 아폴로 리서치 연구 책임자는 3일 X를 통해 오픈AI가 평가 범위를 \"단일 모델의 학습 과정 중 일부\"로",
-   "publishedAt": 1796457745000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 30,
+   "score": 29.7,
    "hot": false
   },
   {
@@ -1399,7 +1399,7 @@
    "comments": 162,
    "publishedAt": 1796144120000,
    "isAI": false,
-   "score": 29.9,
+   "score": 29.7,
    "hot": false
   }
  ]
