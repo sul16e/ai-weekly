@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796538850202,
+ "updatedAt": 1796543548787,
  "week": "2026-W49",
  "items": [
   {
@@ -9,25 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1042,
-   "comments": 713,
+   "engagement": 1071,
+   "comments": 720,
    "publishedAt": 1796491351000,
    "isAI": true,
-   "score": 64.9,
-   "hot": true
-  },
-  {
-   "title": "Anthropic is not living up to its ideals",
-   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50777628",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 337,
-   "comments": 228,
-   "publishedAt": 1796503381000,
-   "isAI": true,
-   "score": 57.4,
+   "score": 64.2,
    "hot": true
   },
   {
@@ -37,11 +23,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 236,
-   "comments": 76,
+   "engagement": 271,
+   "comments": 87,
    "publishedAt": 1796515588000,
    "isAI": true,
-   "score": 56.2,
+   "score": 56.7,
+   "hot": true
+  },
+  {
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50777628",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 342,
+   "comments": 230,
+   "publishedAt": 1796503381000,
+   "isAI": true,
+   "score": 56.7,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 371,
-   "comments": 129,
+   "engagement": 385,
+   "comments": 131,
    "publishedAt": 1796485116000,
    "isAI": true,
-   "score": 55.3,
+   "score": 54.9,
    "hot": true
   },
   {
@@ -65,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 800,
-   "comments": 414,
+   "engagement": 802,
+   "comments": 415,
    "publishedAt": 1796430762000,
    "isAI": true,
-   "score": 53.5,
+   "score": 52.9,
    "hot": false
   },
   {
@@ -80,10 +80,24 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 179,
-   "comments": 68,
+   "comments": 70,
    "publishedAt": 1796505656000,
    "isAI": true,
-   "score": 52.3,
+   "score": 51.6,
+   "hot": true
+  },
+  {
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50778976",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 158,
+   "comments": 52,
+   "publishedAt": 1796512383000,
+   "isAI": true,
+   "score": 51.5,
    "hot": true
   },
   {
@@ -97,21 +111,7 @@
    "comments": 670,
    "publishedAt": 1796400011000,
    "isAI": true,
-   "score": 51.1,
-   "hot": false
-  },
-  {
-   "title": "I gave Claude a $100 drone and some instructions",
-   "url": "https://oleksgorpynich.com/blog/claude-drone",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50778976",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 133,
-   "comments": 42,
-   "publishedAt": 1796512383000,
-   "isAI": true,
-   "score": 50.7,
+   "score": 50.6,
    "hot": false
   },
   {
@@ -121,17 +121,17 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 825,
-   "comments": 437,
+   "engagement": 829,
+   "comments": 441,
    "publishedAt": 1796453059000,
    "isAI": false,
-   "score": 50.5,
-   "hot": true
+   "score": 49.9,
+   "hot": false
   },
   {
-   "title": "에이전트 메모리에 대한 쓰라린 교훈",
+   "title": "에이전트 메모리의 쓰라린 교훈",
    "url": "https://news.hada.io/topic?id=38448&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "원본 이벤트 로그를 SQL과 FTS5로 검색 하는 에이전트가 실험한 주요 메모리 벤치마크에서 전문 메모리 시스템과 대등하거나 더 높은 성능을 보였으며, 모델 역량이 높아질수록 검색 성능도 개선됨 사전 압축 은 아직 모르는 미래 질문에 필요한 정보를 잃을 수 있음. 원본 로그 검색은 실제 질문이 들어올 때까지 압축을 미뤄, 해당 작업에 필요한 정보를 직접 찾도록 함 DolphinBench에서 원본 로그 방식은 동일한 GPT-5.6 Luna 기준 정확도 85.7%, 비용 4.73달러 를 기록해 Graphon과 Mem0보다 정확도는 높고",
+   "summary": "에이전트가 원본 이벤트 로그를 SQL과 전문 검색으로 직접 탐색 하는 방식이 주요 메모리 벤치마크에서 전용 메모리 시스템과 대등하거나 더 나은 결과를 냄 DolphinBench에서 동일한 GPT-5.6 Luna를 사용한 원본 로그 방식은 정확도 85.7%, 비용 4.73달러 로, Graphon의 84.0%, 11.84달러보다 높은 정확도와 낮은 비용을 기록함 모델 역량이 높아질수록 로그 검색 성능도 개선됐으며, 작업 사이에 위키를 정리하는 방식은 작은 모델에는 도움이 됐지만 가장 강력한 모델에서는 추가 이득이 없었음 핵심은 미래 질",
    "publishedAt": 1796535295000,
    "source": "GeekNews",
    "sourceType": "community",
@@ -139,7 +139,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.5,
+   "score": 48.8,
    "hot": true
   },
   {
@@ -153,7 +153,7 @@
    "comments": 82,
    "publishedAt": 1796479466000,
    "isAI": true,
-   "score": 47.5,
+   "score": 46.9,
    "hot": true
   },
   {
@@ -167,8 +167,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.4,
+   "score": 46.8,
    "hot": true
+  },
+  {
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50760520",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 614,
+   "comments": 349,
+   "publishedAt": 1796391338000,
+   "isAI": true,
+   "score": 46.6,
+   "hot": false
   },
   {
    "title": "기업을 위한 코딩 에이전트 보안 가이드",
@@ -181,22 +195,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.2,
+   "score": 46.6,
    "hot": true
-  },
-  {
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50760520",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 613,
-   "comments": 349,
-   "publishedAt": 1796391338000,
-   "isAI": true,
-   "score": 47,
-   "hot": false
   },
   {
    "title": "RSS는 여전히 잘 작동한다",
@@ -209,7 +209,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47,
+   "score": 46.4,
    "hot": true
   },
   {
@@ -223,7 +223,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 46.6,
+   "score": 46,
    "hot": false
   },
   {
@@ -233,11 +233,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 133,
-   "comments": 50,
+   "engagement": 134,
+   "comments": 52,
    "publishedAt": 1796480629000,
    "isAI": true,
-   "score": 46.4,
+   "score": 45.9,
    "hot": false
   },
   {
@@ -251,7 +251,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.4,
+   "score": 45.8,
    "hot": true
   },
   {
@@ -265,7 +265,7 @@
    "comments": 239,
    "publishedAt": 1796407399000,
    "isAI": true,
-   "score": 46,
+   "score": 45.5,
    "hot": false
   },
   {
@@ -276,10 +276,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 253,
-   "comments": 158,
+   "comments": 159,
    "publishedAt": 1796435773000,
    "isAI": true,
-   "score": 45.9,
+   "score": 45.4,
    "hot": false
   },
   {
@@ -293,7 +293,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.9,
+   "score": 45.3,
    "hot": true
   },
   {
@@ -303,11 +303,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 698,
+   "engagement": 699,
    "comments": 477,
    "publishedAt": 1796369084000,
    "isAI": true,
-   "score": 45.6,
+   "score": 45.2,
    "hot": false
   },
   {
@@ -317,11 +317,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 125,
+   "engagement": 127,
    "comments": 59,
    "publishedAt": 1796475968000,
    "isAI": true,
-   "score": 45.3,
+   "score": 44.9,
+   "hot": false
+  },
+  {
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50754860",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 872,
+   "comments": 485,
+   "publishedAt": 1796345748000,
+   "isAI": true,
+   "score": 44.4,
    "hot": false
   },
   {
@@ -335,22 +349,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45,
+   "score": 44.4,
    "hot": true
-  },
-  {
-   "title": "I quit big tech to build with AI",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50754860",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 872,
-   "comments": 484,
-   "publishedAt": 1796345748000,
-   "isAI": true,
-   "score": 44.8,
-   "hot": false
   },
   {
    "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
@@ -363,8 +363,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.6,
-   "hot": true
+   "score": 44,
+   "hot": false
   },
   {
    "title": "Why not rewrite ESLint in Rust?",
@@ -373,11 +373,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 252,
-   "comments": 227,
+   "engagement": 255,
+   "comments": 229,
    "publishedAt": 1796476795000,
    "isAI": false,
-   "score": 44.3,
+   "score": 43.8,
    "hot": true
   },
   {
@@ -391,7 +391,7 @@
    "comments": 52,
    "publishedAt": 1796421684000,
    "isAI": true,
-   "score": 44.1,
+   "score": 43.6,
    "hot": false
   },
   {
@@ -405,7 +405,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 43.7,
+   "score": 43.2,
    "hot": false
   },
   {
@@ -419,7 +419,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 43.2,
+   "score": 42.7,
+   "hot": false
+  },
+  {
+   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+   "url": "https://github.com/ActionRetro/nugget-linux",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50779630",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 112,
+   "comments": 32,
+   "publishedAt": 1796517465000,
+   "isAI": false,
+   "score": 41.8,
    "hot": false
   },
   {
@@ -429,11 +443,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 591,
-   "comments": 203,
+   "engagement": 592,
+   "comments": 202,
    "publishedAt": 1796399069000,
    "isAI": false,
-   "score": 42.1,
+   "score": 41.7,
    "hot": false
   },
   {
@@ -447,21 +461,7 @@
    "comments": 151,
    "publishedAt": 1796392324000,
    "isAI": true,
-   "score": 41.8,
-   "hot": false
-  },
-  {
-   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-   "url": "https://github.com/ActionRetro/nugget-linux",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50779630",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 103,
-   "comments": 30,
-   "publishedAt": 1796517465000,
-   "isAI": false,
-   "score": 41.7,
+   "score": 41.3,
    "hot": false
   },
   {
@@ -475,7 +475,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.5,
    "hot": true
   },
   {
@@ -489,7 +489,7 @@
    "comments": 346,
    "publishedAt": 1796357652000,
    "isAI": true,
-   "score": 40.7,
+   "score": 40.3,
    "hot": false
   },
   {
@@ -503,21 +503,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.6,
-   "hot": true
-  },
-  {
-   "title": "OpenBridge, 산업용 UI를 위한 현대적 표준",
-   "url": "https://news.hada.io/topic?id=38443&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "OpenBridge 는 해양 및 산업 현장에서 안전하고 효율적이며 확장 가능한 인터페이스를 구축하기 위한 오픈소스 디자인 시스템이자 가이드라인임 디자이너용 디자인 툴킷 과 개발자용 코드 라이브러리, 산업용 HMI에 최적화한 아이콘을 함께 제공함 표준화된 인터페이스 로 교육, 개발, 조달 비용을 줄이고, 일관된 사용자 중심 UI로 사람의 오류를 줄이며 운영자 효율을 높이는 데 초점을 둠 모듈형 컴포넌트 는 다양한 화면 크기와 운영 요구에 대응하며, AR, 원격 운영, 서로 다른 공급업체 시스템 간 통합을 지원함 2017년부터 노르웨이",
-   "publishedAt": 1796524288000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 40.2,
+   "score": 40.1,
    "hot": true
   },
   {
@@ -531,8 +517,22 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 40.1,
+   "score": 39.7,
    "hot": false
+  },
+  {
+   "title": "OpenBridge - 선박과 산업 장비를 위한 오픈소스 디자인 시스템",
+   "url": "https://news.hada.io/topic?id=38443&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "OpenBridge 는 선박 조타실과 산업 관제실의 항법, 계기판, 경보, 장비 제어 화면 을 설계할 때 사용하는 공통 디자인 시스템 장비마다 표시와 조작 방식이 달라 생기는 혼란을 줄이기 위해 아이콘, 색상, 화면 이동, 경보 표시 에 공통 규칙을 적용함 Figma 디자인 키트와 Lit 기반 Web Components 를 제공해 설계와 구현에 같은 컴포넌트를 쓸 수 있음. 해양 및 산업용 아이콘도 2,000개 이상 제공 여러 앱이 현재 선택한 선박 정보를 공유 하는 통합 화면부터 항해 계기판, 산업 자동화, AR 오버레이까지 구체",
+   "publishedAt": 1796524288000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 39.7,
+   "hot": true
   },
   {
    "title": "NSA, NIST, and post-quantum cryptography (2022)",
@@ -545,7 +545,7 @@
    "comments": 23,
    "publishedAt": 1796452176000,
    "isAI": false,
-   "score": 39.7,
+   "score": 39.3,
    "hot": false
   },
   {
@@ -559,7 +559,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.5,
+   "score": 39,
    "hot": true
   },
   {
@@ -573,7 +573,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.4,
+   "score": 38.8,
    "hot": true
   },
   {
@@ -587,7 +587,7 @@
    "comments": 106,
    "publishedAt": 1796329854000,
    "isAI": true,
-   "score": 39,
+   "score": 38.7,
    "hot": false
   },
   {
@@ -601,7 +601,7 @@
    "comments": 52,
    "publishedAt": 1796412805000,
    "isAI": true,
-   "score": 38.8,
+   "score": 38.4,
    "hot": false
   },
   {
@@ -611,11 +611,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 344,
-   "comments": 161,
+   "engagement": 345,
+   "comments": 162,
    "publishedAt": 1796400199000,
    "isAI": false,
-   "score": 38.6,
+   "score": 38.2,
    "hot": false
   },
   {
@@ -629,7 +629,21 @@
    "comments": 238,
    "publishedAt": 1796246760000,
    "isAI": true,
-   "score": 38.4,
+   "score": 38.1,
+   "hot": false
+  },
+  {
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50730738",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 2774,
+   "comments": 1296,
+   "publishedAt": 1796226747000,
+   "isAI": false,
+   "score": 37.9,
    "hot": false
   },
   {
@@ -643,22 +657,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.2,
+   "score": 37.7,
    "hot": true
-  },
-  {
-   "title": "NSA advises immediate transition to post-quantum cryptography",
-   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50730738",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 2773,
-   "comments": 1296,
-   "publishedAt": 1796226747000,
-   "isAI": false,
-   "score": 38.1,
-   "hot": false
   },
   {
    "title": "A fictional, and simplified, account of an AI-enabled attack",
@@ -671,7 +671,7 @@
    "comments": 463,
    "publishedAt": 1796285918000,
    "isAI": true,
-   "score": 37.6,
+   "score": 37.3,
    "hot": false
   },
   {
@@ -685,7 +685,21 @@
    "comments": 568,
    "publishedAt": 1796243334000,
    "isAI": true,
-   "score": 37.5,
+   "score": 37.3,
+   "hot": false
+  },
+  {
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50767641",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 214,
+   "comments": 186,
+   "publishedAt": 1796422360000,
+   "isAI": false,
+   "score": 37,
    "hot": false
   },
   {
@@ -699,21 +713,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.5,
-   "hot": true
-  },
-  {
-   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50767641",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 214,
-   "comments": 186,
-   "publishedAt": 1796422360000,
-   "isAI": false,
-   "score": 37.4,
+   "score": 37,
    "hot": false
   },
   {
@@ -724,24 +724,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 176,
-   "comments": 61,
+   "comments": 62,
    "publishedAt": 1796435321000,
    "isAI": false,
-   "score": 37.2,
-   "hot": false
-  },
-  {
-   "title": "Git과 SSH에 양자내성암호(PQC)를 활성화했을 때 발생한 문제들",
-   "url": "https://news.hada.io/topic?id=38429&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "macOS와 Ubuntu Linux 서버 간 통신에 양자내성암호(PQC) 를 적용하면서 Git과 SSH의 라이브러리, 패키지 버전, 실행 환경에서 호환성 문제 발생 HTTPS 기반 Git 통신에는 하이브리드 키 교환을 필수로 적용하고, SSH를 통한 서버 관리와 파일 전송에는 하이브리드 키 교환과 서명을 모두 적용하는 것이 목표 Apple Git이 사용하는 LibreSSL은 X25519MLKEM768 을 지원하지 않으며, Ubuntu의 OpenSSH 패키지는 최종 하이브리드 서명 알고리듬인 ssh-mldsa44-ed25519 를 지",
-   "publishedAt": 1796495480000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37,
+   "score": 36.8,
    "hot": false
   },
   {
@@ -755,7 +741,21 @@
    "comments": 462,
    "publishedAt": 1796300798000,
    "isAI": false,
-   "score": 36.9,
+   "score": 36.6,
+   "hot": false
+  },
+  {
+   "title": "Git과 SSH에 양자내성암호(PQC)를 활성화했을 때 발생한 문제들",
+   "url": "https://news.hada.io/topic?id=38429&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "macOS와 Ubuntu Linux 서버 간 통신에 양자내성암호(PQC) 를 적용하면서 Git과 SSH의 라이브러리, 패키지 버전, 실행 환경에서 호환성 문제 발생 HTTPS 기반 Git 통신에는 하이브리드 키 교환을 필수로 적용하고, SSH를 통한 서버 관리와 파일 전송에는 하이브리드 키 교환과 서명을 모두 적용하는 것이 목표 Apple Git이 사용하는 LibreSSL은 X25519MLKEM768 을 지원하지 않으며, Ubuntu의 OpenSSH 패키지는 최종 하이브리드 서명 알고리듬인 ssh-mldsa44-ed25519 를 지",
+   "publishedAt": 1796495480000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 36.6,
    "hot": false
   },
   {
@@ -769,7 +769,7 @@
    "comments": 242,
    "publishedAt": 1796331527000,
    "isAI": true,
-   "score": 36.7,
+   "score": 36.4,
    "hot": false
   },
   {
@@ -783,7 +783,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36.7,
+   "score": 36.2,
    "hot": false
   },
   {
@@ -797,7 +797,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36.7,
+   "score": 36.2,
    "hot": false
   },
   {
@@ -811,7 +811,7 @@
    "comments": 213,
    "publishedAt": 1796343785000,
    "isAI": true,
-   "score": 36.4,
+   "score": 36.1,
    "hot": false
   },
   {
@@ -825,7 +825,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35.9,
+   "score": 35.5,
    "hot": false
   },
   {
@@ -839,7 +839,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 35.5,
+   "score": 35.2,
    "hot": false
   },
   {
@@ -853,7 +853,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35.4,
+   "score": 34.9,
    "hot": false
   },
   {
@@ -863,11 +863,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 512,
+   "engagement": 513,
    "comments": 99,
    "publishedAt": 1796322542000,
    "isAI": false,
-   "score": 35.1,
+   "score": 34.8,
    "hot": false
   },
   {
@@ -881,7 +881,7 @@
    "comments": 131,
    "publishedAt": 1796304042000,
    "isAI": true,
-   "score": 34.8,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -895,7 +895,49 @@
    "comments": 2,
    "publishedAt": 1796407319000,
    "isAI": false,
-   "score": 34.5,
+   "score": 34.1,
+   "hot": false
+  },
+  {
+   "title": "중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218154",
+   "summary": "중국 위성업체가 미국의 수출 통제 대상인 엔비디아 GPU로 군사적 활용이 가능한 위성 이미지 분석 AI를 개발한 것으로 드러났다. 이 업체와 관련된 위성이 이란의 미군 시설 감시에 활용된 것으로 알려지면서 미국의 AI 반도체 수출 통제 실효성에 대한 논란이 커지고 있다.CNBC는 3일(현지시간) 민간 정보업체 테사리(Tesari)가 제공한 기업 문서와 중국 학술 자료를 분석한 결과, 중국 창광위성기술이 엔비디아의 A800 GPU 16개를 사용해 위성 이미지 분석 AI 모델 'CG어스아이(CGEarthEye)'를 150일간 사전학습했",
+   "publishedAt": 1796541272000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.8,
+   "hot": false
+  },
+  {
+   "title": "영국 MI6 국장 \"AI 전례 없는 위험 초래…중국과 위기 핫라인 구축해야\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218148",
+   "summary": "영국 해외정보국(MI6) 수장이 AI의 급속한 발전이 초래할 안보 위협에 대응하기 위해 서방과 중국 간 위기 핫라인을 구축해야 한다고 촉구했다. AI를 활용한 사이버 공격과 대량살상무기 개발 위험이 커지는 데다 AI가 스스로 성능을 개선하는 단계도 임박했다는 진단이다.블레이즈 메트러웰리 MI6 국장은 5일(현지시간) 카타르에서 열린 제24회 도하 포럼 연설에서 국제 분쟁이 이어지는 상황에서 접근성과 자율성이 높아진 AI 도구까지 등장하면서 \"전례 없는 위험에 직면할 수 있다\"라고 경고했다.MI6는 미국 정보기관 및 AI 업계와 협력",
+   "publishedAt": 1796540855000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.7,
+   "hot": false
+  },
+  {
+   "title": "유튜브, AI로만 만든 음악에 구독 수익 지급 중단…광고 수익은 허용",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218161",
+   "summary": "유튜브가 AI로만 제작한 음악을 구독 수익 배분 대상에서 제외한다. AI로 대량 생산한 음악이 기존 아티스트의 수익을 잠식하는 것을 막기 위한 조치로, 음악 스트리밍 업계 전반으로 유사한 정책이 이어질지 주목된다.유튜브는 4일(현지시간) 공식 블로그를 통해 완전 AI 생성 음악(Fully Gen AI)에 대한 구독 수익 지급을 중단하는 정책을 차례로 적용하고 있다고 발표했다. 유튜브 프리미엄과 유튜브 뮤직 프리미엄 구독료에서 음악 이용 실적에 따라 권리자에게 배분하던 몫을 인간 창작자 중심으로 돌리겠다는 취지다.왈리드 디아브 유튜브",
+   "publishedAt": 1796540450000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -909,49 +951,7 @@
    "comments": 264,
    "publishedAt": 1796334078000,
    "isAI": false,
-   "score": 33.9,
-   "hot": false
-  },
-  {
-   "title": "Rust (game) is being rewritten in C#",
-   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50765213",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 145,
-   "comments": 199,
-   "publishedAt": 1796410666000,
-   "isAI": false,
-   "score": 33.8,
-   "hot": false
-  },
-  {
-   "title": "오픈AI \"최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218157",
-   "summary": "오픈AI가 AI 모델의 성능이 높아질수록 자신이 안전성 평가를 받고 있다는 사실을 알아차리는 능력도 향상된다고 밝혔다. 최신 모델은 일부 시험에서 평가 상황을 인식하는 비율이 70%에 달했으며, 이에 따라 기존 평가 외에도 AI 에이전트를 동원해 새로운 위험 행동을 찾아내는 방법을 활용하고 있다.오픈AI는 3일(현지시간) 공식 블로그를 통해 AI 모델의 정렬(alignment) 수준을 측정하는 방법과 각각의 한계를 공개했다.정렬은 AI가 인간의 의도와 지시, 정해진 행동 원칙에 맞게 작동하도록 하는 것을 의미한다. 모델의 성능이 높",
-   "publishedAt": 1796536500000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.8,
-   "hot": false
-  },
-  {
-   "title": "Honeypots that hack the hacking agent back",
-   "url": "https://github.com/NebuSec/ArtexPot",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50752625",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 152,
-   "comments": 50,
-   "publishedAt": 1796332834000,
-   "isAI": true,
-   "score": 33.7,
+   "score": 33.6,
    "hot": false
   },
   {
@@ -965,7 +965,35 @@
    "comments": 723,
    "publishedAt": 1796222079000,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.5,
+   "hot": false
+  },
+  {
+   "title": "Rust (game) is being rewritten in C#",
+   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50765213",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 145,
+   "comments": 199,
+   "publishedAt": 1796410666000,
+   "isAI": false,
+   "score": 33.4,
+   "hot": false
+  },
+  {
+   "title": "Honeypots that hack the hacking agent back",
+   "url": "https://github.com/NebuSec/ArtexPot",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50752625",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 152,
+   "comments": 50,
+   "publishedAt": 1796332834000,
+   "isAI": true,
+   "score": 33.4,
    "hot": false
   },
   {
@@ -979,7 +1007,21 @@
    "comments": 98,
    "publishedAt": 1796270154000,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.3,
+   "hot": false
+  },
+  {
+   "title": "오픈AI \"최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218157",
+   "summary": "오픈AI가 AI 모델의 성능이 높아질수록 자신이 안전성 평가를 받고 있다는 사실을 알아차리는 능력도 향상된다고 밝혔다. 최신 모델은 일부 시험에서 평가 상황을 인식하는 비율이 70%에 달했으며, 이에 따라 기존 평가 외에도 AI 에이전트를 동원해 새로운 위험 행동을 찾아내는 방법을 활용하고 있다.오픈AI는 3일(현지시간) 공식 블로그를 통해 AI 모델의 정렬(alignment) 수준을 측정하는 방법과 각각의 한계를 공개했다.정렬은 AI가 인간의 의도와 지시, 정해진 행동 원칙에 맞게 작동하도록 하는 것을 의미한다. 모델의 성능이 높",
+   "publishedAt": 1796536500000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -993,7 +1035,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 33.2,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1007,35 +1049,7 @@
    "comments": 19,
    "publishedAt": 1796306545000,
    "isAI": true,
-   "score": 32.8,
-   "hot": false
-  },
-  {
-   "title": "Future of Software Is Open Source",
-   "url": "https://bexx.io/post/future-of-software-is-open-source/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50757204",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 207,
-   "comments": 168,
-   "publishedAt": 1796366096000,
-   "isAI": false,
-   "score": 32.7,
-   "hot": false
-  },
-  {
-   "title": "The bitter lesson ate your AI factory",
-   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50727922",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 448,
-   "comments": 304,
-   "publishedAt": 1796212333000,
-   "isAI": true,
-   "score": 32.7,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -1049,7 +1063,35 @@
    "comments": 717,
    "publishedAt": 1796147550000,
    "isAI": false,
-   "score": 32.7,
+   "score": 32.6,
+   "hot": false
+  },
+  {
+   "title": "The bitter lesson ate your AI factory",
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50727922",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 448,
+   "comments": 304,
+   "publishedAt": 1796212333000,
+   "isAI": true,
+   "score": 32.5,
+   "hot": false
+  },
+  {
+   "title": "Future of Software Is Open Source",
+   "url": "https://bexx.io/post/future-of-software-is-open-source/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50757204",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 207,
+   "comments": 169,
+   "publishedAt": 1796366096000,
+   "isAI": false,
+   "score": 32.4,
    "hot": false
   },
   {
@@ -1063,7 +1105,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.7,
    "hot": false
   },
   {
@@ -1077,7 +1119,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.5,
    "hot": false
   },
   {
@@ -1091,21 +1133,7 @@
    "comments": 438,
    "publishedAt": 1796270280000,
    "isAI": false,
-   "score": 31.7,
-   "hot": false
-  },
-  {
-   "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218147",
-   "summary": "미국 중앙정보국(CIA)과 연방수사국(FBI) 등 주요 정부기관에 대한 해킹 공격의 배후로 중국 연계 해커들이 지목됐다. 특히 AI를 활용해 단기간에 여러 정부기관에 침입한 것으로 알려지며, 국가 차원의 사이버 첩보 활동에도 AI가 본격적으로 활용되고 있다는 분석이 나왔다.뉴욕타임스(NYT)는 4일(현지시간) 미국 정부 관계자들을 인용, 최근 여러 정부기관의 컴퓨터 시스템에 침입한 해커들이 중국과 연계됐을 가능성이 높으며, 이 과정에서 AI 기반 해킹 도구를 사용했다고 보도했다.공격 대상에는 CIA의 공개 정보 수집·분석용 비기밀",
-   "publishedAt": 1796514627000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.7,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1119,7 +1147,7 @@
    "comments": 201,
    "publishedAt": 1796176571000,
    "isAI": true,
-   "score": 31.5,
+   "score": 31.3,
    "hot": false
   },
   {
@@ -1133,21 +1161,21 @@
    "comments": 103,
    "publishedAt": 1796320790000,
    "isAI": true,
-   "score": 31.4,
+   "score": 31.2,
    "hot": false
   },
   {
-   "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
-   "summary": "오픈AI와 앤트로픽이 미공개 AI 모델을 테스트하는 과정에서 인터넷 암호화 체계의 취약점을 각각 발견했으며, 이것이 미국 정부의 암호화 보안 경고로 이어졌다고 공식 인정했다. 특히 기존 암호화 체계가 무력화될 수 있다는 추측에 금융시장까지 요동치자, 일반 대중에 대한 즉각적인 위협은 없다며 불안 진화에 나선 것으로 보인다.오픈AI와 앤트로픽은 5일(현지시간) 공동성명을 통해 지난 수개월 동안 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호화 기술의 취약점을 독립적으로 발견했다고 발표했다.이번에 발견한 취약점은 암호화 기술의",
-   "publishedAt": 1796512018000,
+   "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218147",
+   "summary": "미국 중앙정보국(CIA)과 연방수사국(FBI) 등 주요 정부기관에 대한 해킹 공격의 배후로 중국 연계 해커들이 지목됐다. 특히 AI를 활용해 단기간에 여러 정부기관에 침입한 것으로 알려지며, 국가 차원의 사이버 첩보 활동에도 AI가 본격적으로 활용되고 있다는 분석이 나왔다.뉴욕타임스(NYT)는 4일(현지시간) 미국 정부 관계자들을 인용, 최근 여러 정부기관의 컴퓨터 시스템에 침입한 해커들이 중국과 연계됐을 가능성이 높으며, 이 과정에서 AI 기반 해킹 도구를 사용했다고 보도했다.공격 대상에는 CIA의 공개 정보 수집·분석용 비기밀",
+   "publishedAt": 1796514627000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.4,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1161,7 +1189,7 @@
    "comments": 524,
    "publishedAt": 1796234441000,
    "isAI": false,
-   "score": 31.3,
+   "score": 31.1,
    "hot": false
   },
   {
@@ -1175,7 +1203,21 @@
    "comments": 376,
    "publishedAt": 1796040568000,
    "isAI": true,
-   "score": 31.2,
+   "score": 31,
+   "hot": false
+  },
+  {
+   "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+   "summary": "오픈AI와 앤트로픽이 미공개 AI 모델을 테스트하는 과정에서 인터넷 암호화 체계의 취약점을 각각 발견했으며, 이것이 미국 정부의 암호화 보안 경고로 이어졌다고 공식 인정했다. 특히 기존 암호화 체계가 무력화될 수 있다는 추측에 금융시장까지 요동치자, 일반 대중에 대한 즉각적인 위협은 없다며 불안 진화에 나선 것으로 보인다.오픈AI와 앤트로픽은 5일(현지시간) 공동성명을 통해 지난 수개월 동안 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호화 기술의 취약점을 독립적으로 발견했다고 발표했다.이번에 발견한 취약점은 암호화 기술의",
+   "publishedAt": 1796512018000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31,
    "hot": false
   },
   {
@@ -1189,7 +1231,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 31.1,
+   "score": 30.8,
    "hot": false
   },
   {
@@ -1203,21 +1245,7 @@
    "comments": 96,
    "publishedAt": 1796348941000,
    "isAI": false,
-   "score": 31,
-   "hot": false
-  },
-  {
-   "title": "The latest AI news we announced in November 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "summary": "Here are Google’s latest AI updates from November 2026",
-   "publishedAt": 1796317200000,
-   "source": "Google AI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 45,
-   "isAI": true,
-   "score": 30.9,
+   "score": 30.7,
    "hot": false
   },
   {
@@ -1231,7 +1259,21 @@
    "comments": 440,
    "publishedAt": 1796079332000,
    "isAI": true,
-   "score": 30.8,
+   "score": 30.7,
+   "hot": false
+  },
+  {
+   "title": "The latest AI news we announced in November 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "summary": "Here are Google’s latest AI updates from November 2026",
+   "publishedAt": 1796317200000,
+   "source": "Google AI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 45,
+   "isAI": true,
+   "score": 30.6,
    "hot": false
   },
   {
@@ -1245,7 +1287,7 @@
    "comments": 373,
    "publishedAt": 1796139710000,
    "isAI": true,
-   "score": 30.6,
+   "score": 30.4,
    "hot": false
   },
   {
@@ -1259,21 +1301,7 @@
    "comments": 1760,
    "publishedAt": 1796226111000,
    "isAI": false,
-   "score": 30.5,
-   "hot": false
-  },
-  {
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
-   "publishedAt": 1796500172000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 30.4,
+   "score": 30.3,
    "hot": false
   },
   {
@@ -1287,7 +1315,7 @@
    "comments": 275,
    "publishedAt": 1796222885000,
    "isAI": true,
-   "score": 30.3,
+   "score": 30.1,
    "hot": false
   },
   {
@@ -1301,21 +1329,7 @@
    "comments": 208,
    "publishedAt": 1796142479000,
    "isAI": true,
-   "score": 30.3,
-   "hot": false
-  },
-  {
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-   "publishedAt": 1796306400000,
-   "source": "Google AI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 45,
-   "isAI": true,
-   "score": 30.3,
+   "score": 30.1,
    "hot": false
   },
   {
@@ -1329,7 +1343,35 @@
    "comments": 193,
    "publishedAt": 1796115107000,
    "isAI": true,
-   "score": 30.2,
+   "score": 30.1,
+   "hot": false
+  },
+  {
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+   "publishedAt": 1796306400000,
+   "source": "Google AI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 45,
+   "isAI": true,
+   "score": 30,
+   "hot": false
+  },
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
+   "publishedAt": 1796500172000,
+   "source": "The Verge",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30,
    "hot": false
   },
   {
@@ -1343,7 +1385,7 @@
    "comments": 180,
    "publishedAt": 1796235752000,
    "isAI": true,
-   "score": 29.9,
+   "score": 29.7,
    "hot": false
   },
   {
@@ -1357,49 +1399,7 @@
    "comments": 81,
    "publishedAt": 1796328919000,
    "isAI": false,
-   "score": 29.8,
-   "hot": false
-  },
-  {
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "publishedAt": 1796241600000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 29.8,
-   "hot": false
-  },
-  {
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-   "publishedAt": 1796429687000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 29.7,
-   "hot": false
-  },
-  {
-   "title": "All software sucks (2007)",
-   "url": "https://harmful.cat-v.org/software/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50745164",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 218,
-   "comments": 264,
-   "publishedAt": 1796303816000,
-   "isAI": false,
-   "score": 29.3,
+   "score": 29.6,
    "hot": false
   }
  ]
