@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796535196886,
+ "updatedAt": 1796538850202,
  "week": "2026-W49",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1022,
-   "comments": 705,
+   "engagement": 1042,
+   "comments": 713,
    "publishedAt": 1796491351000,
    "isAI": true,
-   "score": 65.4,
+   "score": 64.9,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 329,
-   "comments": 224,
+   "engagement": 337,
+   "comments": 228,
    "publishedAt": 1796503381000,
    "isAI": true,
-   "score": 57.8,
+   "score": 57.4,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 206,
-   "comments": 67,
+   "engagement": 236,
+   "comments": 76,
    "publishedAt": 1796515588000,
    "isAI": true,
-   "score": 55.6,
+   "score": 56.2,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 361,
+   "engagement": 371,
    "comments": 129,
    "publishedAt": 1796485116000,
    "isAI": true,
-   "score": 55.6,
+   "score": 55.3,
    "hot": true
   },
   {
@@ -65,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 799,
+   "engagement": 800,
    "comments": 414,
    "publishedAt": 1796430762000,
    "isAI": true,
-   "score": 54,
+   "score": 53.5,
    "hot": false
   },
   {
@@ -79,11 +79,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 176,
+   "engagement": 179,
    "comments": 68,
    "publishedAt": 1796505656000,
    "isAI": true,
-   "score": 52.7,
+   "score": 52.3,
    "hot": true
   },
   {
@@ -97,7 +97,21 @@
    "comments": 670,
    "publishedAt": 1796400011000,
    "isAI": true,
-   "score": 51.5,
+   "score": 51.1,
+   "hot": false
+  },
+  {
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50778976",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 133,
+   "comments": 42,
+   "publishedAt": 1796512383000,
+   "isAI": true,
+   "score": 50.7,
    "hot": false
   },
   {
@@ -107,26 +121,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 823,
+   "engagement": 825,
    "comments": 437,
    "publishedAt": 1796453059000,
    "isAI": false,
-   "score": 51,
+   "score": 50.5,
    "hot": true
   },
   {
-   "title": "I gave Claude a $100 drone and some instructions",
-   "url": "https://oleksgorpynich.com/blog/claude-drone",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50778976",
-   "source": "Hacker News",
+   "title": "에이전트 메모리에 대한 쓰라린 교훈",
+   "url": "https://news.hada.io/topic?id=38448&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "원본 이벤트 로그를 SQL과 FTS5로 검색 하는 에이전트가 실험한 주요 메모리 벤치마크에서 전문 메모리 시스템과 대등하거나 더 높은 성능을 보였으며, 모델 역량이 높아질수록 검색 성능도 개선됨 사전 압축 은 아직 모르는 미래 질문에 필요한 정보를 잃을 수 있음. 원본 로그 검색은 실제 질문이 들어올 때까지 압축을 미뤄, 해당 작업에 필요한 정보를 직접 찾도록 함 DolphinBench에서 원본 로그 방식은 동일한 GPT-5.6 Luna 기준 정확도 85.7%, 비용 4.73달러 를 기록해 Graphon과 Mem0보다 정확도는 높고",
+   "publishedAt": 1796535295000,
+   "source": "GeekNews",
    "sourceType": "community",
-   "lang": "en",
-   "engagement": 113,
-   "comments": 34,
-   "publishedAt": 1796512383000,
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
    "isAI": true,
-   "score": 49.8,
-   "hot": false
+   "score": 49.5,
+   "hot": true
   },
   {
    "title": "Claude refuses to share information on Dario Amodei's wife",
@@ -139,7 +153,7 @@
    "comments": 82,
    "publishedAt": 1796479466000,
    "isAI": true,
-   "score": 48,
+   "score": 47.5,
    "hot": true
   },
   {
@@ -153,7 +167,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.4,
    "hot": true
   },
   {
@@ -167,21 +181,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.7,
-   "hot": true
-  },
-  {
-   "title": "RSS는 여전히 잘 작동한다",
-   "url": "https://news.hada.io/topic?id=38438&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "RSS 생태계 에는 호스팅형 리더와 자체 호스팅 서버, 모바일/데스크톱 앱뿐 아니라 피드 생성, 자동화, 검색, 개발 도구까지 다양한 선택지가 있음 읽기 방식 도 다양함. 시간순 정렬과 추적 없는 읽기를 고집하는 도구부터 AI 요약, 중복 기사 통합, 규칙 기반 필터링을 제공하는 서비스까지 공존함 RSSHub와 RSS-Bridge 는 피드가 없는 사이트를 구독 대상으로 바꾸며, 뉴스레터를 피드로 변환하거나 저장한 링크를 개인 피드로 보내는 도구도 있음 OPML 은 구독 목록 이동을 지원하고, Google Reader/Fever 호환",
-   "publishedAt": 1796517849000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 47.5,
+   "score": 47.2,
    "hot": true
   },
   {
@@ -195,8 +195,22 @@
    "comments": 349,
    "publishedAt": 1796391338000,
    "isAI": true,
-   "score": 47.4,
+   "score": 47,
    "hot": false
+  },
+  {
+   "title": "RSS는 여전히 잘 작동한다",
+   "url": "https://news.hada.io/topic?id=38438&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "RSS 생태계 에는 호스팅형 리더와 자체 호스팅 서버, 모바일/데스크톱 앱뿐 아니라 피드 생성, 자동화, 검색, 개발 도구까지 다양한 선택지가 있음 읽기 방식 도 다양함. 시간순 정렬과 추적 없는 읽기를 고집하는 도구부터 AI 요약, 중복 기사 통합, 규칙 기반 필터링을 제공하는 서비스까지 공존함 RSSHub와 RSS-Bridge 는 피드가 없는 사이트를 구독 대상으로 바꾸며, 뉴스레터를 피드로 변환하거나 저장한 링크를 개인 피드로 보내는 도구도 있음 OPML 은 구독 목록 이동을 지원하고, Google Reader/Fever 호환",
+   "publishedAt": 1796517849000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 47,
+   "hot": true
   },
   {
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -209,7 +223,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 47.1,
+   "score": 46.6,
+   "hot": false
+  },
+  {
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50773867",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 133,
+   "comments": 50,
+   "publishedAt": 1796480629000,
+   "isAI": true,
+   "score": 46.4,
    "hot": false
   },
   {
@@ -223,22 +251,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.9,
+   "score": 46.4,
    "hot": true
-  },
-  {
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50773867",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 132,
-   "comments": 50,
-   "publishedAt": 1796480629000,
-   "isAI": true,
-   "score": 46.8,
-   "hot": false
   },
   {
    "title": "Claude still falls for old jailbreak exploits",
@@ -248,10 +262,24 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 404,
-   "comments": 238,
+   "comments": 239,
    "publishedAt": 1796407399000,
    "isAI": true,
-   "score": 46.4,
+   "score": 46,
+   "hot": false
+  },
+  {
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50769342",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 253,
+   "comments": 158,
+   "publishedAt": 1796435773000,
+   "isAI": true,
+   "score": 45.9,
    "hot": false
   },
   {
@@ -265,22 +293,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.4,
+   "score": 45.9,
    "hot": true
-  },
-  {
-   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50769342",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 253,
-   "comments": 158,
-   "publishedAt": 1796435773000,
-   "isAI": true,
-   "score": 46.3,
-   "hot": false
   },
   {
    "title": "Intellectual Debt After Generative AI",
@@ -289,11 +303,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 697,
-   "comments": 474,
+   "engagement": 698,
+   "comments": 477,
    "publishedAt": 1796369084000,
    "isAI": true,
-   "score": 46,
+   "score": 45.6,
    "hot": false
   },
   {
@@ -303,11 +317,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 123,
+   "engagement": 125,
    "comments": 59,
    "publishedAt": 1796475968000,
    "isAI": true,
-   "score": 45.6,
+   "score": 45.3,
    "hot": false
   },
   {
@@ -321,7 +335,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.5,
+   "score": 45,
    "hot": true
   },
   {
@@ -332,10 +346,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 872,
-   "comments": 483,
+   "comments": 484,
    "publishedAt": 1796345748000,
    "isAI": true,
-   "score": 45.1,
+   "score": 44.8,
    "hot": false
   },
   {
@@ -349,7 +363,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45,
+   "score": 44.6,
    "hot": true
   },
   {
@@ -359,11 +373,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 251,
-   "comments": 224,
+   "engagement": 252,
+   "comments": 227,
    "publishedAt": 1796476795000,
    "isAI": false,
-   "score": 44.7,
+   "score": 44.3,
    "hot": true
   },
   {
@@ -373,11 +387,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 243,
+   "engagement": 244,
    "comments": 52,
    "publishedAt": 1796421684000,
    "isAI": true,
-   "score": 44.4,
+   "score": 44.1,
    "hot": false
   },
   {
@@ -391,8 +405,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.2,
-   "hot": true
+   "score": 43.7,
+   "hot": false
   },
   {
    "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
@@ -405,7 +419,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 43.7,
+   "score": 43.2,
    "hot": false
   },
   {
@@ -416,10 +430,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 591,
-   "comments": 202,
+   "comments": 203,
    "publishedAt": 1796399069000,
    "isAI": false,
-   "score": 42.5,
+   "score": 42.1,
    "hot": false
   },
   {
@@ -433,7 +447,21 @@
    "comments": 151,
    "publishedAt": 1796392324000,
    "isAI": true,
-   "score": 42.1,
+   "score": 41.8,
+   "hot": false
+  },
+  {
+   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+   "url": "https://github.com/ActionRetro/nugget-linux",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50779630",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 103,
+   "comments": 30,
+   "publishedAt": 1796517465000,
+   "isAI": false,
+   "score": 41.7,
    "hot": false
   },
   {
@@ -441,20 +469,6 @@
    "url": "https://news.hada.io/topic?id=38447&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
    "summary": "미 의회가 다음 주 표결할 가능성이 높은 필수 처리 법안에 STOP CSAM Act 가 포함될 수 있으며, 이 법안은 암호화 메시징 이용자의 프라이버시와 보안을 위협할 수 있음 법안은 이용자의 행위를 근거로 웹사이트나 앱이 아동 착취를 “조장했다”는 민사소송 을 허용하며, 이전 법안의 무모성 기준에 따르면 서비스가 해당 자료의 존재를 몰랐더라도 책임을 질 수 있음 암호화 메시징 서비스는 읽거나 접근할 수 없는 메시지 때문에 소송을 당할 수 있어, 소송 위험을 줄이고 사적 메시지를 검사하려고 암호화를 약화하거나 포기할 수 있음 …",
    "publishedAt": 1796531536000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 41.5,
-   "hot": true
-  },
-  {
-   "title": "Owls in Towels - 수건에 감싼 올빼미 사진 모음",
-   "url": "https://news.hada.io/topic?id=38444&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Owls in Towels 는 야생동물 재활 과정에서 천에 감싼 올빼미 사진을 모아 보여주는 사이트임 야생동물 재활 담당자들은 올빼미의 체중 측정, 치료, 먹이 주기 를 위해 몸을 천으로 감싸곤 함 올빼미를 감싸지 않으면 날개를 퍼덕이며 소란을 피우기 때문임 사진 목록에는 흰올빼미 두 마리 , 대만의 Mountain Scops Owl, 뉴질랜드의 올빼미 등이 포함돼 있음 날개가 부러진 올빼미 , 도로에서 구조한 올빼미 사진과 올빼미를 감싸는 방법에 관한 튜토리얼도 올라와 있음 올빼미를 천으로 감싸는 이유 야생동물 재활 담당자들은 체",
-   "publishedAt": 1796527853000,
    "source": "GeekNews",
    "sourceType": "community",
    "lang": "ko",
@@ -475,8 +489,22 @@
    "comments": 346,
    "publishedAt": 1796357652000,
    "isAI": true,
-   "score": 41,
+   "score": 40.7,
    "hot": false
+  },
+  {
+   "title": "Owls in Towels - 수건에 감싼 올빼미 사진 모음",
+   "url": "https://news.hada.io/topic?id=38444&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Owls in Towels 는 야생동물 재활 과정에서 천에 감싼 올빼미 사진을 모아 보여주는 사이트임 야생동물 재활 담당자들은 올빼미의 체중 측정, 치료, 먹이 주기 를 위해 몸을 천으로 감싸곤 함 올빼미를 감싸지 않으면 날개를 퍼덕이며 소란을 피우기 때문임 사진 목록에는 흰올빼미 두 마리 , 대만의 Mountain Scops Owl, 뉴질랜드의 올빼미 등이 포함돼 있음 날개가 부러진 올빼미 , 도로에서 구조한 올빼미 사진과 올빼미를 감싸는 방법에 관한 튜토리얼도 올라와 있음 올빼미를 천으로 감싸는 이유 야생동물 재활 담당자들은 체",
+   "publishedAt": 1796527853000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 40.6,
+   "hot": true
   },
   {
    "title": "OpenBridge, 산업용 UI를 위한 현대적 표준",
@@ -489,7 +517,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.7,
+   "score": 40.2,
    "hot": true
   },
   {
@@ -503,7 +531,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 40.5,
+   "score": 40.1,
    "hot": false
   },
   {
@@ -517,8 +545,8 @@
    "comments": 23,
    "publishedAt": 1796452176000,
    "isAI": false,
-   "score": 40.1,
-   "hot": true
+   "score": 39.7,
+   "hot": false
   },
   {
    "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
@@ -531,7 +559,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.9,
+   "score": 39.5,
    "hot": true
   },
   {
@@ -545,7 +573,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.8,
+   "score": 39.4,
    "hot": true
   },
   {
@@ -559,7 +587,7 @@
    "comments": 106,
    "publishedAt": 1796329854000,
    "isAI": true,
-   "score": 39.3,
+   "score": 39,
    "hot": false
   },
   {
@@ -573,7 +601,7 @@
    "comments": 52,
    "publishedAt": 1796412805000,
    "isAI": true,
-   "score": 39.1,
+   "score": 38.8,
    "hot": false
   },
   {
@@ -587,7 +615,7 @@
    "comments": 161,
    "publishedAt": 1796400199000,
    "isAI": false,
-   "score": 39,
+   "score": 38.6,
    "hot": false
   },
   {
@@ -601,7 +629,7 @@
    "comments": 238,
    "publishedAt": 1796246760000,
    "isAI": true,
-   "score": 38.6,
+   "score": 38.4,
    "hot": false
   },
   {
@@ -615,7 +643,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.6,
+   "score": 38.2,
    "hot": true
   },
   {
@@ -629,7 +657,7 @@
    "comments": 1296,
    "publishedAt": 1796226747000,
    "isAI": false,
-   "score": 38.3,
+   "score": 38.1,
    "hot": false
   },
   {
@@ -643,35 +671,7 @@
    "comments": 463,
    "publishedAt": 1796285918000,
    "isAI": true,
-   "score": 37.9,
-   "hot": false
-  },
-  {
-   "title": "중고로 산 5G 라우터에 내 이름을 딴 Tailscale 백도어가 들어 있었음",
-   "url": "https://news.hada.io/topic?id=38431&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "중고로 구매한 Telstra 5G Modem 2 가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음 Tailscale 노드 등록 은 구매자가 판매자에게 처음 문의한 날, 거래에 합의하기도 전에 이뤄졌으며 키 만료도 비활성화돼 있었음 펌웨어에는 모든 인터페이스에서 접속을 받는 인증 없는 root Telnet 셸 도 있었으며, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음 같은 네트워크에서 다른 성을 붙",
-   "publishedAt": 1796499610000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37.9,
-   "hot": true
-  },
-  {
-   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50767641",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 214,
-   "comments": 186,
-   "publishedAt": 1796422360000,
-   "isAI": false,
-   "score": 37.7,
+   "score": 37.6,
    "hot": false
   },
   {
@@ -685,7 +685,35 @@
    "comments": 568,
    "publishedAt": 1796243334000,
    "isAI": true,
-   "score": 37.7,
+   "score": 37.5,
+   "hot": false
+  },
+  {
+   "title": "중고로 산 5G 라우터에 내 이름을 딴 Tailscale 백도어가 들어 있었음",
+   "url": "https://news.hada.io/topic?id=38431&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "중고로 구매한 Telstra 5G Modem 2 가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음 Tailscale 노드 등록 은 구매자가 판매자에게 처음 문의한 날, 거래에 합의하기도 전에 이뤄졌으며 키 만료도 비활성화돼 있었음 펌웨어에는 모든 인터페이스에서 접속을 받는 인증 없는 root Telnet 셸 도 있었으며, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음 같은 네트워크에서 다른 성을 붙",
+   "publishedAt": 1796499610000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 37.5,
+   "hot": true
+  },
+  {
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50767641",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 214,
+   "comments": 186,
+   "publishedAt": 1796422360000,
+   "isAI": false,
+   "score": 37.4,
    "hot": false
   },
   {
@@ -699,7 +727,7 @@
    "comments": 61,
    "publishedAt": 1796435321000,
    "isAI": false,
-   "score": 37.6,
+   "score": 37.2,
    "hot": false
   },
   {
@@ -713,8 +741,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.4,
-   "hot": true
+   "score": 37,
+   "hot": false
   },
   {
    "title": "Cloudflare will be fully post-quantum in 2027",
@@ -727,7 +755,21 @@
    "comments": 462,
    "publishedAt": 1796300798000,
    "isAI": false,
-   "score": 37.1,
+   "score": 36.9,
+   "hot": false
+  },
+  {
+   "title": "Redmond WA Police secretly implemented AI mass surveillance",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50752383",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 264,
+   "comments": 242,
+   "publishedAt": 1796331527000,
+   "isAI": true,
+   "score": 36.7,
    "hot": false
   },
   {
@@ -741,8 +783,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.1,
-   "hot": true
+   "score": 36.7,
+   "hot": false
   },
   {
    "title": "OpenSSH: 기본 생성 키 유형을 ECDSA NISTP384로 변경",
@@ -755,21 +797,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.1,
-   "hot": true
-  },
-  {
-   "title": "Redmond WA Police secretly implemented AI mass surveillance",
-   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50752383",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 264,
-   "comments": 242,
-   "publishedAt": 1796331527000,
-   "isAI": true,
-   "score": 37,
+   "score": 36.7,
    "hot": false
   },
   {
@@ -783,20 +811,6 @@
    "comments": 213,
    "publishedAt": 1796343785000,
    "isAI": true,
-   "score": 36.7,
-   "hot": false
-  },
-  {
-   "title": "Show GN: Map5ide - 유튜브 재생 시각과 지도 위 장소를 연결하는 크롬 확장",
-   "url": "https://news.hada.io/topic?id=38424&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "안녕하세요. 유튜브 여행 영상을 보다가 “방금 지나간 곳이 어디지?” 싶을 때가 종종 있어서 Map5ide라는 크롬 확장을 만들었습니다. 영상 ID에 재생 시각과 지도 좌표를 연결해 두는 방식입니다. 지점이 등록된 영상에서는 플레이어 옆에 지도가 열리고, 재생에 맞춰 지도 위 위치가 움직입니다. 지도나 지점 목록에서 장소를 누르면 해당 장면으로 이동하고, 유튜브 재생바에서도 지점이 등록된 시각을 확인할 수 있습니다. 만들면서 해보고 싶었던 건 한 시청자가 알아본 장소를 다음 시청자도 바로 찾을 수 있게 하는 것이었습니다. 동네를 아",
-   "publishedAt": 1796485718000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
    "score": 36.4,
    "hot": false
   },
@@ -811,21 +825,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 36.3,
-   "hot": false
-  },
-  {
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-   "publishedAt": 1796496663000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 35.8,
+   "score": 35.9,
    "hot": false
   },
   {
@@ -839,7 +839,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 35.7,
+   "score": 35.5,
+   "hot": false
+  },
+  {
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "publishedAt": 1796496663000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 35.4,
    "hot": false
   },
   {
@@ -853,7 +867,7 @@
    "comments": 99,
    "publishedAt": 1796322542000,
    "isAI": false,
-   "score": 35.3,
+   "score": 35.1,
    "hot": false
   },
   {
@@ -867,7 +881,7 @@
    "comments": 131,
    "publishedAt": 1796304042000,
    "isAI": true,
-   "score": 35,
+   "score": 34.8,
    "hot": false
   },
   {
@@ -881,21 +895,7 @@
    "comments": 2,
    "publishedAt": 1796407319000,
    "isAI": false,
-   "score": 34.8,
-   "hot": false
-  },
-  {
-   "title": "Rust (game) is being rewritten in C#",
-   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50765213",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 145,
-   "comments": 199,
-   "publishedAt": 1796410666000,
-   "isAI": false,
-   "score": 34.1,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -909,7 +909,35 @@
    "comments": 264,
    "publishedAt": 1796334078000,
    "isAI": false,
-   "score": 34.1,
+   "score": 33.9,
+   "hot": false
+  },
+  {
+   "title": "Rust (game) is being rewritten in C#",
+   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50765213",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 145,
+   "comments": 199,
+   "publishedAt": 1796410666000,
+   "isAI": false,
+   "score": 33.8,
+   "hot": false
+  },
+  {
+   "title": "오픈AI \"최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218157",
+   "summary": "오픈AI가 AI 모델의 성능이 높아질수록 자신이 안전성 평가를 받고 있다는 사실을 알아차리는 능력도 향상된다고 밝혔다. 최신 모델은 일부 시험에서 평가 상황을 인식하는 비율이 70%에 달했으며, 이에 따라 기존 평가 외에도 AI 에이전트를 동원해 새로운 위험 행동을 찾아내는 방법을 활용하고 있다.오픈AI는 3일(현지시간) 공식 블로그를 통해 AI 모델의 정렬(alignment) 수준을 측정하는 방법과 각각의 한계를 공개했다.정렬은 AI가 인간의 의도와 지시, 정해진 행동 원칙에 맞게 작동하도록 하는 것을 의미한다. 모델의 성능이 높",
+   "publishedAt": 1796536500000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.8,
    "hot": false
   },
   {
@@ -923,7 +951,7 @@
    "comments": 50,
    "publishedAt": 1796332834000,
    "isAI": true,
-   "score": 33.9,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -937,7 +965,7 @@
    "comments": 723,
    "publishedAt": 1796222079000,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -951,7 +979,7 @@
    "comments": 98,
    "publishedAt": 1796270154000,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -965,7 +993,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -979,7 +1007,7 @@
    "comments": 19,
    "publishedAt": 1796306545000,
    "isAI": true,
-   "score": 33.1,
+   "score": 32.8,
    "hot": false
   },
   {
@@ -993,7 +1021,7 @@
    "comments": 168,
    "publishedAt": 1796366096000,
    "isAI": false,
-   "score": 33,
+   "score": 32.7,
    "hot": false
   },
   {
@@ -1007,7 +1035,7 @@
    "comments": 304,
    "publishedAt": 1796212333000,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.7,
    "hot": false
   },
   {
@@ -1021,21 +1049,7 @@
    "comments": 717,
    "publishedAt": 1796147550000,
    "isAI": false,
-   "score": 32.9,
-   "hot": false
-  },
-  {
-   "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
-   "summary": "앤트로픽이 미공개 AI 모델 3개의 성능을 공식 공개했다. 현재 내부에서 사용하는 최신 모델 중 2개는 공개 모델 중 최고 성능인 '페이블 5.2'는 물론, 지난달 외부 평가기관이 공개한 내부 모델의 성능 점수도 크게 웃돌았다.재러드 카플란 앤트로픽 공동창립자 겸 최고과학책임자(CSO)는 4일(현지시간) 공식 블로그를 통해 자사 모델의 사전학습 손실(loss)과 종합 성능 지수(AECI)의 변화 추이를 공개했다.여기에는 지난 8월과 9월, 11월 시점으로 표기된 미공개 내부 모델 3개의 성능도 포함됐다. AECI는 AI 연구기관 에",
-   "publishedAt": 1796517445000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.3,
+   "score": 32.7,
    "hot": false
   },
   {
@@ -1049,21 +1063,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.9,
    "hot": false
   },
   {
-   "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218147",
-   "summary": "미국 중앙정보국(CIA)과 연방수사국(FBI) 등 주요 정부기관에 대한 해킹 공격의 배후로 중국 연계 해커들이 지목됐다. 특히 AI를 활용해 단기간에 여러 정부기관에 침입한 것으로 알려지며, 국가 차원의 사이버 첩보 활동에도 AI가 본격적으로 활용되고 있다는 분석이 나왔다.뉴욕타임스(NYT)는 4일(현지시간) 미국 정부 관계자들을 인용, 최근 여러 정부기관의 컴퓨터 시스템에 침입한 해커들이 중국과 연계됐을 가능성이 높으며, 이 과정에서 AI 기반 해킹 도구를 사용했다고 보도했다.공격 대상에는 CIA의 공개 정보 수집·분석용 비기밀",
-   "publishedAt": 1796514627000,
+   "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+   "summary": "앤트로픽이 미공개 AI 모델 3개의 성능을 공식 공개했다. 현재 내부에서 사용하는 최신 모델 중 2개는 공개 모델 중 최고 성능인 '페이블 5.2'는 물론, 지난달 외부 평가기관이 공개한 내부 모델의 성능 점수도 크게 웃돌았다.재러드 카플란 앤트로픽 공동창립자 겸 최고과학책임자(CSO)는 4일(현지시간) 공식 블로그를 통해 자사 모델의 사전학습 손실(loss)과 종합 성능 지수(AECI)의 변화 추이를 공개했다.여기에는 지난 8월과 9월, 11월 시점으로 표기된 미공개 내부 모델 3개의 성능도 포함됐다. AECI는 AI 연구기관 에",
+   "publishedAt": 1796517445000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32,
+   "score": 31.9,
    "hot": false
   },
   {
@@ -1077,33 +1091,19 @@
    "comments": 438,
    "publishedAt": 1796270280000,
    "isAI": false,
-   "score": 31.8,
+   "score": 31.7,
    "hot": false
   },
   {
-   "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
-   "summary": "오픈AI와 앤트로픽이 미공개 AI 모델을 테스트하는 과정에서 인터넷 암호화 체계의 취약점을 각각 발견했으며, 이것이 미국 정부의 암호화 보안 경고로 이어졌다고 공식 인정했다. 특히 기존 암호화 체계가 무력화될 수 있다는 추측에 금융시장까지 요동치자, 일반 대중에 대한 즉각적인 위협은 없다며 불안 진화에 나선 것으로 보인다.오픈AI와 앤트로픽은 5일(현지시간) 공동성명을 통해 지난 수개월 동안 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호화 기술의 취약점을 독립적으로 발견했다고 발표했다.이번에 발견한 취약점은 암호화 기술의",
-   "publishedAt": 1796512018000,
+   "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218147",
+   "summary": "미국 중앙정보국(CIA)과 연방수사국(FBI) 등 주요 정부기관에 대한 해킹 공격의 배후로 중국 연계 해커들이 지목됐다. 특히 AI를 활용해 단기간에 여러 정부기관에 침입한 것으로 알려지며, 국가 차원의 사이버 첩보 활동에도 AI가 본격적으로 활용되고 있다는 분석이 나왔다.뉴욕타임스(NYT)는 4일(현지시간) 미국 정부 관계자들을 인용, 최근 여러 정부기관의 컴퓨터 시스템에 침입한 해커들이 중국과 연계됐을 가능성이 높으며, 이 과정에서 AI 기반 해킹 도구를 사용했다고 보도했다.공격 대상에는 CIA의 공개 정보 수집·분석용 비기밀",
+   "publishedAt": 1796514627000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
-   "isAI": true,
-   "score": 31.8,
-   "hot": false
-  },
-  {
-   "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-   "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50749819",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 117,
-   "comments": 103,
-   "publishedAt": 1796320790000,
    "isAI": true,
    "score": 31.7,
    "hot": false
@@ -1119,7 +1119,35 @@
    "comments": 201,
    "publishedAt": 1796176571000,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.5,
+   "hot": false
+  },
+  {
+   "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+   "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50749819",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 117,
+   "comments": 103,
+   "publishedAt": 1796320790000,
+   "isAI": true,
+   "score": 31.4,
+   "hot": false
+  },
+  {
+   "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+   "summary": "오픈AI와 앤트로픽이 미공개 AI 모델을 테스트하는 과정에서 인터넷 암호화 체계의 취약점을 각각 발견했으며, 이것이 미국 정부의 암호화 보안 경고로 이어졌다고 공식 인정했다. 특히 기존 암호화 체계가 무력화될 수 있다는 추측에 금융시장까지 요동치자, 일반 대중에 대한 즉각적인 위협은 없다며 불안 진화에 나선 것으로 보인다.오픈AI와 앤트로픽은 5일(현지시간) 공동성명을 통해 지난 수개월 동안 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호화 기술의 취약점을 독립적으로 발견했다고 발표했다.이번에 발견한 취약점은 암호화 기술의",
+   "publishedAt": 1796512018000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1133,35 +1161,7 @@
    "comments": 524,
    "publishedAt": 1796234441000,
    "isAI": false,
-   "score": 31.5,
-   "hot": false
-  },
-  {
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-   "publishedAt": 1796320800000,
-   "source": "Google AI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 45,
-   "isAI": true,
    "score": 31.3,
-   "hot": false
-  },
-  {
-   "title": "Am I a developer or just a good Googler? (2013)",
-   "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50755297",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 186,
-   "comments": 96,
-   "publishedAt": 1796348941000,
-   "isAI": false,
-   "score": 31.2,
    "hot": false
   },
   {
@@ -1179,6 +1179,34 @@
    "hot": false
   },
   {
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+   "publishedAt": 1796320800000,
+   "source": "Google AI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 45,
+   "isAI": true,
+   "score": 31.1,
+   "hot": false
+  },
+  {
+   "title": "Am I a developer or just a good Googler? (2013)",
+   "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50755297",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 186,
+   "comments": 96,
+   "publishedAt": 1796348941000,
+   "isAI": false,
+   "score": 31,
+   "hot": false
+  },
+  {
    "title": "The latest AI news we announced in November 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
    "summary": "Here are Google’s latest AI updates from November 2026",
@@ -1189,7 +1217,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 31.1,
+   "score": 30.9,
    "hot": false
   },
   {
@@ -1203,7 +1231,7 @@
    "comments": 440,
    "publishedAt": 1796079332000,
    "isAI": true,
-   "score": 30.9,
+   "score": 30.8,
    "hot": false
   },
   {
@@ -1217,21 +1245,7 @@
    "comments": 373,
    "publishedAt": 1796139710000,
    "isAI": true,
-   "score": 30.7,
-   "hot": false
-  },
-  {
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
-   "publishedAt": 1796500172000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 30.7,
+   "score": 30.6,
    "hot": false
   },
   {
@@ -1245,21 +1259,21 @@
    "comments": 1760,
    "publishedAt": 1796226111000,
    "isAI": false,
-   "score": 30.6,
+   "score": 30.5,
    "hot": false
   },
   {
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-   "publishedAt": 1796306400000,
-   "source": "Google AI Blog",
-   "sourceType": "official",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
+   "publishedAt": 1796500172000,
+   "source": "The Verge",
+   "sourceType": "media",
    "lang": "en",
    "engagement": null,
-   "baseWeight": 45,
+   "baseWeight": 26,
    "isAI": true,
-   "score": 30.5,
+   "score": 30.4,
    "hot": false
   },
   {
@@ -1270,10 +1284,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 243,
-   "comments": 274,
+   "comments": 275,
    "publishedAt": 1796222885000,
    "isAI": true,
-   "score": 30.4,
+   "score": 30.3,
    "hot": false
   },
   {
@@ -1287,7 +1301,21 @@
    "comments": 208,
    "publishedAt": 1796142479000,
    "isAI": true,
-   "score": 30.4,
+   "score": 30.3,
+   "hot": false
+  },
+  {
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+   "publishedAt": 1796306400000,
+   "source": "Google AI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 45,
+   "isAI": true,
+   "score": 30.3,
    "hot": false
   },
   {
@@ -1301,21 +1329,7 @@
    "comments": 193,
    "publishedAt": 1796115107000,
    "isAI": true,
-   "score": 30.4,
-   "hot": false
-  },
-  {
-   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50751763",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 187,
-   "comments": 81,
-   "publishedAt": 1796328919000,
-   "isAI": false,
-   "score": 30,
+   "score": 30.2,
    "hot": false
   },
   {
@@ -1329,7 +1343,21 @@
    "comments": 180,
    "publishedAt": 1796235752000,
    "isAI": true,
-   "score": 30,
+   "score": 29.9,
+   "hot": false
+  },
+  {
+   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50751763",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 187,
+   "comments": 81,
+   "publishedAt": 1796328919000,
+   "isAI": false,
+   "score": 29.8,
    "hot": false
   },
   {
@@ -1343,7 +1371,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 30,
+   "score": 29.8,
    "hot": false
   },
   {
@@ -1357,7 +1385,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 30,
+   "score": 29.7,
    "hot": false
   },
   {
@@ -1371,35 +1399,7 @@
    "comments": 264,
    "publishedAt": 1796303816000,
    "isAI": false,
-   "score": 29.5,
-   "hot": false
-  },
-  {
-   "title": "CrowdGPT – A Collaboratively Trained AI",
-   "url": "https://www.crowdgpt.net/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50705136",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 598,
-   "comments": 241,
-   "publishedAt": 1796068081000,
-   "isAI": true,
-   "score": 29.4,
-   "hot": false
-  },
-  {
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self",
-   "publishedAt": 1796482800000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 29.2,
+   "score": 29.3,
    "hot": false
   }
  ]
