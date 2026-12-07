@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796656344825,
+ "updatedAt": 1796660922348,
  "week": "2026-W50",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1030,
-   "comments": 329,
+   "engagement": 1040,
+   "comments": 339,
    "publishedAt": 1796564171000,
    "isAI": true,
-   "score": 57.5,
+   "score": 56.9,
    "hot": false
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 519,
-   "comments": 155,
+   "engagement": 530,
+   "comments": 156,
    "publishedAt": 1796597589000,
    "isAI": true,
-   "score": 57.3,
+   "score": 56.7,
    "hot": true
   },
   {
@@ -37,39 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 409,
-   "comments": 409,
+   "engagement": 429,
+   "comments": 437,
    "publishedAt": 1796588953000,
    "isAI": true,
-   "score": 54.1,
-   "hot": true
-  },
-  {
-   "title": "Making open-source models reliable research assistants for mathematicians",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50784883",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 953,
-   "comments": 332,
-   "publishedAt": 1796573081000,
-   "isAI": false,
-   "score": 51.9,
-   "hot": true
-  },
-  {
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50787332",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 692,
-   "comments": 379,
-   "publishedAt": 1796588496000,
-   "isAI": false,
-   "score": 51.5,
+   "score": 53.8,
    "hot": true
   },
   {
@@ -79,12 +51,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 142,
-   "comments": 40,
+   "engagement": 170,
+   "comments": 49,
    "publishedAt": 1796627283000,
    "isAI": true,
-   "score": 50.9,
-   "hot": false
+   "score": 51.8,
+   "hot": true
   },
   {
    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
@@ -93,11 +65,53 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 249,
-   "comments": 79,
+   "engagement": 309,
+   "comments": 101,
    "publishedAt": 1796640380000,
    "isAI": false,
-   "score": 50.3,
+   "score": 51.6,
+   "hot": true
+  },
+  {
+   "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+   "url": "https://news.ycombinator.com/item?id=50795410",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50795410",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 251,
+   "comments": 69,
+   "publishedAt": 1796652415000,
+   "isAI": false,
+   "score": 51.5,
+   "hot": true
+  },
+  {
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50784883",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 958,
+   "comments": 335,
+   "publishedAt": 1796573081000,
+   "isAI": false,
+   "score": 51.4,
+   "hot": false
+  },
+  {
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50787332",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 708,
+   "comments": 383,
+   "publishedAt": 1796588496000,
+   "isAI": false,
+   "score": 51.1,
    "hot": true
   },
   {
@@ -107,12 +121,69 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 353,
+   "engagement": 354,
    "comments": 198,
    "publishedAt": 1796568383000,
    "isAI": true,
-   "score": 50.1,
+   "score": 49.6,
    "hot": false
+  },
+  {
+   "title": "AI 수학은 어떤 모습인가: n log n보다 빠른 곱셈 알고리듬 살펴보기",
+   "url": "https://news.hada.io/topic?id=38550&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "n log n보다 빠른 정수 곱셈 은 기존 FFT 기반 구조를 유지하되, 여러 변환을 함께 처리하면서 일부 연산을 줄이는 방식으로 점근적 개선을 얻음 핵심은 FFT를 Walsh 변환 묶음으로 바꾸고, 중간 계산 상태를 공유하는 복잡한 구성을 통해 비선형 연산 일부를 선형 덧셈과 뺄셈으로 대체하는 것임 재귀적으로 구성한 Walsh 계산의 복잡도는 약 (O(N\\log(N)^{1-2^{-182}})) 임. 개선 폭은 극히 작고 상수 계수는 너무 커서 현실적인 입력 크기에서는 실용적이지 않음 AI 수학은 새로운 기본 원리보다 익숙한 구성 ",
+   "publishedAt": 1796658431000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.6,
+   "hot": true
+  },
+  {
+   "title": "Tesla와 SpaceX, 합병 논의 중단",
+   "url": "https://news.hada.io/topic?id=38549&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Tesla와 SpaceX 가 합병에 합의하지 못하고 논의를 종료했다고 Tesla가 공시함 양사 위원회는 기업가치 평가 를 포함한 합병 조건에 합의하지 못함 두 회사가 논의하던 방식은 전액 주식 교환 합병 이었음 Elon Musk 는 두 회사의 사업에서 겹치는 영역이 늘어나고 있다고 밝혀왔음 Musk는 AI와 데이터센터 분야에서 더 긴밀하게 협력하면 두 회사 모두 이익을 얻을 것으로 판단해왔음 합병 조건 합의 실패 Tesla 공시 에 따르면 Tesla와 SpaceX는 합병에 합의하지 못해 논의를 종료함 양사 위원회는 기업가치 평가 를",
+   "publishedAt": 1796658251000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.6,
+   "hot": true
+  },
+  {
+   "title": "So all software is free as in money now?",
+   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50792816",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 268,
+   "comments": 238,
+   "publishedAt": 1796633026000,
+   "isAI": false,
+   "score": 49.2,
+   "hot": true
+  },
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50775641",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1241,
+   "comments": 829,
+   "publishedAt": 1796491351000,
+   "isAI": true,
+   "score": 49.2,
+   "hot": false,
+   "lastWeekRank": 1
   },
   {
    "title": "Show GN: gguf-check - 내 PC에 받은 GGUF 모델에 숨은 프로그램과 템플릿 명령 점검",
@@ -125,23 +196,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.8,
+   "score": 49.1,
    "hot": true
-  },
-  {
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50775641",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1240,
-   "comments": 828,
-   "publishedAt": 1796491351000,
-   "isAI": true,
-   "score": 49.7,
-   "hot": false,
-   "lastWeekRank": 1
   },
   {
    "title": "그럼 이제 모든 소프트웨어가 무료라는 건가?",
@@ -154,7 +210,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.7,
+   "score": 49,
    "hot": true
   },
   {
@@ -168,7 +224,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.6,
+   "score": 48.9,
    "hot": true
   },
   {
@@ -178,11 +234,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 670,
-   "comments": 195,
+   "engagement": 674,
+   "comments": 198,
    "publishedAt": 1796515588000,
    "isAI": true,
-   "score": 48.3,
+   "score": 47.9,
    "hot": false,
    "lastWeekRank": 2
   },
@@ -197,21 +253,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.3,
+   "score": 47.7,
    "hot": true
   },
   {
-   "title": "So all software is free as in money now?",
-   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50792816",
+   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+   "url": "https://wasmdroid.dev/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50792971",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 213,
-   "comments": 187,
-   "publishedAt": 1796633026000,
+   "engagement": 203,
+   "comments": 40,
+   "publishedAt": 1796634387000,
    "isAI": false,
-   "score": 47.9,
+   "score": 47,
    "hot": true
   },
   {
@@ -225,7 +281,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.4,
+   "score": 46.8,
    "hot": true
   },
   {
@@ -239,7 +295,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.1,
+   "score": 46.5,
    "hot": true
   },
   {
@@ -253,7 +309,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.5,
+   "score": 45.9,
    "hot": true
   },
   {
@@ -267,64 +323,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.8,
+   "score": 45.2,
    "hot": true
-  },
-  {
-   "title": "하루 매출에 365를 곱한 “ARR”, 믿어도 될까?",
-   "url": "https://news.hada.io/topic?id=38528&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "OpenAI CFO는 사이버 먼데이 하루치 ChatGPT 광고 매출을 연간으로 환산하면 30억 달러 라고 밝힘. 하루치 실적에 근거한 수치이며, 그 속도를 꾸준히 유지하기까지는 시간이 걸린다고 덧붙임 연환산 매출(Annualized Run-rate Revenue) 은 특정 기간의 매출이 1년 내내 같은 속도로 발생한다고 가정함. 광고 수요가 몰리는 날을 기준으로 삼으면 평소 매출 규모를 과대평가하기 쉬움 같은 ARR 로 불리는 연간 반복 매출(Annual Recurring Revenue) 은 구독이나 계약에서 반복적으로 발생하는 매",
-   "publishedAt": 1796625178000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 45.6,
-   "hot": true
-  },
-  {
-   "title": "1년간 깎아온 하네스를 버리며 알게 된 것",
-   "url": "https://news.hada.io/topic?id=38526&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "모델이 발전할수록 하네스는 얇아져야 한다는 이야기를 많이 들었습니다. 저도 1년 가까이 직접 만든 하네스를 조금씩 줄여 왔습니다. 하지만 제대로 된 Eval이 없어 소극적으로 줄였고, 사실 평가에 쓸 토큰도 아까웠습니다. 결국 평가 도구를 만들어 직접 측정했습니다. 결과는 충격적이었습니다. 그렇게 줄이고도 별도의 하네스 없이 Claude Code를 사용할 때보다 약 7배 비쌌습니다. 측정하면서 알게 된 것들 테스트 작성 지시 한 문장으로 결함 검출률이 63%에서 99%로 상승. 기존 하네스는 98%, 비용은 약 7배. 기존 하네스 ",
-   "publishedAt": 1796623793000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 45.5,
-   "hot": true
-  },
-  {
-   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-   "url": "https://wasmdroid.dev/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50792971",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 150,
-   "comments": 34,
-   "publishedAt": 1796634387000,
-   "isAI": false,
-   "score": 44.9,
-   "hot": false
-  },
-  {
-   "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-   "url": "https://news.ycombinator.com/item?id=50795410",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50795410",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 106,
-   "comments": 23,
-   "publishedAt": 1796652415000,
-   "isAI": false,
-   "score": 44.1,
-   "hot": false
   },
   {
    "title": "Learnings from running an LLM honeypot network",
@@ -337,7 +337,7 @@
    "comments": 21,
    "publishedAt": 1796587337000,
    "isAI": true,
-   "score": 43.8,
+   "score": 43.3,
    "hot": false
   },
   {
@@ -348,12 +348,26 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 403,
-   "comments": 289,
+   "comments": 290,
    "publishedAt": 1796503381000,
    "isAI": true,
-   "score": 43.8,
+   "score": 43.3,
    "hot": false,
    "lastWeekRank": 3
+  },
+  {
+   "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+   "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50787943",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 235,
+   "comments": 92,
+   "publishedAt": 1796592382000,
+   "isAI": false,
+   "score": 43,
+   "hot": true
   },
   {
    "title": "StudyBolt – Every AI study tool combined into one platform",
@@ -366,8 +380,22 @@
    "comments": 0,
    "publishedAt": 1796590771000,
    "isAI": true,
-   "score": 43.5,
+   "score": 42.9,
    "hot": false
+  },
+  {
+   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+   "url": "https://github.com/matu6968/open-mt7601u-fw",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50788025",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 227,
+   "comments": 78,
+   "publishedAt": 1796592816000,
+   "isAI": false,
+   "score": 42.8,
+   "hot": true
   },
   {
    "title": "I gave Claude a $100 drone and some instructions",
@@ -376,11 +404,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 322,
-   "comments": 119,
+   "engagement": 325,
+   "comments": 122,
    "publishedAt": 1796512383000,
    "isAI": true,
-   "score": 43.2,
+   "score": 42.8,
    "hot": false,
    "lastWeekRank": 5
   },
@@ -392,40 +420,54 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 486,
-   "comments": 160,
+   "comments": 161,
    "publishedAt": 1796485116000,
    "isAI": true,
-   "score": 43.2,
+   "score": 42.8,
    "hot": false,
    "lastWeekRank": 4
   },
   {
-   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-   "url": "https://github.com/matu6968/open-mt7601u-fw",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50788025",
-   "source": "Hacker News",
+   "title": "Ask HN: DoorDash에서 2억 7,400만 계정의 데이터 유출에 대해 통지받으셨나요?",
+   "url": "https://news.hada.io/topic?id=38551&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "2026년 10월 DoorDash 데이터 유출 로 개인정보가 노출됐다는 알림을 오늘 아침 Have I Been Pwned(HIBP) 에서 받은 경험을 공유함 HIBP에 따르면 유출 정보에는 이름, 이메일 주소, 전화번호, 실제 주소 가 포함됨 DoorDash 는 무단 접근을 차단했으며, 피해 사용자에게 “ 요구되는 바에 따라 직접 통지했다 ”고 했음 하지만 이메일 기록을 검색해도 DoorDash의 통지 를 찾지 못했으며, HN 이용자 중 DoorDash가 아닌 HIBP에서 처음 알림을 받은 사람이 얼마나 있는지 궁금해함 “ 요구되는",
+   "publishedAt": 1796658611000,
+   "source": "GeekNews",
    "sourceType": "community",
-   "lang": "en",
-   "engagement": 217,
-   "comments": 73,
-   "publishedAt": 1796592816000,
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
    "isAI": false,
-   "score": 42.9,
+   "score": 41.7,
    "hot": true
   },
   {
-   "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-   "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50787943",
+   "title": "WebAssembly로 컴파일한 Linux(unkernel) 위에서 Android 17을 브라우저 탭으로 실행",
+   "url": "https://news.hada.io/topic?id=38548&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "wasmdroid 는 Android를 브라우저 안에서 실행하며, 4개 또는 조건에 따라 8개의 CPU로 구동할 수 있음 스냅샷 저장/복원 으로 실행 상태를 저장하고 수초 안에 복원할 수 있지만, 커널과 이미지, GL 렌더러가 동일해야 함 18코어 M5 Pro Mac에서 측정한 새 부팅의 런처 시작 시간 은 4 CPU에서 약 53~57초, 8 CPU에서 약 43~47초였으며, 아이콘 표시에는 추가 시간이 걸림 4 CPU 기준 Chrome 전체 프로세스의 최대 메모리 사용량 은 새 부팅 시 약 4.7GiB, 복원 시 약 5.7~6.6G",
+   "publishedAt": 1796658071000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.6,
+   "hot": true
+  },
+  {
+   "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+   "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50781892",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 217,
-   "comments": 86,
-   "publishedAt": 1796592382000,
+   "engagement": 390,
+   "comments": 164,
+   "publishedAt": 1796543627000,
    "isAI": false,
-   "score": 42.9,
-   "hot": true
+   "score": 41.5,
+   "hot": false
   },
   {
    "title": "My OpenAI Dot made a discovery without me asking",
@@ -435,26 +477,12 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 814,
-   "comments": 431,
+   "comments": 432,
    "publishedAt": 1796430762000,
    "isAI": true,
-   "score": 41.7,
+   "score": 41.4,
    "hot": false,
    "lastWeekRank": 6
-  },
-  {
-   "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-   "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50781892",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 373,
-   "comments": 163,
-   "publishedAt": 1796543627000,
-   "isAI": false,
-   "score": 41.6,
-   "hot": false
   },
   {
    "title": "인터넷 없이도 문제없다: 통신망 밖 알프스 산장을 위한 LoRa",
@@ -467,7 +495,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.3,
+   "score": 40.7,
    "hot": true
   },
   {
@@ -481,8 +509,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.3,
+   "score": 40.7,
    "hot": true
+  },
+  {
+   "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+   "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50790856",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 125,
+   "comments": 41,
+   "publishedAt": 1796615838000,
+   "isAI": false,
+   "score": 40.6,
+   "hot": false
   },
   {
    "title": "처음부터 만드는 임베디드 Rust",
@@ -495,49 +537,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
-   "hot": true
-  },
-  {
-   "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-   "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50790856",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 124,
-   "comments": 41,
-   "publishedAt": 1796615838000,
-   "isAI": false,
-   "score": 41,
-   "hot": false
-  },
-  {
-   "title": "2026년에 Kindle Paperwhite 1세대(Kindle 5세대) 사용하기",
-   "url": "https://news.hada.io/topic?id=38540&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "20달러에 구입한 중고 Kindle Paperwhite 1세대 는 2026년에도 EPUB/AZW3 독서용으로 충분히 쓸 만했으며, 큰 PDF는 반응이 느리지만 페이지 넘김은 충분히 빨랐음 독서만 목적이라면 탈옥은 필요 없음 . 기본 펌웨어가 지원하지 않는 EPUB은 컴퓨터에서 AZW3 등으로 변환해 USB로 복사하면 됨 최신 탈옥 방법이 작동하지 않아 펌웨어 다운그레이드 → 탈옥 → 업그레이드 → 핫픽스 순서로 우회했으며, 구형 기기의 Amazon 계정 재등록 불가 문제 때문에 공장 초기화는 피해야 함 KUAL과 KOReader 로",
-   "publishedAt": 1796647172000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 40.9,
-   "hot": true
-  },
-  {
-   "title": "Show HN: 독일 Enigma 암호 기계의 작동 원리를 단계별로 살펴보기",
-   "url": "https://news.hada.io/topic?id=38539&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "배터리와 전구로 이루어진 단순 회로부터 로터, 반사판, 회전 기구, 플러그보드 까지 직접 조작하며 Enigma의 암호화 원리를 살펴볼 수 있는 대화형 해설임 키를 누를 때마다 로터가 회전 해 문자 치환 규칙이 바뀌며, 고정된 치환 암호의 문자 빈도 분석 취약점을 보완함 반사판 덕분에 같은 설정으로 암호화와 복호화를 수행하지만, 어떤 문자도 자기 자신으로 암호화되지 않는 특성이 해독의 단서가 됨 로터 회전은 단순한 계수기와 다르며, 가운데 로터가 연속 두 번 움직이는 더블 스텝 때문에 반복 주기가 17,576이 아닌 16,900개 위",
-   "publishedAt": 1796646992000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 40.8,
+   "score": 40.5,
    "hot": true
   },
   {
@@ -551,9 +551,51 @@
    "comments": 679,
    "publishedAt": 1796400011000,
    "isAI": true,
-   "score": 40.6,
+   "score": 40.3,
    "hot": false,
    "lastWeekRank": 10
+  },
+  {
+   "title": "2026년에 Kindle Paperwhite 1세대(Kindle 5세대) 사용하기",
+   "url": "https://news.hada.io/topic?id=38540&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "20달러에 구입한 중고 Kindle Paperwhite 1세대 는 2026년에도 EPUB/AZW3 독서용으로 충분히 쓸 만했으며, 큰 PDF는 반응이 느리지만 페이지 넘김은 충분히 빨랐음 독서만 목적이라면 탈옥은 필요 없음 . 기본 펌웨어가 지원하지 않는 EPUB은 컴퓨터에서 AZW3 등으로 변환해 USB로 복사하면 됨 최신 탈옥 방법이 작동하지 않아 펌웨어 다운그레이드 → 탈옥 → 업그레이드 → 핫픽스 순서로 우회했으며, 구형 기기의 Amazon 계정 재등록 불가 문제 때문에 공장 초기화는 피해야 함 KUAL과 KOReader 로",
+   "publishedAt": 1796647172000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 40.3,
+   "hot": true
+  },
+  {
+   "title": "Show HN: 독일 Enigma 암호 기계의 작동 원리를 단계별로 살펴보기",
+   "url": "https://news.hada.io/topic?id=38539&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "배터리와 전구로 이루어진 단순 회로부터 로터, 반사판, 회전 기구, 플러그보드 까지 직접 조작하며 Enigma의 암호화 원리를 살펴볼 수 있는 대화형 해설임 키를 누를 때마다 로터가 회전 해 문자 치환 규칙이 바뀌며, 고정된 치환 암호의 문자 빈도 분석 취약점을 보완함 반사판 덕분에 같은 설정으로 암호화와 복호화를 수행하지만, 어떤 문자도 자기 자신으로 암호화되지 않는 특성이 해독의 단서가 됨 로터 회전은 단순한 계수기와 다르며, 가운데 로터가 연속 두 번 움직이는 더블 스텝 때문에 반복 주기가 17,576이 아닌 16,900개 위",
+   "publishedAt": 1796646992000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 40.3,
+   "hot": true
+  },
+  {
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "publishedAt": 1796658453000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 39.7,
+   "hot": false
   },
   {
    "title": "FreeCAD 26.3 출시, 연 3회 릴리스 체제로 전환",
@@ -566,7 +608,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40,
+   "score": 39.4,
    "hot": true
   },
   {
@@ -580,7 +622,7 @@
    "comments": 94,
    "publishedAt": 1796505656000,
    "isAI": true,
-   "score": 39.6,
+   "score": 39.2,
    "hot": false,
    "lastWeekRank": 7
   },
@@ -591,11 +633,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 881,
+   "engagement": 882,
    "comments": 480,
    "publishedAt": 1796453059000,
    "isAI": false,
-   "score": 39.1,
+   "score": 38.8,
    "hot": false,
    "lastWeekRank": 11
   },
@@ -610,7 +652,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.1,
+   "score": 38.6,
    "hot": true
   },
   {
@@ -624,35 +666,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.4,
-   "hot": true
-  },
-  {
-   "title": "SIMD로 ASCII 검증 속도를 2.5GB/s에서 114GB/s로 높이기",
-   "url": "https://news.hada.io/topic?id=38525&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Dart의 ASCII 검증 루프를 바이트 단위 검사에서 벡터 연산과 루프 최적화 로 바꿔, M3 MacBook Air의 L1 캐시에 데이터가 들어가는 조건에서 최대 114GB/s에 도달함 SIMD 없이도 64비트 정수에 8바이트씩 담아 처리하는 SWAR 만으로 약 17GB/s를 기록했으며, 추가 루프 최적화로 약 53GB/s까지 높아짐 벡터 타입 도입만으로는 오히려 느려졌으며, 상수 로드의 루프 밖 이동 , 누적 연산, 루프 펼치기, 경계 검사 제거가 처리량을 단계적으로 높임 최고 성능 구현은 데이터를 Int32x4List 에 직접",
-   "publishedAt": 1796623444000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 38.1,
-   "hot": true
-  },
-  {
-   "title": "MediaTek MT7601U USB WiFi 카드용 오픈 소스 펌웨어",
-   "url": "https://news.hada.io/topic?id=38523&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "MediaTek MT7601U USB 802.11n 어댑터 용 RAM 펌웨어로, Linux 내장 mt7601u 드라이버를 통한 스테이션 동작을 목표로 함 Linux가 연결, 키 설치, 채널 선택, 전송률 제어를 맡고, 펌웨어는 장치 초기화, USB/DMA, eFuse 읽기, 무선 보정 을 담당함 함께 제공하는 Linux 드라이버 패치 를 적용하면 기존 펌웨어로 단일 2.4GHz 핫스폿 인터페이스를 사용할 수 있으며, NetworkManager도 AP 기능을 인식함 Wake on WLAN 은 연결된 AP에서 들어오는 매직 패킷을 확인",
-   "publishedAt": 1796621765000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 38,
+   "score": 37.9,
    "hot": true
   },
   {
@@ -666,7 +680,7 @@
    "comments": 86,
    "publishedAt": 1796515587000,
    "isAI": true,
-   "score": 37.7,
+   "score": 37.4,
    "hot": false
   },
   {
@@ -680,7 +694,7 @@
    "comments": 356,
    "publishedAt": 1796391338000,
    "isAI": true,
-   "score": 37.6,
+   "score": 37.3,
    "hot": false,
    "lastWeekRank": 16
   },
@@ -695,7 +709,7 @@
    "comments": 34,
    "publishedAt": 1796524200000,
    "isAI": true,
-   "score": 37.3,
+   "score": 36.9,
    "hot": false
   },
   {
@@ -706,10 +720,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 724,
-   "comments": 487,
+   "comments": 488,
    "publishedAt": 1796369084000,
    "isAI": true,
-   "score": 37,
+   "score": 36.8,
    "hot": false,
    "lastWeekRank": 23
   },
@@ -724,7 +738,7 @@
    "comments": 494,
    "publishedAt": 1796345748000,
    "isAI": true,
-   "score": 36.7,
+   "score": 36.5,
    "hot": false,
    "lastWeekRank": 26
   },
@@ -739,7 +753,7 @@
    "comments": 251,
    "publishedAt": 1796407399000,
    "isAI": true,
-   "score": 36.3,
+   "score": 36.1,
    "hot": false,
    "lastWeekRank": 22
   },
@@ -754,7 +768,7 @@
    "comments": 82,
    "publishedAt": 1796479466000,
    "isAI": true,
-   "score": 36.1,
+   "score": 35.8,
    "hot": false,
    "lastWeekRank": 15
   },
@@ -769,7 +783,7 @@
    "comments": 71,
    "publishedAt": 1796480629000,
    "isAI": true,
-   "score": 35.9,
+   "score": 35.5,
    "hot": false,
    "lastWeekRank": 18
   },
@@ -780,11 +794,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 263,
+   "engagement": 265,
    "comments": 161,
    "publishedAt": 1796435773000,
    "isAI": true,
-   "score": 35.8,
+   "score": 35.5,
    "hot": false,
    "lastWeekRank": 24
   },
@@ -799,7 +813,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 35.6,
+   "score": 35.3,
    "hot": false,
    "lastWeekRank": 21
   },
@@ -810,11 +824,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 136,
+   "engagement": 137,
    "comments": 59,
    "publishedAt": 1796475968000,
    "isAI": true,
-   "score": 34.8,
+   "score": 34.5,
    "hot": false,
    "lastWeekRank": 25
   },
@@ -829,7 +843,7 @@
    "comments": 53,
    "publishedAt": 1796517465000,
    "isAI": false,
-   "score": 34.6,
+   "score": 34.3,
    "hot": false,
    "lastWeekRank": 27
   },
@@ -844,9 +858,23 @@
    "comments": 53,
    "publishedAt": 1796421684000,
    "isAI": true,
-   "score": 34.5,
+   "score": 34.2,
    "hot": false,
    "lastWeekRank": 29
+  },
+  {
+   "title": "Ars Live: How to make sure AI benefits society",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "publishedAt": 1796659239000,
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.8,
+   "hot": false
   },
   {
    "title": "Why not rewrite ESLint in Rust?",
@@ -859,9 +887,24 @@
    "comments": 264,
    "publishedAt": 1796476795000,
    "isAI": false,
-   "score": 33.9,
+   "score": 33.5,
    "hot": false,
    "lastWeekRank": 28
+  },
+  {
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50762368",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 608,
+   "comments": 213,
+   "publishedAt": 1796399069000,
+   "isAI": false,
+   "score": 33.3,
+   "hot": false,
+   "lastWeekRank": 34
   },
   {
    "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
@@ -874,23 +917,8 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.3,
    "hot": false
-  },
-  {
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "url": "https://cleanyour.tv",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50762368",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 606,
-   "comments": 213,
-   "publishedAt": 1796399069000,
-   "isAI": false,
-   "score": 33.5,
-   "hot": false,
-   "lastWeekRank": 34
   },
   {
    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
@@ -903,23 +931,9 @@
    "comments": 153,
    "publishedAt": 1796392324000,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.1,
    "hot": false,
    "lastWeekRank": 38
-  },
-  {
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-   "publishedAt": 1796593369000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 33.4,
-   "hot": false
   },
   {
    "title": "NSA advises immediate transition to post-quantum cryptography",
@@ -932,24 +946,9 @@
    "comments": 1296,
    "publishedAt": 1796226747000,
    "isAI": false,
-   "score": 33.3,
-   "hot": false,
-   "lastWeekRank": 49
-  },
-  {
-   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50756365",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 373,
-   "comments": 347,
-   "publishedAt": 1796357652000,
-   "isAI": true,
    "score": 33.1,
    "hot": false,
-   "lastWeekRank": 40
+   "lastWeekRank": 49
   },
   {
    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
@@ -962,9 +961,38 @@
    "comments": 238,
    "publishedAt": 1796246760000,
    "isAI": true,
-   "score": 33.1,
+   "score": 33,
    "hot": false,
    "lastWeekRank": 47
+  },
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "publishedAt": 1796593369000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 33,
+   "hot": false
+  },
+  {
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50756365",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 373,
+   "comments": 347,
+   "publishedAt": 1796357652000,
+   "isAI": true,
+   "score": 32.9,
+   "hot": false,
+   "lastWeekRank": 40
   },
   {
    "title": "Welcome to the age of AI paranoia",
@@ -977,7 +1005,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -991,7 +1019,7 @@
    "comments": 568,
    "publishedAt": 1796243334000,
    "isAI": true,
-   "score": 32.5,
+   "score": 32.3,
    "hot": false,
    "lastWeekRank": 53
   },
@@ -1006,7 +1034,7 @@
    "comments": 106,
    "publishedAt": 1796329854000,
    "isAI": true,
-   "score": 32.3,
+   "score": 32.1,
    "hot": false,
    "lastWeekRank": 46
   },
@@ -1021,7 +1049,7 @@
    "comments": 464,
    "publishedAt": 1796285918000,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.7,
    "hot": false,
    "lastWeekRank": 54
   },
@@ -1036,7 +1064,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.6,
    "hot": false,
    "lastWeekRank": 42
   },
@@ -1051,7 +1079,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1065,7 +1093,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1079,7 +1107,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1093,7 +1121,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1107,7 +1135,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.3,
    "hot": false
   },
   {
@@ -1121,7 +1149,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": false,
-   "score": 31.6,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1135,7 +1163,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": false,
-   "score": 31.6,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1149,7 +1177,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.4,
+   "score": 31,
    "hot": false
   },
   {
@@ -1163,77 +1191,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.4,
-   "hot": false
-  },
-  {
-   "title": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218190",
-   "summary": "마이크로소프트(MS) 산하 깃허브의 ‘코파일럿 퓨전’이 아티피셜 애널리시스의 코딩 에이전트 평가에서 1위를 차지했다. 오픈AI와 앤트로픽 등의 모델을 작업에 따라 선택하거나 조합하는 방식으로 60점을 기록했으며, 평가에서 산정한 평균 API 비용은 작업당 4.13달러였다.아티피셜 애널리시스는 4일(현지시간) 11월 도입한 ‘코딩 에이전트 인덱스 v2.1’을 기준으로 코파일럿 퓨전의 평가 결과를 공개했다.깃허브 코파일럿 명령줄 도구(CLI)에서 퓨전의 ‘맥스’ 설정을 사용한 구성이 60점을 받았다. 구글의 ‘제미나이 4 네온’을 사용",
-   "publishedAt": 1796628000000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.3,
-   "hot": false
-  },
-  {
-   "title": "서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218159",
-   "summary": "미국 자율주행 배달로봇 기업 서브 로보틱스가 보행자가 많은 곳에서 로봇의 주행을 개선하는 AI 모델을 공개했다. 회사는 초기 적용 결과 혼잡 구간의 주행 속도가 50% 이상 빨라졌고, 원격 감독자의 개입 횟수는 약 3분의 1 줄었다고 밝혔다.서브 로보틱스는 2일(현지시간) ‘서브 공유 공간 파운데이션 모델(Serve Shared-Space Foundation Model)’을 출시했다.이 모델은 로스앤젤레스와 마이애미, 시카고 등에서 운용 중인 로봇 2000대 이상의 실제 배달 데이터를 활용해 개발됐다. 회사는 새 주행 시스템을 전체",
-   "publishedAt": 1796627817000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.3,
-   "hot": false
-  },
-  {
-   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-   "publishedAt": 1796648400000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": false,
-   "score": 31.2,
-   "hot": false
-  },
-  {
-   "title": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218181",
-   "summary": "애플이 AI 에이전트용 앱스토어 구축을 내부적으로 논의했다고 블룸버그가 6일(현지시간) 보도했다. 아이폰 앱을 내려받으면 해당 앱과 연동된 에이전트도 함께 설치하는 방안이 거론됐다.앱을 설치하면 아이메시지(iMessage) 확장 기능을 함께 쓸 수 있는 것과 비슷한 방식이다. 앞서 디 인포메이션도 지난 5월 애플이 외부 AI 에이전트를 앱스토어에 수용하는 방안을 모색하고 있다고 보도했다.애플은 그동안 외부 개발사가 앱의 기능을 시리에 연결할 수 있도록 해 왔다. 지난 11월에는 ‘iOS 27.3’ 베타에서 개발자들이 ‘앱 인텐트(A",
-   "publishedAt": 1796627395000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.2,
-   "hot": false
-  },
-  {
-   "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218193",
-   "summary": "중국 AI 칩 기업 무어스레드가 단일 AI 컴퓨팅 클러스터용으로 자체 GPU ‘MTT S5000’ 2만개를 공급하며 대규모 클러스터 상용화 단계에 진입했다.무어스레드는 6일 상하이증권거래소 공시를 통해 단일 AI 클러스터에 MTT S5000 2만개를 납품했으며, 고객사 확인 기준 설치와 전원 가동까지 마쳤다고 밝혔다.단일 클러스터 기준으로는 회사 설립 이후 최대 물량이다. 블룸버그에 따르면 이번 클러스터는 대규모 AI 모델 학습을 주력으로 하면서 추론 작업도 함께 처리하도록 설계됐다.주문은 OEM 파트너와 유통 채널을 거쳐 진행됐다",
-   "publishedAt": 1796625600000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.1,
+   "score": 31,
    "hot": false
   },
   {
@@ -1247,9 +1205,94 @@
    "comments": 464,
    "publishedAt": 1796300798000,
    "isAI": false,
-   "score": 31,
+   "score": 30.9,
    "hot": false,
    "lastWeekRank": 55
+  },
+  {
+   "title": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218190",
+   "summary": "마이크로소프트(MS) 산하 깃허브의 ‘코파일럿 퓨전’이 아티피셜 애널리시스의 코딩 에이전트 평가에서 1위를 차지했다. 오픈AI와 앤트로픽 등의 모델을 작업에 따라 선택하거나 조합하는 방식으로 60점을 기록했으며, 평가에서 산정한 평균 API 비용은 작업당 4.13달러였다.아티피셜 애널리시스는 4일(현지시간) 11월 도입한 ‘코딩 에이전트 인덱스 v2.1’을 기준으로 코파일럿 퓨전의 평가 결과를 공개했다.깃허브 코파일럿 명령줄 도구(CLI)에서 퓨전의 ‘맥스’ 설정을 사용한 구성이 60점을 받았다. 구글의 ‘제미나이 4 네온’을 사용",
+   "publishedAt": 1796628000000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.9,
+   "hot": false
+  },
+  {
+   "title": "서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218159",
+   "summary": "미국 자율주행 배달로봇 기업 서브 로보틱스가 보행자가 많은 곳에서 로봇의 주행을 개선하는 AI 모델을 공개했다. 회사는 초기 적용 결과 혼잡 구간의 주행 속도가 50% 이상 빨라졌고, 원격 감독자의 개입 횟수는 약 3분의 1 줄었다고 밝혔다.서브 로보틱스는 2일(현지시간) ‘서브 공유 공간 파운데이션 모델(Serve Shared-Space Foundation Model)’을 출시했다.이 모델은 로스앤젤레스와 마이애미, 시카고 등에서 운용 중인 로봇 2000대 이상의 실제 배달 데이터를 활용해 개발됐다. 회사는 새 주행 시스템을 전체",
+   "publishedAt": 1796627817000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.9,
+   "hot": false
+  },
+  {
+   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "publishedAt": 1796648400000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": false,
+   "score": 30.8,
+   "hot": false
+  },
+  {
+   "title": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218181",
+   "summary": "애플이 AI 에이전트용 앱스토어 구축을 내부적으로 논의했다고 블룸버그가 6일(현지시간) 보도했다. 아이폰 앱을 내려받으면 해당 앱과 연동된 에이전트도 함께 설치하는 방안이 거론됐다.앱을 설치하면 아이메시지(iMessage) 확장 기능을 함께 쓸 수 있는 것과 비슷한 방식이다. 앞서 디 인포메이션도 지난 5월 애플이 외부 AI 에이전트를 앱스토어에 수용하는 방안을 모색하고 있다고 보도했다.애플은 그동안 외부 개발사가 앱의 기능을 시리에 연결할 수 있도록 해 왔다. 지난 11월에는 ‘iOS 27.3’ 베타에서 개발자들이 ‘앱 인텐트(A",
+   "publishedAt": 1796627395000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.8,
+   "hot": false
+  },
+  {
+   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50755200",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 255,
+   "comments": 88,
+   "publishedAt": 1796348196000,
+   "isAI": true,
+   "score": 30.7,
+   "hot": false,
+   "lastWeekRank": 84
+  },
+  {
+   "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218193",
+   "summary": "중국 AI 칩 기업 무어스레드가 단일 AI 컴퓨팅 클러스터용으로 자체 GPU ‘MTT S5000’ 2만개를 공급하며 대규모 클러스터 상용화 단계에 진입했다.무어스레드는 6일 상하이증권거래소 공시를 통해 단일 AI 클러스터에 MTT S5000 2만개를 납품했으며, 고객사 확인 기준 설치와 전원 가동까지 마쳤다고 밝혔다.단일 클러스터 기준으로는 회사 설립 이후 최대 물량이다. 블룸버그에 따르면 이번 클러스터는 대규모 AI 모델 학습을 주력으로 하면서 추론 작업도 함께 처리하도록 설계됐다.주문은 OEM 파트너와 유통 채널을 거쳐 진행됐다",
+   "publishedAt": 1796625600000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.7,
+   "hot": false
   },
   {
    "title": "LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축",
@@ -1262,7 +1305,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31,
+   "score": 30.6,
    "hot": false
   },
   {
@@ -1276,7 +1319,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31,
+   "score": 30.6,
    "hot": false
   },
   {
@@ -1290,23 +1333,8 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31,
+   "score": 30.6,
    "hot": false
-  },
-  {
-   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50755200",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 253,
-   "comments": 88,
-   "publishedAt": 1796348196000,
-   "isAI": true,
-   "score": 30.8,
-   "hot": false,
-   "lastWeekRank": 84
   },
   {
    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -1319,7 +1347,7 @@
    "comments": 173,
    "publishedAt": 1796400199000,
    "isAI": false,
-   "score": 30.7,
+   "score": 30.5,
    "hot": false,
    "lastWeekRank": 52
   },
@@ -1334,7 +1362,7 @@
    "comments": 23,
    "publishedAt": 1796452176000,
    "isAI": false,
-   "score": 30.6,
+   "score": 30.3,
    "hot": false,
    "lastWeekRank": 45
   },
@@ -1349,7 +1377,7 @@
    "comments": 56,
    "publishedAt": 1796412805000,
    "isAI": true,
-   "score": 30.6,
+   "score": 30.3,
    "hot": false,
    "lastWeekRank": 51
   },
@@ -1364,21 +1392,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 30.6,
-   "hot": false
-  },
-  {
-   "title": "텐센트, AI로 수학 난제 65개 해결…중국 오픈웨이트 모델의 약진",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218171",
-   "summary": "텐센트가 오픈웨이트 AI 모델과 수학 연구 에이전트를 활용해 미해결 수학 문제 65개를 해결했다고 발표했다. 오픈AI와 앤트로픽 등이 미공개 내부 모델로 잇달아 수학 연구 성과를 내놓는 가운데, 모델 가중치와 추론 기록까지 공개해 외부 연구자들이 검증하고 후속 연구에 활용할 수 있도록 한 것이 특징이다.텐센트는 2일 공식 블로그를 통해 범용 AI 모델 'Hy4'와 다중 에이전트 기반 증명 시스템 '하이프로버(HyProver)'를 활용한 수학 연구 결과를 공개했다. Hy4의 모델 가중치는 허깅페이스에서 내려받을 수 있다.기하학과 해석",
-   "publishedAt": 1796618876000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 30.5,
+   "score": 30.2,
    "hot": false
   },
   {
@@ -1392,9 +1406,23 @@
    "comments": 242,
    "publishedAt": 1796331527000,
    "isAI": true,
-   "score": 30.3,
+   "score": 30.1,
    "hot": false,
    "lastWeekRank": 58
+  },
+  {
+   "title": "텐센트, AI로 수학 난제 65개 해결…중국 오픈웨이트 모델의 약진",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218171",
+   "summary": "텐센트가 오픈웨이트 AI 모델과 수학 연구 에이전트를 활용해 미해결 수학 문제 65개를 해결했다고 발표했다. 오픈AI와 앤트로픽 등이 미공개 내부 모델로 잇달아 수학 연구 성과를 내놓는 가운데, 모델 가중치와 추론 기록까지 공개해 외부 연구자들이 검증하고 후속 연구에 활용할 수 있도록 한 것이 특징이다.텐센트는 2일 공식 블로그를 통해 범용 AI 모델 'Hy4'와 다중 에이전트 기반 증명 시스템 '하이프로버(HyProver)'를 활용한 수학 연구 결과를 공개했다. Hy4의 모델 가중치는 허깅페이스에서 내려받을 수 있다.기하학과 해석",
+   "publishedAt": 1796618876000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.1,
+   "hot": false
   },
   {
    "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체",
@@ -1407,35 +1435,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 30.3,
-   "hot": false
-  },
-  {
-   "title": "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218179",
-   "summary": "SK하이닉스와 TSMC가 최대 고객인 엔비디아에 대한 매출 의존도를 낮추기 위해 고객 다변화에 나서고 있다. 젠슨 황 엔비디아 CEO를 둘러싼 논란과 미국 정부의 중국 반도체 우회 유출 조사로 특정 기업에 지나치게 의존하는 AI 반도체 공급망의 취약성이 드러났다는 분석이다.파이낸셜타임스(FT)는 6일(현지시간) 엔비디아가 SK하이닉스와 TSMC 매출의 약 20%를 차지하는 최대 고객이라며, 최근 황 CEO의 일시적인 퇴진과 복귀를 계기로 두 기업의 고객 다변화 필요성이 커졌다고 보도했다.특히 SK하이닉스는 최근 엔비디아 매출 비중이",
-   "publishedAt": 1796615326000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 30.2,
-   "hot": false
-  },
-  {
-   "title": "오픈AI, '4차원 푸앵카레 추측' 반증 주장…네이처 \"손꼽히는 수학 성과\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218169",
-   "summary": "오픈AI가 미공개 AI 모델을 활용해 60년 넘게 풀리지 않았던 수학 난제인 '4차원 매끄러운 푸앵카레 추측(smooth 4D Poincaré conjecture)'을 반증했다고 주장했다. 과학 전문지 네이처는 이를 리만 가설, 나비에-스토크스 난제와 함께 올해 AI가 내놓은 가장 중요한 수학 연구 성과 중 하나로 꼽았다. 증명이 사실로 확인된다면 120년 넘게 이어진 푸앵카레 추측 연구의 마지막 미해결 문제를 AI가 해결하는 셈이다.오픈AI는 4일(현지시간) 공개 수학 연구 저장소인 '오픈AI 매스(OpenAI/math)'에 4차",
-   "publishedAt": 1796614191000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 30.1,
+   "score": 29.9,
    "hot": false
   }
  ]
