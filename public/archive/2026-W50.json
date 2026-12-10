@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796904849916,
+ "updatedAt": 1796908507055,
  "week": "2026-W50",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 356,
-   "comments": 255,
+   "engagement": 371,
+   "comments": 271,
    "publishedAt": 1796876675000,
    "isAI": true,
-   "score": 59.1,
+   "score": 58.8,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 810,
-   "comments": 747,
+   "engagement": 812,
+   "comments": 748,
    "publishedAt": 1796826213000,
    "isAI": true,
-   "score": 57.7,
+   "score": 57.2,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1147,
-   "comments": 441,
+   "engagement": 1172,
+   "comments": 453,
    "publishedAt": 1796840207000,
    "isAI": false,
-   "score": 56,
+   "score": 55.6,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 562,
-   "comments": 183,
+   "engagement": 569,
+   "comments": 185,
    "publishedAt": 1796828398000,
    "isAI": true,
-   "score": 55.2,
+   "score": 54.8,
    "hot": true
   },
   {
@@ -65,25 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 426,
-   "comments": 144,
+   "engagement": 429,
+   "comments": 145,
    "publishedAt": 1796840652000,
    "isAI": true,
-   "score": 54.9,
-   "hot": true
-  },
-  {
-   "title": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50828791",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 244,
-   "comments": 261,
-   "publishedAt": 1796850142000,
-   "isAI": true,
-   "score": 51.8,
+   "score": 54.4,
    "hot": true
   },
   {
@@ -93,11 +79,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 330,
-   "comments": 120,
+   "engagement": 358,
+   "comments": 130,
    "publishedAt": 1796877550000,
    "isAI": false,
-   "score": 51.2,
+   "score": 51.3,
+   "hot": true
+  },
+  {
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50828791",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 245,
+   "comments": 264,
+   "publishedAt": 1796850142000,
+   "isAI": true,
+   "score": 51.3,
    "hot": true
   },
   {
@@ -107,11 +107,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 471,
-   "comments": 229,
+   "engagement": 485,
+   "comments": 232,
    "publishedAt": 1796851784000,
    "isAI": false,
-   "score": 50.5,
+   "score": 50.2,
    "hot": true
   },
   {
@@ -121,11 +121,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 532,
-   "comments": 370,
+   "engagement": 534,
+   "comments": 371,
    "publishedAt": 1796837944000,
    "isAI": false,
-   "score": 49.6,
+   "score": 49.2,
    "hot": true
   },
   {
@@ -135,12 +135,40 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 229,
+   "engagement": 231,
    "comments": 199,
    "publishedAt": 1796835981000,
    "isAI": true,
-   "score": 49.3,
+   "score": 48.9,
    "hot": true
+  },
+  {
+   "title": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책",
+   "url": "https://news.hada.io/topic?id=38735&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "AI 코딩 에이전트가 셸 명령을 실행할 때 승인 창과 명령 차단 목록만으로는 왜 부족한지, macOS Seatbelt·Docker·microVM으로 실제 경계를 만들고 직접 시험한 결과를 정리한 글 승인 창은 피로 때문에 무너짐 에이전트는 2분에 도구 호출을 30번 할 수 있는데, 명령 하나를 제대로 검토하려면 15~20초가 걸림. 결국 읽지 않고 Enter를 누르게 됨 npm test 처럼 짧은 명령도 package.json 스크립트, 테스트 헬퍼, node_modules의 postinstall, 셸 환경 변수까지 함께 실행하므로",
+   "publishedAt": 1796901234000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 48.9,
+   "hot": true
+  },
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50809071",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1095,
+   "comments": 673,
+   "publishedAt": 1796741333000,
+   "isAI": true,
+   "score": 48.7,
+   "hot": false
   },
   {
    "title": "Show GN: System Pattern Atlas - 시스템 패턴 사전",
@@ -153,7 +181,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.3,
+   "score": 48.7,
    "hot": true
   },
   {
@@ -167,22 +195,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.1,
+   "score": 48.5,
    "hot": true
-  },
-  {
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50809071",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1094,
-   "comments": 673,
-   "publishedAt": 1796741333000,
-   "isAI": true,
-   "score": 49,
-   "hot": false
   },
   {
    "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
@@ -195,7 +209,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.6,
+   "score": 48.1,
+   "hot": true
+  },
+  {
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50832741",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 267,
+   "comments": 154,
+   "publishedAt": 1796870375000,
+   "isAI": false,
+   "score": 47.8,
    "hot": true
   },
   {
@@ -209,7 +237,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 48.1,
+   "score": 47.7,
+   "hot": false
+  },
+  {
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50829443",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 147,
+   "comments": 96,
+   "publishedAt": 1796853025000,
+   "isAI": true,
+   "score": 47.5,
    "hot": false
   },
   {
@@ -223,41 +265,13 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48,
+   "score": 47.5,
    "hot": true
-  },
-  {
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-   "url": "https://github.com/facebookresearch/universal-brain",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50832741",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 255,
-   "comments": 149,
-   "publishedAt": 1796870375000,
-   "isAI": false,
-   "score": 47.9,
-   "hot": true
-  },
-  {
-   "title": "Anthropic announces Explore, a Claude artifacts app store",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50829443",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 145,
-   "comments": 93,
-   "publishedAt": 1796853025000,
-   "isAI": true,
-   "score": 47.9,
-   "hot": false
   },
   {
    "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
    "url": "https://news.hada.io/topic?id=38724&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하려 함 기본 규제 대상은 누적 학습 연산량이 10^26회 이상 인 모델을 학습했거나 학습 중이며, 계열사 합산으로 최근 12개월간 AI 모델 학습에 1억 달러 이상 지출한 개발사임 프런티어 모델을 미세 조정하거나 증류한 파생 모델 도 원칙적으로 프런티어 모델에 해당하며, 해당 모델 제작에 1,000만 달러 이상 쓴 개발사에는 별도의 적용 기준을 둠 모델을 회수할 수 없",
+   "summary": "미국 하원의원 3명이 대규모 AI 모델에 연방 안전 기준과 독립 평가, 정기 검사를 적용하는 SAFE AI Act 토론용 초안 을 공개함 가중치를 공개한 뒤 사용을 막을 수 없는 배포 도 제한 대상임. 미국 AI 표준혁신센터(CAISI)가 해당 모델의 문제점을 공식 통보하면, 센터장이 시정 계획을 승인하거나 지적 사항이 가중치 공개의 위험과 무관하다고 서면 판단할 때까지 그런 방식으로 공개할 수 없음 기본 적용 대상은 학습에 10²⁶회 이상 연산을 사용한 모델 을 개발하고, 최근 12개월간 계열사를 포함해 AI 모델 학습에 1억 달",
    "publishedAt": 1796888111000,
    "source": "GeekNews",
    "sourceType": "community",
@@ -265,21 +279,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.6,
-   "hot": true
-  },
-  {
-   "title": "Show GN: 브라우저에서 AI 에이전트를 직접 만들어보는 Agent Canvas를 만들었습니다",
-   "url": "https://news.hada.io/topic?id=38722&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "브라우저는 웹페이지를 보는 것 외에도 자료를 읽고 검색하거나 정보를 비교하고 메일을 작성하는 등 다양한 작업을 처리하는 공간입니다. 이런 작업을 AI 에이전트가 브라우저 안에서 직접 처리할 수 있다면 어떨까 하는 생각에서 시작한 프로젝트입니다. 단순히 웹페이지를 요약하거나 질문에 답하는 기능을 넘어 여러 작업을 블록으로 연결하고 실행할 수 있는 크롬 확장 프로그램 Agent Canvas를 만들었습니다. 예를 들어 페이지를 읽고 필요한 정보를 추출한 뒤 다른 에이전트가 결과를 검토하도록 구성할 수 있습니다. 질문 유형에 …",
-   "publishedAt": 1796885761000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 47.3,
+   "score": 47.1,
    "hot": true
   },
   {
@@ -293,8 +293,22 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 47.2,
+   "score": 46.8,
    "hot": false
+  },
+  {
+   "title": "Show GN: 브라우저에서 AI 에이전트를 직접 만들어보는 Agent Canvas를 만들었습니다",
+   "url": "https://news.hada.io/topic?id=38722&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "브라우저는 웹페이지를 보는 것 외에도 자료를 읽고 검색하거나 정보를 비교하고 메일을 작성하는 등 다양한 작업을 처리하는 공간입니다. 이런 작업을 AI 에이전트가 브라우저 안에서 직접 처리할 수 있다면 어떨까 하는 생각에서 시작한 프로젝트입니다. 단순히 웹페이지를 요약하거나 질문에 답하는 기능을 넘어 여러 작업을 블록으로 연결하고 실행할 수 있는 크롬 확장 프로그램 Agent Canvas를 만들었습니다. 예를 들어 페이지를 읽고 필요한 정보를 추출한 뒤 다른 에이전트가 결과를 검토하도록 구성할 수 있습니다. 질문 유형에 …",
+   "publishedAt": 1796885761000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 46.8,
+   "hot": true
   },
   {
    "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
@@ -307,7 +321,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.9,
+   "score": 46.4,
    "hot": true
   },
   {
@@ -317,11 +331,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 589,
-   "comments": 347,
+   "engagement": 590,
+   "comments": 348,
    "publishedAt": 1796753367000,
    "isAI": true,
-   "score": 46.4,
+   "score": 46,
    "hot": false
   },
   {
@@ -335,7 +349,7 @@
    "comments": 198,
    "publishedAt": 1796749216000,
    "isAI": true,
-   "score": 46.3,
+   "score": 45.9,
    "hot": false
   },
   {
@@ -346,10 +360,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 764,
-   "comments": 212,
+   "comments": 213,
    "publishedAt": 1796787024000,
    "isAI": false,
-   "score": 46.1,
+   "score": 45.7,
    "hot": false
   },
   {
@@ -359,11 +373,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 499,
+   "engagement": 501,
    "comments": 207,
    "publishedAt": 1796759850000,
    "isAI": true,
-   "score": 46,
+   "score": 45.6,
    "hot": false
   },
   {
@@ -377,7 +391,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 46,
+   "score": 45.5,
    "hot": false
   },
   {
@@ -387,17 +401,17 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 507,
-   "comments": 1308,
+   "engagement": 510,
+   "comments": 1314,
    "publishedAt": 1796754327000,
    "isAI": true,
-   "score": 45.5,
+   "score": 45.2,
    "hot": false
   },
   {
    "title": "AI는 물과 전기를 얼마나 사용할까?",
    "url": "https://news.hada.io/topic?id=38712&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "OpenAI가 2026년 7월 ChatGPT와 Codex의 실제 요청 및 데이터센터 기록 을 분석해 질의당 전력, 물 소비량과 배출량을 추산함. 데이터센터의 직접 물 소비와 발전 과정의 간접 물 소비를 함께 측정함 질의당 전력 소비는 중앙값 0.33Wh, 평균 2.9Wh 로 나타남. 일부 길고 복잡한 작업이 많은 전력을 사용해 평균을 크게 끌어올림 질의당 물 소비는 데이터센터에서 중앙값 0.002mL, 평균 0.97mL , 미국 시설의 발전 과정에서 별도로 중앙값 0.91mL, 평균 11mL였음. 각 중앙값은 서로 다른 질의에 해당",
+   "summary": "OpenAI가 2026년 7월 ChatGPT와 Codex의 실제 요청 및 데이터센터 기록 을 분석해 질의당 전력, 물 소비량과 배출량을 추산함. 데이터센터의 직접 물 소비와 발전 과정의 간접 물 소비를 함께 측정함 요청당 전력 사용량은 중앙값 0.33Wh, 평균 2.9Wh 였음. 코드베이스를 대대적으로 수정하는 것처럼 오래 걸리는 일부 작업이 평균을 끌어올림 데이터센터에서 직접 소비한 물 은 요청당 중앙값 0.002mL , 평균 0.97mL 였음. 미국 시설에서 전기를 만드는 데 소비한 물 은 별도로 중앙값 0.91mL , 평균 1",
    "publishedAt": 1796870185000,
    "source": "GeekNews",
    "sourceType": "community",
@@ -405,7 +419,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.2,
+   "score": 44.7,
    "hot": true
   },
   {
@@ -419,7 +433,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.8,
+   "score": 44.3,
    "hot": true
   },
   {
@@ -429,40 +443,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1064,
+   "engagement": 1065,
    "comments": 463,
    "publishedAt": 1796749181000,
    "isAI": false,
-   "score": 44.4,
+   "score": 44,
    "hot": false
-  },
-  {
-   "title": "mirroir-mcp - AI 에이전트가 내 아이폰을 조작하는 MCP 서버",
-   "url": "https://news.hada.io/topic?id=38708&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Claude Code, Codex, Cursor 같은 에이전트가 Mac의 아이폰 미러링 을 통해 실제 아이폰에서 앱을 열고, 화면을 읽고, 탭하거나 글자를 입력 이미 로그인해 둔 앱을 그대로 사용 하며, 아이폰에 별도 앱을 설치하거나 개발자 모드를 켤 필요가 없음 기본은 Mac에서 OCR로 화면의 글자와 위치를 파악 하고, 필요하면 AI 이미지 인식으로 아이콘과 스위치 상태도 읽음. macOS 26부터는 앱에서 재생되는 음성을 Mac에서 텍스트로 변환 에이전트가 수행한 절차를 SKILL.md 로 저장 하고, 실행용으로 변환하면 LL",
-   "publishedAt": 1796862602000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 44.2,
-   "hot": true
-  },
-  {
-   "title": "글항아리 출판사, AI로 번역한 책에 가짜 번역자 표기한 뒤 2번에 걸쳐 공식 사과",
-   "url": "https://news.hada.io/topic?id=38706&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "출판사 글항아리가 콜린 우다드의 『분열하는 미국』을 AI로 초벌 번역한 뒤 가공의 인물을 번역자로 내세워 출간 한 일에 대해 사과문을 냄 10월 출간된 이 책의 번역자 ‘김주헌’은 실존하지 않는 인물 로, 책에 실린 학력과 기자·편집자 경력도 허위였음 AI 번역 사실은 출간 당시 독자에게 공개되지 않았으며 원저자도 알지 못했음 편집부에서 전문 번역가에게 다시 맡길 것을 제안했지만 받아들여지지 않았으며, 강성민/이은혜 공동대표는 사과문에서 편집부의 문제 제기를 받아들이지 않은 책임은 두 대표에게 있다 고 밝힘 글항아리 …",
-   "publishedAt": 1796861702000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 44.1,
-   "hot": true
   },
   {
    "title": "France bill would jail Monero and crypto-mixer users for five years",
@@ -471,11 +457,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 236,
-   "comments": 224,
+   "engagement": 237,
+   "comments": 226,
    "publishedAt": 1796842107000,
    "isAI": false,
-   "score": 43.7,
+   "score": 43.3,
    "hot": true
   },
   {
@@ -489,7 +475,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 43.6,
+   "score": 43.1,
    "hot": false
   },
   {
@@ -503,7 +489,7 @@
    "comments": 420,
    "publishedAt": 1796730209000,
    "isAI": true,
-   "score": 43.2,
+   "score": 42.8,
    "hot": false
   },
   {
@@ -514,11 +500,25 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 117,
-   "comments": 171,
+   "comments": 172,
    "publishedAt": 1796826813000,
    "isAI": true,
-   "score": 43,
+   "score": 42.6,
    "hot": false
+  },
+  {
+   "title": "RAM 대란에서 살아남기: Linux의 swap, zram, zswap",
+   "url": "https://news.hada.io/topic?id=38739&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "swap 은 단순한 비상 메모리가 아니라, Linux가 익명 페이지까지 회수하며 메모리를 관리할 수 있게 하는 수단임 zram 은 RAM 안에 페이지를 압축해 저장하므로 디스크보다 빠르지만, 압축 데이터도 RAM을 차지하고 CPU 부하가 높을 때 지연과 성능 변동이 커질 수 있음 zswap 은 디스크 swap 앞의 압축 캐시로, 최근에 내보낸 페이지는 RAM에 두고 오래 쓰지 않은 페이지는 디스크로 보내는 방식임 zram과 zswap의 동시 사용 은 권장하지 않음. zswap이 zram의 앞단에도 놓이므로 압축 처리가 중복됨 적합한",
+   "publishedAt": 1796906041000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.7,
+   "hot": true
   },
   {
    "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
@@ -527,12 +527,40 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 135,
-   "comments": 56,
+   "engagement": 138,
+   "comments": 58,
    "publishedAt": 1796863114000,
    "isAI": false,
-   "score": 41.6,
+   "score": 41.3,
    "hot": false
+  },
+  {
+   "title": "Cloudflare, 벨기에에서 1.1.1.1 서비스 강제 철수",
+   "url": "https://news.hada.io/topic?id=38737&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Cloudflare가 온라인 저작권 침해 차단을 요구한 법원 명령 에 따라 2027년 1월 2일부터 벨기에로 위치가 판정된 IP 주소에 1.1.1.1 DNS 서비스 를 중단함 법원은 공용 DNS 리졸버로 침해 의심 사이트를 차단하도록 명령하고, 불이행 시 하루 10만 유로 의 제재금을 부과함 중단 이후 해당 IP의 요청에는 DNS 오류 가 반환되며, 1.1.1.1에만 의존하는 이용자는 별다른 설명 없이 웹사이트와 앱에 접속하지 못하게 됨 이용 범위가 가정뿐 아니라 정부기관, 병원, 은행 등으로 넓고, DNS 주소가 하드코딩된 기기 ",
+   "publishedAt": 1796902417000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.2,
+   "hot": true
+  },
+  {
+   "title": "Show GN: Is Anyone There? | 말없이 함께 앉아 있는 온라인 방",
+   "url": "https://news.hada.io/topic?id=38736&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "가끔은 대화하고 싶진 않은데 누군가 곁에 있으면 좋겠다는 생각이 들어서, 작은 온라인 방을 만들었습니다. 회원가입도 채팅도 없어요. 의자 하나를 골라 앉으면, 같은 시간에 들어온 사람들과 말없이 시간을 보낼 수 있습니다. 창밖 날씨가 바뀌고, 고양이 모모가 방을 돌아다녀요. 모모가 앉아 있거나 잠들어 있을 때는 쓰다듬을 수도 있어요. 잠깐 쉬고 싶을 때 들러서 앉아 보세요. 써 보신 소감도 편하게 남겨 주세요. https://isanyonethere.life",
+   "publishedAt": 1796901547000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.1,
+   "hot": true
   },
   {
    "title": "Security Update Regarding HashiCorp CI Systems",
@@ -545,7 +573,7 @@
    "comments": 348,
    "publishedAt": 1796734635000,
    "isAI": false,
-   "score": 41.2,
+   "score": 40.9,
    "hot": false
   },
   {
@@ -559,8 +587,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.6,
+   "score": 40.2,
    "hot": true
+  },
+  {
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "publishedAt": 1796907600000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 39.9,
+   "hot": false
   },
   {
    "title": "Android에서 iOS 27을 앱으로 실행하기",
@@ -573,7 +615,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.4,
+   "score": 39.9,
    "hot": true
   },
   {
@@ -587,13 +629,13 @@
    "comments": 128,
    "publishedAt": 1796752255000,
    "isAI": true,
-   "score": 40.1,
+   "score": 39.8,
    "hot": false
   },
   {
-   "title": "Meta의 Universal Brain Model: 뇌 측정 장치 5종을 하나의 인코더로 처리, 11만 3천 시간 사전학습",
+   "title": "Meta, 5가지 뇌 활동 기록을 한 모델로 분석하는 Universal Brain Model 공개",
    "url": "https://news.hada.io/topic?id=38725&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Universal Brain Model 은 EEG, MEG, 두개내 EEG, fMRI, fNIRS를 장치별 입력층과 하나의 공통 인코더로 처리하는 뇌 신호 파운데이션 모델임 11만 3천 시간 의 기록으로 가려진 뇌 신호를 복원하고 텍스트, 음성, 이미지, 영상 자극을 예측하도록 사전학습함 74개 과제와 60개 모델을 비교하는 NeuralBench 에서 장치별 평가 모두 1위를 기록했으며, 모델 크기와 연산량이 늘수록 성능이 향상됨 현재 xtiny부터 base까지 4개 크기 를 공개했으나, v0.1 체크포인트는 전체 사전학습 연구 데",
+   "summary": "Meta의 Universal Brain Model 은 뇌파(EEG), 뇌자도(MEG), 두개내 EEG, fMRI, fNIRS로 측정한 뇌 활동을 하나의 모델로 분석함 3만 5,000명 이상에게서 수집한 11만 3,000시간의 기록 으로 사전학습함. 기록의 일부를 가리고 복원하는 동시에, 참가자에게 제시된 텍스트, 음성, 이미지, 영상 자극을 예측하도록 학습함 수면 단계 분류와 이미지 판별 등을 포함한 NeuralBench 74개 과제에서 기존 모델 60개와 비교 했으며, 5가지 측정 방식 모두 종합 점수 1위를 기록함 현재 xtin",
    "publishedAt": 1796888291000,
    "source": "GeekNews",
    "sourceType": "community",
@@ -601,21 +643,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40,
-   "hot": true
-  },
-  {
-   "title": ".NET Framework 취약점으로 인증되지 않은 공격자의 코드 실행 가능",
-   "url": "https://news.hada.io/topic?id=38721&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "CVE-2026-142748 은 .NET Framework의 ASP.NET 런타임 컴파일 파이프라인에 있는 코드 주입 취약점으로, 인증 없이 조작된 요청 하나만으로 웹 애플리케이션 권한의 코드를 실행할 수 있음 공격 대상은 런타임 컴파일을 허용하는 ASP.NET 애플리케이션 이며, 사용자 상호작용이 필요 없고 같은 파이프라인을 사용하는 서드파티 애플리케이션과 웹 프레임워크도 영향을 받을 수 있음 영향 범위는 지원되는 Windows와 Windows Server의 .NET Framework 3.5, 4.6.2~4.7.2, 4.8, 4.",
-   "publishedAt": 1796884367000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 39.5,
+   "score": 39.6,
    "hot": true
   },
   {
@@ -625,12 +653,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 127,
+   "engagement": 128,
    "comments": 47,
    "publishedAt": 1796848465000,
    "isAI": false,
-   "score": 39.4,
+   "score": 39.1,
    "hot": false
+  },
+  {
+   "title": ".NET Framework 취약점으로 ASP.NET에서 인증 없이 원격 코드 실행 가능",
+   "url": "https://news.hada.io/topic?id=38721&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "CVE-2026-142748 은 .NET Framework의 ASP.NET 런타임 컴파일 파이프라인에 있는 코드 주입 취약점으로, 인증 없이 조작된 요청 하나만으로 웹 애플리케이션 권한의 코드를 실행할 수 있음 공격 대상은 런타임 컴파일을 허용하는 ASP.NET 애플리케이션 이며, 사용자 상호작용이 필요 없고 같은 파이프라인을 사용하는 서드파티 애플리케이션과 웹 프레임워크도 영향을 받을 수 있음 영향 범위는 지원되는 Windows와 Windows Server의 .NET Framework 3.5, 4.6.2~4.7.2, 4.8, 4.",
+   "publishedAt": 1796884367000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 39.1,
+   "hot": true
   },
   {
    "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -643,7 +685,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 38.9,
+   "score": 38.6,
    "hot": false
   },
   {
@@ -653,12 +695,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 168,
-   "comments": 189,
+   "engagement": 171,
+   "comments": 190,
    "publishedAt": 1796819653000,
    "isAI": false,
-   "score": 38.6,
-   "hot": true
+   "score": 38.4,
+   "hot": false
   },
   {
    "title": "Building a networking switch ASIC chip",
@@ -671,11 +713,11 @@
    "comments": 32,
    "publishedAt": 1796788794000,
    "isAI": false,
-   "score": 38.4,
+   "score": 38.1,
    "hot": false
   },
   {
-   "title": "GPUI, 독립 저장소로 분리",
+   "title": "Zed의 Rust UI 프레임워크 GPUI, 독립 저장소에서 새 버전 배포",
    "url": "https://news.hada.io/topic?id=38715&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
    "summary": "Zed의 화면을 그려 온 Rust UI 프레임워크 GPUI 가 Zed 저장소에서 분리돼, Apache 2.0 라이선스의 독립 저장소와 새로운 crates.io 릴리스로 제공됨 게임 엔진처럼 GPU 셰이더에 데이터를 공급하는 구조 로 설계됐으며, 키 입력에 한 프레임 안에 반응하는 편집기를 만들기 위해 처음부터 개발됨 Zed의 후속 제품인 Delta 를 개발하면서 웹으로 이식됐고, 데스크톱 화면을 그리는 동일한 Rust 코드가 WebAssembly 로 컴파일돼 브라우저에서도 실행됨 Rust 코딩 에이전트의 발전 과 GPUI를 채택하는",
    "publishedAt": 1796873555000,
@@ -685,7 +727,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.3,
+   "score": 37.9,
    "hot": true
   },
   {
@@ -699,7 +741,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38,
+   "score": 37.6,
    "hot": true
   },
   {
@@ -713,7 +755,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38,
+   "score": 37.6,
    "hot": true
   },
   {
@@ -724,10 +766,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 115,
-   "comments": 128,
+   "comments": 135,
    "publishedAt": 1796776398000,
    "isAI": true,
-   "score": 37.9,
+   "score": 37.5,
    "hot": false
   },
   {
@@ -741,7 +783,7 @@
    "comments": 446,
    "publishedAt": 1796657946000,
    "isAI": true,
-   "score": 37.6,
+   "score": 37.3,
    "hot": false
   },
   {
@@ -755,35 +797,7 @@
    "comments": 108,
    "publishedAt": 1796744063000,
    "isAI": true,
-   "score": 37.2,
-   "hot": false
-  },
-  {
-   "title": "개인 보안, 어떻게 챙기고 있나요?",
-   "url": "https://news.hada.io/topic?id=38705&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "최근 잇따른 보안 사고를 계기로, 계정과 기기, 개인 데이터를 실제로 어떻게 보호하는지 물어본 것에 대한 답변들 Lobste.rs의 사용자 의견들 정리 가입처마다 다른 이메일 주소 사용 — 은행처럼 중요한 계정과 일반 가입용 주소를 분리하고, 서비스마다 이메일 별칭과 긴 무작위 비밀번호를 사용함. 별칭으로 스팸이 들어오면 어느 가입처에 썼는지 알 수 있고 그 주소만 끌 수 있음. 스팸 필터만으로 충분해서 별칭을 일일이 관리할 실익이 적었다는 경험도 나옴. 안 쓰는 계정과 앱 정리 — 개인정보 유출 소식을 보고 오래된 계정과 …",
-   "publishedAt": 1796861237000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37,
-   "hot": false
-  },
-  {
-   "title": "공짜로 얻는 증명",
-   "url": "https://news.hada.io/topic?id=38703&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Elm 같은 타입 기반 함수형 언어 는 개발자가 프로그램마다 직접 증명을 작성하지 않아도, 언어 설계와 타입 검사로 여러 종류의 오류가 없음을 보장함 타입 건전성 과 대수적 데이터 타입 을 결합하면 예상하지 못한 데이터, 널 포인터 예외, 처리되지 않은 예외 같은 오류 범주를 제거할 수 있음 불변성 은 공유 데이터를 변경하면서 발생하는 버그를 차단하고, 관리되는 효과 는 부수 효과를 타입에 명시해 패키지의 동작을 검토하기 쉽게 만듦 테스트 는 반례를 찾아 버그의 존재를 드러내지만 일반적으로 부재를 증명하지 못하며, 증명 보 …",
-   "publishedAt": 1796861056000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37,
+   "score": 36.9,
    "hot": false
   },
   {
@@ -797,21 +811,7 @@
    "comments": 177,
    "publishedAt": 1796677586000,
    "isAI": false,
-   "score": 36.6,
-   "hot": false
-  },
-  {
-   "title": "The Intel 8087 chip: logarithm algorithms",
-   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50819142",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 166,
-   "comments": 38,
-   "publishedAt": 1796797727000,
-   "isAI": false,
-   "score": 36.5,
+   "score": 36.3,
    "hot": false
   },
   {
@@ -825,7 +825,21 @@
    "comments": 367,
    "publishedAt": 1796564171000,
    "isAI": true,
-   "score": 36.5,
+   "score": 36.3,
+   "hot": false
+  },
+  {
+   "title": "The Intel 8087 chip: logarithm algorithms",
+   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50819142",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 166,
+   "comments": 38,
+   "publishedAt": 1796797727000,
+   "isAI": false,
+   "score": 36.1,
    "hot": false
   },
   {
@@ -839,7 +853,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 36.1,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -853,7 +867,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35.9,
+   "score": 35.6,
    "hot": false
   },
   {
@@ -867,7 +881,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 35.3,
+   "score": 35.1,
    "hot": false
   },
   {
@@ -881,7 +895,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 35.3,
+   "score": 35,
    "hot": false
   },
   {
@@ -895,7 +909,7 @@
    "comments": 165,
    "publishedAt": 1796597589000,
    "isAI": true,
-   "score": 35,
+   "score": 34.9,
    "hot": false
   },
   {
@@ -909,7 +923,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 34.6,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -923,21 +937,7 @@
    "comments": 110,
    "publishedAt": 1796670684000,
    "isAI": false,
-   "score": 34.3,
-   "hot": false
-  },
-  {
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-   "publishedAt": 1796851042000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 34.3,
+   "score": 34.1,
    "hot": false
   },
   {
@@ -951,7 +951,7 @@
    "comments": 23,
    "publishedAt": 1796695403000,
    "isAI": true,
-   "score": 34.2,
+   "score": 34,
    "hot": false
   },
   {
@@ -965,15 +965,15 @@
    "comments": 837,
    "publishedAt": 1796491351000,
    "isAI": true,
-   "score": 34,
+   "score": 33.9,
    "hot": false,
    "lastWeekRank": 1
   },
   {
-   "title": "AI’s Jevons paradox may be losing steam",
-   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-   "publishedAt": 1796846670000,
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "publishedAt": 1796851042000,
    "source": "TechCrunch AI",
    "sourceType": "media",
    "lang": "en",
@@ -994,7 +994,21 @@
    "comments": 173,
    "publishedAt": 1796652415000,
    "isAI": false,
-   "score": 33.7,
+   "score": 33.5,
+   "hot": false
+  },
+  {
+   "title": "AI’s Jevons paradox may be losing steam",
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+   "publishedAt": 1796846670000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -1008,21 +1022,7 @@
    "comments": 504,
    "publishedAt": 1796588953000,
    "isAI": true,
-   "score": 33.5,
-   "hot": false
-  },
-  {
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "summary": "Anthropic is also releasing a curated page of public artifacts.",
-   "publishedAt": 1796842800000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 33.5,
+   "score": 33.4,
    "hot": false
   },
   {
@@ -1036,7 +1036,35 @@
    "comments": 521,
    "publishedAt": 1796633026000,
    "isAI": false,
-   "score": 33.4,
+   "score": 33.2,
+   "hot": false
+  },
+  {
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "summary": "Anthropic is also releasing a curated page of public artifacts.",
+   "publishedAt": 1796842800000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 33.2,
+   "hot": false
+  },
+  {
+   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+   "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50807851",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 215,
+   "comments": 76,
+   "publishedAt": 1796735935000,
+   "isAI": false,
+   "score": 33,
    "hot": false
   },
   {
@@ -1050,7 +1078,7 @@
    "comments": 199,
    "publishedAt": 1796640380000,
    "isAI": false,
-   "score": 33.1,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1064,7 +1092,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 33.1,
+   "score": 32.8,
    "hot": false
   },
   {
@@ -1078,7 +1106,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 33.1,
+   "score": 32.8,
    "hot": false
   },
   {
@@ -1092,21 +1120,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.1,
-   "hot": false
-  },
-  {
-   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-   "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50807851",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 204,
-   "comments": 69,
-   "publishedAt": 1796735935000,
-   "isAI": false,
-   "score": 32.9,
+   "score": 32.7,
    "hot": false
   },
   {
@@ -1120,7 +1134,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -1134,35 +1148,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.9,
-   "hot": false
-  },
-  {
-   "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218314",
-   "summary": "같은 AI 모델로 코딩 작업을 수행해도 성공률은 비슷하면서 실행 도구(하네스)에 따라 비용이 최대 5.1배 차이 난다는 연구 결과가 나왔다. 복잡한 기능을 추가하는 데 앞서 작업 성공에 필요한 기능과 불필요한 비용을 구분해야 한다는 지적이다.미국 UC버클리와 아레나 연구진은 3일(현지시간) 아카이브에 공개한 논문 ‘하네스택스(HarnessTax)’에서 '클로드 코드'와 오픈AI의 '코덱스 CLI', 오픈소스 도구 '파이(Pi)'를 비교했다. 8개 AI 모델을 대상으로 4개 코딩 벤치마크에서 작업 성공률과 실행 비용을 측정했다.이들",
-   "publishedAt": 1796892359000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.8,
-   "hot": false
-  },
-  {
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-   "publishedAt": 1796833800000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 32.7,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -1176,21 +1162,35 @@
    "comments": 133,
    "publishedAt": 1796678441000,
    "isAI": false,
-   "score": 32.6,
+   "score": 32.4,
    "hot": false
   },
   {
-   "title": "앤트로픽 “AI 안전 훈련만으로 부족…사전학습 데이터부터 관리해야”",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218298",
-   "summary": "앤트로픽이 AI의 위험 행동을 줄이려면 사후학습뿐 아니라 사전학습 데이터 관리도 강화해야 한다는 연구 결과를 공개했다. 학습 자료에서 습득한 일부 행동은 이후 안전성 훈련으로도 완전히 제거되지 않는다는 설명이다.앤트로픽 정렬 과학팀은 9일(현지시간) 공개한 연구에서 사전학습 데이터가 유해 출력과 백도어, 잘못된 믿음 등의 형성에 기여할 수 있다고 밝혔다. 연구진은 개발자들이 사전학습 데이터가 모델 정렬에 미치는 영향을 과소평가하고 있을 수 있다고 지적했다.정렬(Alignment)은 AI가 개발자와 이용자의 의도에 맞게 행동하도록 만",
-   "publishedAt": 1796890683000,
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+   "publishedAt": 1796833800000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 32.4,
+   "hot": false
+  },
+  {
+   "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218314",
+   "summary": "같은 AI 모델로 코딩 작업을 수행해도 성공률은 비슷하면서 실행 도구(하네스)에 따라 비용이 최대 5.1배 차이 난다는 연구 결과가 나왔다. 복잡한 기능을 추가하는 데 앞서 작업 성공에 필요한 기능과 불필요한 비용을 구분해야 한다는 지적이다.미국 UC버클리와 아레나 연구진은 3일(현지시간) 아카이브에 공개한 논문 ‘하네스택스(HarnessTax)’에서 '클로드 코드'와 오픈AI의 '코덱스 CLI', 오픈소스 도구 '파이(Pi)'를 비교했다. 8개 AI 모델을 대상으로 4개 코딩 벤치마크에서 작업 성공률과 실행 비용을 측정했다.이들",
+   "publishedAt": 1796892359000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.6,
+   "score": 32.4,
    "hot": false
   },
   {
@@ -1204,21 +1204,7 @@
    "comments": 106,
    "publishedAt": 1796627283000,
    "isAI": true,
-   "score": 32.5,
-   "hot": false
-  },
-  {
-   "title": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218313",
-   "summary": "오픈AI가 전자기기 펌웨어의 보안 취약점을 찾아내는 기업용 서비스를 준비하고 있다. 소스코드 점검에서 실제 기기에 탑재된 실행 코드 분석으로 대상을 넓히며 보안 사업을 확대한다.포춘은 8일(현지시간) 그렉 브록먼 오픈AI 공동 창업자 겸 사장이 ‘브레인스톰 AI’ 컨퍼런스에서 ‘바이너리 스캐닝’ 서비스 출시 계획을 공개했다고 보도했다.브록먼 사장은 보안 특화 모델 ‘GPT-6.2 사이버’가 “바이너리 분석에서 새로운 수준의 역량에 도달했다”며 소스코드뿐 아니라 실제 기기에서 실행되는 펌웨어에서도 취약점을 찾을 수 있다고 설명했다.바",
-   "publishedAt": 1796889506000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.5,
+   "score": 32.3,
    "hot": false
   },
   {
@@ -1228,82 +1214,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 713,
+   "engagement": 714,
    "comments": 211,
    "publishedAt": 1796515588000,
    "isAI": true,
-   "score": 32.4,
+   "score": 32.2,
    "hot": false,
    "lastWeekRank": 2
   },
   {
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-   "publishedAt": 1796829926000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 32.4,
-   "hot": false
-  },
-  {
-   "title": "오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218310",
-   "summary": "오픈AI가 개인 AI 에이전트 '닷츠(Dots)'에 전용 이메일 주소를 부여하는 기능을 출시했다. 이용자가 '챗GPT'를 열지 않고도 이메일로 업무를 맡기고 결과를 공유할 수 있도록 활용 범위를 넓혔다.오픈AI는 8일(현지시간) 공식 발표를 통해 닷츠에 이메일로 작업을 요청하고 자체 주소로 답변을 받는 '닷메일(Dotmail)' 기능을 공개했다.챗GPT 프로와 비즈니스 이용자에게 차례로 제공하며, 엔터프라이즈는 관리자 미리보기로 지원한다. 플러스 이용자에게도 추후 제공할 예정이다.이용자는 닷츠에 이메일을 직접 보내거나 기존 메일과",
-   "publishedAt": 1796889003000,
+   "title": "앤트로픽 “AI 안전 훈련만으로 부족…사전학습 데이터부터 관리해야”",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218298",
+   "summary": "앤트로픽이 AI의 위험 행동을 줄이려면 사후학습뿐 아니라 사전학습 데이터 관리도 강화해야 한다는 연구 결과를 공개했다. 학습 자료에서 습득한 일부 행동은 이후 안전성 훈련으로도 완전히 제거되지 않는다는 설명이다.앤트로픽 정렬 과학팀은 9일(현지시간) 공개한 연구에서 사전학습 데이터가 유해 출력과 백도어, 잘못된 믿음 등의 형성에 기여할 수 있다고 밝혔다. 연구진은 개발자들이 사전학습 데이터가 모델 정렬에 미치는 영향을 과소평가하고 있을 수 있다고 지적했다.정렬(Alignment)은 AI가 개발자와 이용자의 의도에 맞게 행동하도록 만",
+   "publishedAt": 1796890683000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.4,
-   "hot": false
-  },
-  {
-   "title": "오픈AI, '챗GPT' 폭력 위험 감지 시 대화 종료·계정 정지",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218303",
-   "summary": "오픈AI가 '챗GPT'에서 이용자의 폭력 위험 징후를 감지하면 경고를 보내고, 필요에 따라 대화를 종료하거나 계정을 일시 정지하는 안전장치를 도입했다. 기존에는 심각한 위험이 확인된 뒤 계정 정지 등의 조치를 취했지만, 앞으로는 위험 징후가 나타나는 초기 단계부터 개입한다는 것이 핵심이다.오픈AI는 9일(현지시간) 공식 블로그를 통해 온라인 안전 및 폭력 예방 전문기관 문샷(Moonshot)과 공동 개발한 새로운 보호 조치를 공개했다.오픈AI는 기존에도 폭력적인 요청에 대한 답변을 거부하고, 심각한 위험 징후가 발견되면 전문가의 검",
-   "publishedAt": 1796888301000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.4,
-   "hot": false
-  },
-  {
-   "title": "앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218300",
-   "summary": "앤트로픽과 오픈AI, 주요 보안 기업들이 AI 에이전트의 신원과 접근 권한을 관리하기 위한 개방형 표준을 공동 개발했다. 기업에서 여러 AI 에이전트를 동시에 운영할 때 개별 에이전트에 필요한 권한만 부여하고 활동을 추적할 수 있도록 한 것이다.앤트로픽은 8일(현지시간) 공식 블로그를 통해 AI 에이전트용 권한 부여 표준 'WAG(Workload Authorization Grant)'를 소개하고, 자사 서비스에 지원 기능을 도입한다고 발표했다.현재 기업에서는 여러 AI 에이전트가 공통 API 키나 서비스 계정을 사용하는 일이 많다.",
-   "publishedAt": 1796887932000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.3,
-   "hot": false
-  },
-  {
-   "title": "챗GPT, 미국 아이폰 앱 2년 연속 1위...제미나이 10위서 2위로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218308",
-   "summary": "오픈AI의 '챗GPT'가 올해 미국 애플 앱스토어에서 가장 많이 다운로드된 무료 아이폰 앱에 올랐다. 지난해에 이어 2년 연속 1위를 차지했으며, 구글의 '제미나이'도 지난해 10위에서 2위로 뛰어오르며 AI 챗봇이 나란히 1·2위를 차지했다.애플은 9일(현지시간) 앱스토어 연말 결산을 통해 2026년 미국 앱스토어 앱·게임 다운로드 순위를 공개했다.무료 아이폰 앱 부문에서는 챗GPT와 제미나이에 이어 틱톡, 왓츠앱, 구글, 스레드, 유튜브, 인스타그램, 지메일, 캡컷 순으로 나타났다.지난해 2위였던 메타의 스레드는 6위로, 3위였",
-   "publishedAt": 1796887563000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.3,
+   "score": 32.2,
    "hot": false
   },
   {
@@ -1317,7 +1247,91 @@
    "comments": 349,
    "publishedAt": 1796573081000,
    "isAI": false,
-   "score": 32.2,
+   "score": 32.1,
+   "hot": false
+  },
+  {
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "publishedAt": 1796829926000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 32.1,
+   "hot": false
+  },
+  {
+   "title": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218313",
+   "summary": "오픈AI가 전자기기 펌웨어의 보안 취약점을 찾아내는 기업용 서비스를 준비하고 있다. 소스코드 점검에서 실제 기기에 탑재된 실행 코드 분석으로 대상을 넓히며 보안 사업을 확대한다.포춘은 8일(현지시간) 그렉 브록먼 오픈AI 공동 창업자 겸 사장이 ‘브레인스톰 AI’ 컨퍼런스에서 ‘바이너리 스캐닝’ 서비스 출시 계획을 공개했다고 보도했다.브록먼 사장은 보안 특화 모델 ‘GPT-6.2 사이버’가 “바이너리 분석에서 새로운 수준의 역량에 도달했다”며 소스코드뿐 아니라 실제 기기에서 실행되는 펌웨어에서도 취약점을 찾을 수 있다고 설명했다.바",
+   "publishedAt": 1796889506000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.1,
+   "hot": false
+  },
+  {
+   "title": "오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218310",
+   "summary": "오픈AI가 개인 AI 에이전트 '닷츠(Dots)'에 전용 이메일 주소를 부여하는 기능을 출시했다. 이용자가 '챗GPT'를 열지 않고도 이메일로 업무를 맡기고 결과를 공유할 수 있도록 활용 범위를 넓혔다.오픈AI는 8일(현지시간) 공식 발표를 통해 닷츠에 이메일로 작업을 요청하고 자체 주소로 답변을 받는 '닷메일(Dotmail)' 기능을 공개했다.챗GPT 프로와 비즈니스 이용자에게 차례로 제공하며, 엔터프라이즈는 관리자 미리보기로 지원한다. 플러스 이용자에게도 추후 제공할 예정이다.이용자는 닷츠에 이메일을 직접 보내거나 기존 메일과",
+   "publishedAt": 1796889003000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.1,
+   "hot": false
+  },
+  {
+   "title": "오픈AI, '챗GPT' 폭력 위험 감지 시 대화 종료·계정 정지",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218303",
+   "summary": "오픈AI가 '챗GPT'에서 이용자의 폭력 위험 징후를 감지하면 경고를 보내고, 필요에 따라 대화를 종료하거나 계정을 일시 정지하는 안전장치를 도입했다. 기존에는 심각한 위험이 확인된 뒤 계정 정지 등의 조치를 취했지만, 앞으로는 위험 징후가 나타나는 초기 단계부터 개입한다는 것이 핵심이다.오픈AI는 9일(현지시간) 공식 블로그를 통해 온라인 안전 및 폭력 예방 전문기관 문샷(Moonshot)과 공동 개발한 새로운 보호 조치를 공개했다.오픈AI는 기존에도 폭력적인 요청에 대한 답변을 거부하고, 심각한 위험 징후가 발견되면 전문가의 검",
+   "publishedAt": 1796888301000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32,
+   "hot": false
+  },
+  {
+   "title": "앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218300",
+   "summary": "앤트로픽과 오픈AI, 주요 보안 기업들이 AI 에이전트의 신원과 접근 권한을 관리하기 위한 개방형 표준을 공동 개발했다. 기업에서 여러 AI 에이전트를 동시에 운영할 때 개별 에이전트에 필요한 권한만 부여하고 활동을 추적할 수 있도록 한 것이다.앤트로픽은 8일(현지시간) 공식 블로그를 통해 AI 에이전트용 권한 부여 표준 'WAG(Workload Authorization Grant)'를 소개하고, 자사 서비스에 지원 기능을 도입한다고 발표했다.현재 기업에서는 여러 AI 에이전트가 공통 API 키나 서비스 계정을 사용하는 일이 많다.",
+   "publishedAt": 1796887932000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32,
+   "hot": false
+  },
+  {
+   "title": "챗GPT, 미국 아이폰 앱 2년 연속 1위...제미나이 10위서 2위로",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218308",
+   "summary": "오픈AI의 '챗GPT'가 올해 미국 애플 앱스토어에서 가장 많이 다운로드된 무료 아이폰 앱에 올랐다. 지난해에 이어 2년 연속 1위를 차지했으며, 구글의 '제미나이'도 지난해 10위에서 2위로 뛰어오르며 AI 챗봇이 나란히 1·2위를 차지했다.애플은 9일(현지시간) 앱스토어 연말 결산을 통해 2026년 미국 앱스토어 앱·게임 다운로드 순위를 공개했다.무료 아이폰 앱 부문에서는 챗GPT와 제미나이에 이어 틱톡, 왓츠앱, 구글, 스레드, 유튜브, 인스타그램, 지메일, 캡컷 순으로 나타났다.지난해 2위였던 메타의 스레드는 6위로, 3위였",
+   "publishedAt": 1796887563000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32,
    "hot": false
   },
   {
@@ -1331,7 +1345,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.2,
+   "score": 31.9,
    "hot": false
   },
   {
@@ -1345,21 +1359,21 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.8,
    "hot": false
   },
   {
-   "title": "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218305",
-   "summary": "영국 경쟁 당국이 메타의 왓츠앱 운영 정책에 대한 반독점 조사에 착수했다. 자체 AI 에이전트 '뮤즈(Muse)'에는 왓츠앱을 통한 접근을 허용하면서 경쟁 서비스는 제한해 시장 지배적 지위를 남용했는지가 핵심이다.영국 경쟁시장청(CMA)은 9일(현지시간) 메타의 왓츠앱 운영 정책이 경쟁법을 위반했는지 조사에 착수했다고 밝혔다. 조사 기간 경쟁 AI 에이전트의 접근을 보장하도록 임시 조치를 부과하는 방안도 추진 중이다.CMA에 따르면 메타는 지난달 23일 영국에서 뮤즈를 출시하면서 수백만명의 왓츠앱 이용자가 직접 접근할 수 있도록 했",
-   "publishedAt": 1796883873000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32,
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50787332",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 764,
+   "comments": 428,
+   "publishedAt": 1796588496000,
+   "isAI": false,
+   "score": 31.6,
    "hot": false
   },
   {
@@ -1373,35 +1387,21 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.6,
    "hot": false
   },
   {
-   "title": "스포티파이, AI로 음악 산업 급변 속 조직 개편...400명 감원",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218292",
-   "summary": "세계 최대 음악 스트리밍 기업 스포티파이가 전체 직원의 5%인 400명을 감원한다. 생성 AI로 음악 산업이 급격한 변화를 맞은 가운데 조직을 간소화하고 의사결정 속도를 높이려는 조치로, 내년에도 추가 감원이 이뤄질 가능성이 있다.스포티파이는 9일(현지시간) 공식 블로그를 통해 공동 CEO인 알렉스 노르스트룀과 구스타프 쇠데르스트룀이 직원들에게 보낸 조직 개편 관련 메시지를 공개했다.두 CEO는 \"음악 산업은 불법 복제와 모바일 전환 이후 가장 큰 변화를 겪고 있다\"라며 \"더 명확한 책임 체계와 신속하게 판단하고 실행하는 효율적인",
-   "publishedAt": 1796882835000,
+   "title": "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218305",
+   "summary": "영국 경쟁 당국이 메타의 왓츠앱 운영 정책에 대한 반독점 조사에 착수했다. 자체 AI 에이전트 '뮤즈(Muse)'에는 왓츠앱을 통한 접근을 허용하면서 경쟁 서비스는 제한해 시장 지배적 지위를 남용했는지가 핵심이다.영국 경쟁시장청(CMA)은 9일(현지시간) 메타의 왓츠앱 운영 정책이 경쟁법을 위반했는지 조사에 착수했다고 밝혔다. 조사 기간 경쟁 AI 에이전트의 접근을 보장하도록 임시 조치를 부과하는 방안도 추진 중이다.CMA에 따르면 메타는 지난달 23일 영국에서 뮤즈를 출시하면서 수백만명의 왓츠앱 이용자가 직접 접근할 수 있도록 했",
+   "publishedAt": 1796883873000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.9,
-   "hot": false
-  },
-  {
-   "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
-   "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50816582",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 110,
-   "comments": 53,
-   "publishedAt": 1796774629000,
-   "isAI": false,
-   "score": 31.8,
+   "score": 31.6,
    "hot": false
   }
  ]
