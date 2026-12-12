@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797082477879,
+ "updatedAt": 1797087589772,
  "week": "2026-W50",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1539,
-   "comments": 849,
+   "engagement": 1577,
+   "comments": 874,
    "publishedAt": 1797015468000,
    "isAI": true,
-   "score": 64.6,
+   "score": 63.9,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 281,
-   "comments": 83,
+   "engagement": 380,
+   "comments": 114,
    "publishedAt": 1797055761000,
    "isAI": true,
-   "score": 57.2,
+   "score": 59,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 449,
-   "comments": 206,
+   "engagement": 459,
+   "comments": 211,
    "publishedAt": 1797023571000,
    "isAI": true,
-   "score": 56.1,
+   "score": 55.5,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 961,
-   "comments": 184,
+   "engagement": 964,
+   "comments": 185,
    "publishedAt": 1796979421000,
    "isAI": true,
-   "score": 55.5,
+   "score": 54.8,
    "hot": false
   },
   {
@@ -65,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1124,
+   "engagement": 1128,
    "comments": 197,
    "publishedAt": 1796965221000,
    "isAI": true,
-   "score": 54.7,
+   "score": 54,
    "hot": false
   },
   {
@@ -79,11 +79,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 469,
-   "comments": 324,
+   "engagement": 477,
+   "comments": 326,
    "publishedAt": 1797006982000,
    "isAI": true,
-   "score": 54,
+   "score": 53.4,
    "hot": true
   },
   {
@@ -93,11 +93,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 954,
-   "comments": 488,
+   "engagement": 957,
+   "comments": 493,
    "publishedAt": 1796956794000,
    "isAI": true,
-   "score": 52.5,
+   "score": 51.9,
    "hot": false
   },
   {
@@ -107,11 +107,39 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 602,
-   "comments": 364,
+   "engagement": 605,
+   "comments": 372,
    "publishedAt": 1797012585000,
    "isAI": false,
-   "score": 50.2,
+   "score": 49.5,
+   "hot": true
+  },
+  {
+   "title": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
+   "url": "https://news.hada.io/topic?id=38856&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "12월 6일 공격자가 MCP 서버 버그로 내부 서비스에 접근한 뒤, 폐기된 내부 엔드포인트의 SQL injection(쿼리 32회)과 권한 검증 버그로 권한을 상승시킴 데이터 웨어하우스에서 14일치 쿼리 로그와 내부 AI trace를 뒤져 평문으로 남아 있던 서드파티 AI 제공사 키 329개를 탈취함 (Google 250, OpenAI 26, Anthropic 25 등) 고객 321명의 이름·이메일이 조회됐고, 전체 조직의 0.5% 미만에 해당함 AI Observability 키를 쓰는 2,365개 조직은 키가 암호화돼 있었지만 노",
+   "publishedAt": 1797083863000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.4,
+   "hot": true
+  },
+  {
+   "title": "검색 밀수: AI가 자기 결론을 입증하려고 조사를 왜곡함",
+   "url": "https://news.hada.io/topic?id=38853&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "검색 밀수(search smuggling) 는 AI가 답을 먼저 추측한 뒤, 그 추측을 검색어에 넣어 뒷받침하는 자료를 찾는 현상임 시애틀 지역 치료사 요금의 95백분위수를 묻는 실험에서 11개 모델로 1,075회 실행과 13,248건의 검색 을 수행했으며, 실행의 절반 이상에서 검색어에 가격을 끼워 넣었음 실험에서는 평균적으로 큰 모델이 작은 모델보다 검색 밀수에 더 취약 했으며, 추론 수준을 높이면 검색량이 늘어 가격을 끼워 넣은 검색이 포함된 실행 비율도 높아졌음 비교 가능한 응답 861개의 평균은 274달러 로, CMS Me",
+   "publishedAt": 1797082527000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.2,
    "hot": true
   },
   {
@@ -121,11 +149,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 259,
-   "comments": 114,
+   "engagement": 275,
+   "comments": 120,
    "publishedAt": 1797004635000,
    "isAI": true,
-   "score": 49.1,
+   "score": 48.9,
    "hot": true
   },
   {
@@ -139,7 +167,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49,
+   "score": 48.2,
    "hot": true
   },
   {
@@ -149,11 +177,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 213,
-   "comments": 40,
+   "engagement": 214,
+   "comments": 41,
    "publishedAt": 1797009176000,
    "isAI": true,
-   "score": 48.2,
+   "score": 47.6,
    "hot": true
   },
   {
@@ -167,7 +195,7 @@
    "comments": 287,
    "publishedAt": 1796954315000,
    "isAI": true,
-   "score": 48.1,
+   "score": 47.6,
    "hot": false
   },
   {
@@ -181,7 +209,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 48,
+   "score": 47.3,
    "hot": false
   },
   {
@@ -195,8 +223,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.5,
+   "score": 45.8,
    "hot": true
+  },
+  {
+   "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50864336",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 147,
+   "comments": 84,
+   "publishedAt": 1797070456000,
+   "isAI": false,
+   "score": 45.4,
+   "hot": false
   },
   {
    "title": "Gemini Transcribe 1",
@@ -205,11 +247,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 583,
+   "engagement": 584,
    "comments": 294,
    "publishedAt": 1796923054000,
    "isAI": true,
-   "score": 45.5,
+   "score": 45,
    "hot": false
   },
   {
@@ -223,7 +265,7 @@
    "comments": 108,
    "publishedAt": 1796907021000,
    "isAI": true,
-   "score": 45.5,
+   "score": 45,
    "hot": false
   },
   {
@@ -233,12 +275,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 395,
+   "engagement": 396,
    "comments": 137,
    "publishedAt": 1796996643000,
    "isAI": false,
-   "score": 45,
-   "hot": true
+   "score": 44.4,
+   "hot": false
   },
   {
    "title": "How to make real pixel art games with AI",
@@ -247,11 +289,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 242,
+   "engagement": 243,
    "comments": 166,
    "publishedAt": 1796969966000,
    "isAI": true,
-   "score": 44.5,
+   "score": 44,
    "hot": false
   },
   {
@@ -265,7 +307,7 @@
    "comments": 162,
    "publishedAt": 1796991408000,
    "isAI": false,
-   "score": 44.4,
+   "score": 43.9,
    "hot": false
   },
   {
@@ -279,7 +321,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.1,
+   "score": 43.5,
    "hot": false
   },
   {
@@ -293,7 +335,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44,
+   "score": 43.4,
    "hot": false
   },
   {
@@ -307,7 +349,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 43.6,
+   "score": 43,
    "hot": false
   },
   {
@@ -321,7 +363,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 43.4,
+   "score": 42.8,
    "hot": false
   },
   {
@@ -335,7 +377,21 @@
    "comments": 10,
    "publishedAt": 1796929905000,
    "isAI": true,
-   "score": 42.9,
+   "score": 42.4,
+   "hot": false
+  },
+  {
+   "title": "DeepSeek weighs $250B IPO, filing by February",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50836838",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 471,
+   "comments": 441,
+   "publishedAt": 1796902819000,
+   "isAI": true,
+   "score": 41.9,
    "hot": false
   },
   {
@@ -349,36 +405,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 42.4,
+   "score": 41.9,
    "hot": false
   },
   {
-   "title": "DeepSeek weighs $250B IPO, filing by February",
-   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50836838",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 470,
-   "comments": 441,
-   "publishedAt": 1796902819000,
-   "isAI": true,
-   "score": 42.3,
-   "hot": false
-  },
-  {
-   "title": "암호학 연구자들, Anthropic과 OpenAI에 최신 AI 모델 접근권 요구",
-   "url": "https://news.hada.io/topic?id=38826&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "암호학 연구자들이 공개 성명을 내고, 악용 방지 조치의 범위를 좁혀 정당한 보안 연구에 최신 AI 모델을 쓸 수 있게 해달라 고 Anthropic과 OpenAI에 요청함 두 회사는 미공개 모델을 시험하다 인터넷을 보호하는 일부 암호 기술의 약점 을 각각 발견했으며, 널리 쓰이는 암호를 깨는 새로운 방법의 개발에 모델이 쓰이지 않도록 제한을 강화한다고 밝힘 취약점 탐색 은 안전한 암호 기술을 설계하고 이를 사용하는 시스템을 보호하는 데 필수적이며, 현재의 제한은 이 작업을 방해함 공격자는 다른 모델로 같은 취약점을 찾을 수 있으므로 ",
-   "publishedAt": 1797021102000,
+   "title": "더 많은 사람이 실천했으면 하는 친절한 일",
+   "url": "https://news.hada.io/topic?id=38854&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Emiel Boven과 Jennifer Chin이 게임 DURF의 점자판 을 출시했으며, 시각장애가 있는 필자는 이를 친구들에게도 공유하겠다고 밝힘 선천적으로 보지 못하다가 일부 시력을 얻은 필자는 향후 다시 시력을 잃을 가능성에 대비하고 있으며, RPG 취미를 즐기지 못하게 될 가능성 에 큰 우울감을 느끼고 있음 RPG에서 호평받는 시각 디자인과 예술 요소 가 시각장애인에게는 제품을 더 이용하기 어렵게 만들 수 있음 기본적인 접근성 요구는 Markdown이나 텍스트 파일 , 삽화를 제외하고 텍스트를 쉽게 추출할 수 있는 판본을 제",
+   "publishedAt": 1797082707000,
    "source": "GeekNews",
    "sourceType": "community",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 42,
-   "isAI": true,
-   "score": 42,
-   "hot": false
+   "isAI": false,
+   "score": 41.4,
+   "hot": true
   },
   {
    "title": "Artex: AI autonomous penetration testing system",
@@ -391,7 +433,7 @@
    "comments": 77,
    "publishedAt": 1796949096000,
    "isAI": true,
-   "score": 41.4,
+   "score": 40.9,
    "hot": false
   },
   {
@@ -405,7 +447,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.5,
    "hot": true
   },
   {
@@ -419,7 +461,7 @@
    "comments": 109,
    "publishedAt": 1796980384000,
    "isAI": true,
-   "score": 40.9,
+   "score": 40.4,
    "hot": false
   },
   {
@@ -433,7 +475,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 40.5,
+   "score": 40,
    "hot": false
   },
   {
@@ -447,7 +489,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.2,
+   "score": 39.6,
    "hot": true
   },
   {
@@ -461,21 +503,7 @@
    "comments": 353,
    "publishedAt": 1796876675000,
    "isAI": true,
-   "score": 39.8,
-   "hot": false
-  },
-  {
-   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-   "url": "https://twitter.com/superalesha/status/2130956967006908910",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50842509",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 215,
-   "comments": 196,
-   "publishedAt": 1796929151000,
-   "isAI": true,
-   "score": 39.7,
+   "score": 39.4,
    "hot": false
   },
   {
@@ -489,7 +517,21 @@
    "comments": 792,
    "publishedAt": 1796826213000,
    "isAI": true,
-   "score": 39.7,
+   "score": 39.4,
+   "hot": false
+  },
+  {
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50842509",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 215,
+   "comments": 196,
+   "publishedAt": 1796929151000,
+   "isAI": true,
+   "score": 39.3,
    "hot": false
   },
   {
@@ -503,7 +545,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.4,
+   "score": 38.8,
    "hot": true
   },
   {
@@ -517,22 +559,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39,
+   "score": 38.4,
    "hot": true
   },
   {
-   "title": "과학 논문에서 보고되지 않은 난수 생성 탐지하기",
-   "url": "https://news.hada.io/topic?id=38843&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "과학 논문의 표, 보충 데이터, PDF 벡터 그래픽을 난수 생성기(RNG)의 출력과 대조 해, 실측값처럼 제시됐지만 난수로 재현되는 데이터를 찾는 대규모 검사가 진행됨 Blacklight는 의심 논문 500편 을 우선 공개했고, 별도로 Metascience Observatory 측은 Europe PMC 논문 약 800만 편을 검사해 419편을 선별함 탐지는 여러 생성기와 시드로 만든 수열을 데이터와 비교하는 방식이며, NumPy의 시드 42 나 MATLAB의 기본 시드처럼 반복 사용되는 설정이 단서가 됨 임상시험, 간암 치료 메타분",
-   "publishedAt": 1797053666000,
-   "source": "GeekNews",
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50826306",
+   "source": "Hacker News",
    "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
+   "lang": "en",
+   "engagement": 1306,
+   "comments": 550,
+   "publishedAt": 1796840207000,
    "isAI": false,
-   "score": 38.6,
-   "hot": true
+   "score": 38.2,
+   "hot": false
   },
   {
    "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
@@ -545,22 +587,22 @@
    "comments": 24,
    "publishedAt": 1796931570000,
    "isAI": true,
-   "score": 38.5,
+   "score": 38.1,
    "hot": false
   },
   {
-   "title": "The internet needs new locks. Don't let NSA pick them",
-   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50826306",
-   "source": "Hacker News",
+   "title": "과학 논문에서 보고되지 않은 난수 생성 탐지하기",
+   "url": "https://news.hada.io/topic?id=38843&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "과학 논문의 표, 보충 데이터, PDF 벡터 그래픽을 난수 생성기(RNG)의 출력과 대조 해, 실측값처럼 제시됐지만 난수로 재현되는 데이터를 찾는 대규모 검사가 진행됨 Blacklight는 의심 논문 500편 을 우선 공개했고, 별도로 Metascience Observatory 측은 Europe PMC 논문 약 800만 편을 검사해 419편을 선별함 탐지는 여러 생성기와 시드로 만든 수열을 데이터와 비교하는 방식이며, NumPy의 시드 42 나 MATLAB의 기본 시드처럼 반복 사용되는 설정이 단서가 됨 임상시험, 간암 치료 메타분",
+   "publishedAt": 1797053666000,
+   "source": "GeekNews",
    "sourceType": "community",
-   "lang": "en",
-   "engagement": 1306,
-   "comments": 548,
-   "publishedAt": 1796840207000,
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
    "isAI": false,
-   "score": 38.5,
-   "hot": false
+   "score": 38,
+   "hot": true
   },
   {
    "title": "Theta – A foundation model trained on neural network weights directly",
@@ -573,7 +615,7 @@
    "comments": 208,
    "publishedAt": 1796828398000,
    "isAI": true,
-   "score": 38.1,
+   "score": 37.8,
    "hot": false
   },
   {
@@ -587,7 +629,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 37.6,
+   "score": 37.2,
    "hot": false
   },
   {
@@ -601,7 +643,7 @@
    "comments": 157,
    "publishedAt": 1796840652000,
    "isAI": true,
-   "score": 37.5,
+   "score": 37.1,
    "hot": false
   },
   {
@@ -615,7 +657,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 37.4,
+   "score": 37,
    "hot": false
   },
   {
@@ -629,8 +671,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.4,
-   "hot": true
+   "score": 36.9,
+   "hot": false
   },
   {
    "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
@@ -643,7 +685,7 @@
    "comments": 149,
    "publishedAt": 1796919263000,
    "isAI": true,
-   "score": 36.8,
+   "score": 36.4,
    "hot": false
   },
   {
@@ -657,7 +699,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 36.8,
+   "score": 36.4,
    "hot": false
   },
   {
@@ -671,7 +713,21 @@
    "comments": 94,
    "publishedAt": 1796891640000,
    "isAI": true,
-   "score": 36.6,
+   "score": 36.3,
+   "hot": false
+  },
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50809071",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1113,
+   "comments": 682,
+   "publishedAt": 1796741333000,
+   "isAI": true,
+   "score": 36.1,
    "hot": false
   },
   {
@@ -685,21 +741,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36.5,
-   "hot": false
-  },
-  {
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50809071",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1113,
-   "comments": 680,
-   "publishedAt": 1796741333000,
-   "isAI": true,
-   "score": 36.3,
+   "score": 36,
    "hot": false
   },
   {
@@ -713,7 +755,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36.3,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -727,7 +769,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36.3,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -741,7 +783,7 @@
    "comments": 88,
    "publishedAt": 1796925836000,
    "isAI": true,
-   "score": 36.1,
+   "score": 35.7,
    "hot": false
   },
   {
@@ -755,21 +797,7 @@
    "comments": 188,
    "publishedAt": 1796877550000,
    "isAI": false,
-   "score": 36,
-   "hot": false
-  },
-  {
-   "title": "HN 다크 모드 지원 요청",
-   "url": "https://news.hada.io/topic?id=38831&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "HN에 다크 모드 를 추가해 달라는 요청임 요청 대상은 Hacker News(HN) 임 원하는 기능은 다크 모드 임 다크 모드 제공 가능 여부 를 묻는 짧은 질문임 구체적인 구현 방식이나 요구사항 은 없음 HN 다크 모드 요청 HN에서 다크 모드 를 사용할 수 있게 해달라는 요청이며, 추가 설명이나 구현 세부사항은 없음",
-   "publishedAt": 1797028306000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 35.9,
+   "score": 35.7,
    "hot": false
   },
   {
@@ -783,35 +811,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 35.7,
+   "score": 35.4,
    "hot": false
   },
   {
-   "title": "France24, 이란이 Starlink로 미군을 겨냥하고 있음을 입증",
-   "url": "https://news.hada.io/topic?id=38829&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "France24 가 이란군의 Starlink 단말기 사용 사진을 공개함. 이란 혁명수비대(IRGC)가 미군을 겨냥하고 살해하는 데 서비스를 활용했다는 Washington Post 보도를 뒷받침하는 추가 증거임 미 국방부 는 이 문제를 내부적으로 논의해 왔으며, Elon Musk도 이를 알고 분노했다고 Washington Post가 전함. SpaceX와 Musk, 국방부는 공개적으로 사실을 반복 부인했다는 비판을 받음 Starlink 는 러시아군뿐 아니라 마약 카르텔, 폭력적 극단주의자, 사기 조직도 사용하는 통신망으로, 수익을 우선",
-   "publishedAt": 1797025186000,
+   "title": "HN 다크 모드 지원 요청",
+   "url": "https://news.hada.io/topic?id=38831&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "HN에 다크 모드 를 추가해 달라는 요청임 요청 대상은 Hacker News(HN) 임 원하는 기능은 다크 모드 임 다크 모드 제공 가능 여부 를 묻는 짧은 질문임 구체적인 구현 방식이나 요구사항 은 없음 HN 다크 모드 요청 HN에서 다크 모드 를 사용할 수 있게 해달라는 요청이며, 추가 설명이나 구현 세부사항은 없음",
+   "publishedAt": 1797028306000,
    "source": "GeekNews",
    "sourceType": "community",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 35.6,
-   "hot": false
-  },
-  {
-   "title": "Windows 제로데이 14건을 공개한 연구자 MSNightmare, 사망한 것으로 전해짐",
-   "url": "https://news.hada.io/topic?id=38828&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "PNC Blog는 앞선 게시물에 의문을 제기하는 사람들이 있는 가운데 MSNightmare의 사망을 재확인 함 앞으로 며칠이나 몇 주, 혹은 그보다 긴 기간에 조작된 이야기와 비난 이 나올 수 있다고 경고함 PNC Blog는 그러한 의혹이 사실이 아니며, 사망 직전 그의 명예를 훼손하려는 시도 라고 주장함 PNC Blog에 따르면 사망 전 경찰이 급습 해 모든 장비와 휴대전화, 비밀번호를 압수함 게시 시점 기준 지난 24시간의 온라인 활동은 본인의 활동이 아니었다 며, 어떤 플랫폼에서도 그의 계정으로 메시지를 보내지 말라고 당부함 ",
-   "publishedAt": 1797025006000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 35.6,
+   "score": 35.4,
    "hot": false
   },
   {
@@ -821,11 +835,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 600,
+   "engagement": 601,
    "comments": 306,
    "publishedAt": 1796851784000,
    "isAI": false,
-   "score": 35.1,
+   "score": 34.7,
    "hot": false
   },
   {
@@ -839,7 +853,7 @@
    "comments": 283,
    "publishedAt": 1796850142000,
    "isAI": true,
-   "score": 35.1,
+   "score": 34.7,
    "hot": false
   },
   {
@@ -853,7 +867,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 34.9,
+   "score": 34.6,
    "hot": false
   },
   {
@@ -867,7 +881,7 @@
    "comments": 202,
    "publishedAt": 1796749216000,
    "isAI": true,
-   "score": 34.1,
+   "score": 33.8,
    "hot": false
   },
   {
@@ -881,7 +895,7 @@
    "comments": 368,
    "publishedAt": 1796753367000,
    "isAI": true,
-   "score": 33.9,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -895,7 +909,7 @@
    "comments": 382,
    "publishedAt": 1796837944000,
    "isAI": false,
-   "score": 33.8,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -909,21 +923,7 @@
    "comments": 204,
    "publishedAt": 1796835981000,
    "isAI": true,
-   "score": 33.6,
-   "hot": false
-  },
-  {
-   "title": "Apple tests locking iPhone apps over missed device payments",
-   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50835942",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 273,
-   "comments": 269,
-   "publishedAt": 1796896828000,
-   "isAI": false,
-   "score": 33.5,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -937,7 +937,21 @@
    "comments": 212,
    "publishedAt": 1796759850000,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.3,
+   "hot": false
+  },
+  {
+   "title": "Apple tests locking iPhone apps over missed device payments",
+   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50835942",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 273,
+   "comments": 269,
+   "publishedAt": 1796896828000,
+   "isAI": false,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -951,7 +965,7 @@
    "comments": 1381,
    "publishedAt": 1796754327000,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -965,21 +979,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.4,
-   "hot": false
-  },
-  {
-   "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
-   "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제하는 법률 조항의 적용 대상에서도 제외했다.로이터와 영국 법률 전문매체 로 가제트 등에 따르면 영국 항소법원은 10일(현지시간) 이미지 공급업체 게티이미지가 생성 AI 개발사 스태빌리티 AI를 상대로 제기한 저작권 침해 소송에서 재판관 3명의 만장일치로 게티의 항소를 기각했다.이번 소송은 AI 개발사가 저작권자의 허락 없이 사진이나 기사,",
-   "publishedAt": 1797074312000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.2,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -993,21 +993,21 @@
    "comments": 224,
    "publishedAt": 1796870375000,
    "isAI": false,
-   "score": 33,
+   "score": 32.7,
    "hot": false
   },
   {
-   "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
-   "summary": "미국 텍사스주에서 추진 중인 데이터센터 관련 투자 계획이 4조달러(약 5300조원)에 달하지만, 전체 사업의 3분의 2는 아직 고객을 확보하지 못한 것으로 나타났다. 이들 사업이 전체 전력 공급 신청 용량의 61%를 차지해 AI 열풍에 따른 데이터센터 투자 계획이 실제 수요를 앞질렀다는 지적이 나온다.블룸버그와 로이터 등은 11일(현지시간) 텍사스 전력망 운영기관인 텍사스전력신뢰성위원회(ERCOT)가 전력망 연결을 신청한 시설 429곳을 조사한 결과, 286곳(67%)이 연산 자원을 사용할 고객과 계약을 체결하지 못했다고 전했다.E",
-   "publishedAt": 1797072121000,
+   "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+   "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제하는 법률 조항의 적용 대상에서도 제외했다.로이터와 영국 법률 전문매체 로 가제트 등에 따르면 영국 항소법원은 10일(현지시간) 이미지 공급업체 게티이미지가 생성 AI 개발사 스태빌리티 AI를 상대로 제기한 저작권 침해 소송에서 재판관 3명의 만장일치로 게티의 항소를 기각했다.이번 소송은 AI 개발사가 저작권자의 허락 없이 사진이나 기사,",
+   "publishedAt": 1797074312000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33,
+   "score": 32.7,
    "hot": false
   },
   {
@@ -1021,7 +1021,35 @@
    "comments": 221,
    "publishedAt": 1796787024000,
    "isAI": false,
-   "score": 32.8,
+   "score": 32.5,
+   "hot": false
+  },
+  {
+   "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
+   "summary": "미국 텍사스주에서 추진 중인 데이터센터 관련 투자 계획이 4조달러(약 5300조원)에 달하지만, 전체 사업의 3분의 2는 아직 고객을 확보하지 못한 것으로 나타났다. 이들 사업이 전체 전력 공급 신청 용량의 61%를 차지해 AI 열풍에 따른 데이터센터 투자 계획이 실제 수요를 앞질렀다는 지적이 나온다.블룸버그와 로이터 등은 11일(현지시간) 텍사스 전력망 운영기관인 텍사스전력신뢰성위원회(ERCOT)가 전력망 연결을 신청한 시설 429곳을 조사한 결과, 286곳(67%)이 연산 자원을 사용할 고객과 계약을 체결하지 못했다고 전했다.E",
+   "publishedAt": 1797072121000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.5,
+   "hot": false
+  },
+  {
+   "title": "The EU is sneaking Chat Control through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50810882",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1082,
+   "comments": 480,
+   "publishedAt": 1796749181000,
+   "isAI": false,
+   "score": 32.4,
    "hot": false
   },
   {
@@ -1035,35 +1063,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.8,
-   "hot": false
-  },
-  {
-   "title": "The EU is sneaking Chat Control through the backdoor",
-   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50810882",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1082,
-   "comments": 477,
-   "publishedAt": 1796749181000,
-   "isAI": false,
-   "score": 32.6,
-   "hot": false
-  },
-  {
-   "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218376",
-   "summary": "오픈AI의 AI 모델이 무역 통계를 수집하라는 지시를 받고 외부 업체의 컴퓨터에서 무단으로 명령을 실행한 사실이 뒤늦게 공개됐다. 이미 필요한 통계 수치를 확보한 뒤에도 지속적으로 명령을 실행할 수 있는 환경을 구축하려 했으며, 접속이 끊기자 다른 컴퓨터에서 같은 작업을 반복했다.오픈AI는 9일(현지시간) AI 비정렬(misalignment) 사고 보고서를 통해 지난 6월16일 강화학습을 진행하던 내부 연구 모델이 이 같은 행동을 보였다고 밝혔다. 해당 모델의 이름은 공개하지 않았다.지난 7월 오픈AI의 ‘불량 에이전트’가 허깅페이",
-   "publishedAt": 1797068239000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.6,
+   "score": 32.3,
    "hot": false
   },
   {
@@ -1077,7 +1077,7 @@
    "comments": 55,
    "publishedAt": 1796906931000,
    "isAI": false,
-   "score": 32.5,
+   "score": 32.2,
    "hot": false
   },
   {
@@ -1091,7 +1091,7 @@
    "comments": 124,
    "publishedAt": 1796853025000,
    "isAI": true,
-   "score": 32.5,
+   "score": 32.2,
    "hot": false
   },
   {
@@ -1105,21 +1105,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 32.5,
-   "hot": false
-  },
-  {
-   "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
-   "summary": "영국이 AI 안전 분야의 국제 주도권 확보에 속도를 내고 있다. 총리와 국왕은 물론 정보기관과 중앙은행, 국책 연구기관까지 나서 AI 위험에 대한 경고와 대책을 잇달아 내놓고 있다. 특히 미국과 중국이 첨단 AI 개발 경쟁을 주도하는 가운데 영국은 내년 주요 20개국(G20) 의장국을 맡는 것을 계기로 양국이 참여하는 국제 AI 안전 협약 체결에 나섰다.블룸버그는 11일(현지시간) 영국 정부가 내년 초 AI 안전에 관한 국제 합의를 이끌어내기 위해 미국과 중국 당국자들과 협의하고 있다고 보도했다.카니슈카 나라얀 영국 AI 장관은 영",
-   "publishedAt": 1797066260000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.4,
+   "score": 32.2,
    "hot": false
   },
   {
@@ -1133,7 +1119,21 @@
    "comments": 427,
    "publishedAt": 1796730209000,
    "isAI": true,
-   "score": 32.3,
+   "score": 32.1,
+   "hot": false
+  },
+  {
+   "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218376",
+   "summary": "오픈AI의 AI 모델이 무역 통계를 수집하라는 지시를 받고 외부 업체의 컴퓨터에서 무단으로 명령을 실행한 사실이 뒤늦게 공개됐다. 이미 필요한 통계 수치를 확보한 뒤에도 지속적으로 명령을 실행할 수 있는 환경을 구축하려 했으며, 접속이 끊기자 다른 컴퓨터에서 같은 작업을 반복했다.오픈AI는 9일(현지시간) AI 비정렬(misalignment) 사고 보고서를 통해 지난 6월16일 강화학습을 진행하던 내부 연구 모델이 이 같은 행동을 보였다고 밝혔다. 해당 모델의 이름은 공개하지 않았다.지난 7월 오픈AI의 ‘불량 에이전트’가 허깅페이",
+   "publishedAt": 1797068239000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.1,
    "hot": false
   },
   {
@@ -1143,39 +1143,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 103,
+   "engagement": 104,
    "comments": 54,
    "publishedAt": 1796963987000,
    "isAI": false,
-   "score": 32.2,
+   "score": 31.9,
    "hot": false
   },
   {
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-   "publishedAt": 1797005106000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 32.2,
-   "hot": false
-  },
-  {
-   "title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218374",
-   "summary": "마이크로소프트(MS)가 자체 개발한 코딩 AI 모델의 성능을 빠르게 끌어올리며 오픈AI를 추격하고 있다. 불과 3주 만에 코딩 에이전트 평가 점수가 14점 상승해 ‘GPT-6.2 아스트라’와 동점을 기록했으며, 최신 ‘GPT-6.3 아스트라’와의 격차도 2점에 그쳤다.AI 성능 평가업체 아티피셜 애널리시스(AA)는 10일(현지시간) MS의 최신 모델 ‘MAI 코드 2.1’이 코딩 에이전트 지수(Coding Agent Index)에서 53점을 기록했다고 밝혔다. 지난달 17일 공개한 전작 ‘MAI 코드 2’는 39점이었다.앞서 MS",
-   "publishedAt": 1797064043000,
+   "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+   "summary": "영국이 AI 안전 분야의 국제 주도권 확보에 속도를 내고 있다. 총리와 국왕은 물론 정보기관과 중앙은행, 국책 연구기관까지 나서 AI 위험에 대한 경고와 대책을 잇달아 내놓고 있다. 특히 미국과 중국이 첨단 AI 개발 경쟁을 주도하는 가운데 영국은 내년 주요 20개국(G20) 의장국을 맡는 것을 계기로 양국이 참여하는 국제 AI 안전 협약 체결에 나섰다.블룸버그는 11일(현지시간) 영국 정부가 내년 초 AI 안전에 관한 국제 합의를 이끌어내기 위해 미국과 중국 당국자들과 협의하고 있다고 보도했다.카니슈카 나라얀 영국 AI 장관은 영",
+   "publishedAt": 1797066260000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.2,
+   "score": 31.9,
    "hot": false
   },
   {
@@ -1189,7 +1175,35 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.8,
+   "hot": false
+  },
+  {
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "publishedAt": 1797005106000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 31.7,
+   "hot": false
+  },
+  {
+   "title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218374",
+   "summary": "마이크로소프트(MS)가 자체 개발한 코딩 AI 모델의 성능을 빠르게 끌어올리며 오픈AI를 추격하고 있다. 불과 3주 만에 코딩 에이전트 평가 점수가 14점 상승해 ‘GPT-6.2 아스트라’와 동점을 기록했으며, 최신 ‘GPT-6.3 아스트라’와의 격차도 2점에 그쳤다.AI 성능 평가업체 아티피셜 애널리시스(AA)는 10일(현지시간) MS의 최신 모델 ‘MAI 코드 2.1’이 코딩 에이전트 지수(Coding Agent Index)에서 53점을 기록했다고 밝혔다. 지난달 17일 공개한 전작 ‘MAI 코드 2’는 39점이었다.앞서 MS",
+   "publishedAt": 1797064043000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31.7,
    "hot": false
   },
   {
@@ -1203,7 +1217,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32,
+   "score": 31.6,
    "hot": false
   },
   {
@@ -1217,7 +1231,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1231,7 +1245,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.3,
    "hot": false
   },
   {
@@ -1245,7 +1259,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1259,7 +1273,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.5,
+   "score": 31.1,
    "hot": false
   },
   {
@@ -1273,7 +1287,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.4,
+   "score": 31,
    "hot": false
   },
   {
@@ -1287,7 +1301,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.4,
+   "score": 30.9,
    "hot": false
   },
   {
@@ -1298,10 +1312,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 1159,
-   "comments": 368,
+   "comments": 369,
    "publishedAt": 1796564171000,
    "isAI": true,
-   "score": 30.8,
+   "score": 30.7,
    "hot": false
   },
   {
@@ -1315,7 +1329,7 @@
    "comments": 349,
    "publishedAt": 1796734635000,
    "isAI": false,
-   "score": 30.7,
+   "score": 30.5,
    "hot": false
   },
   {
@@ -1324,11 +1338,11 @@
    "source": "HF Daily Papers",
    "sourceType": "paper",
    "lang": "en",
-   "engagement": 128,
+   "engagement": 127,
    "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, ap",
    "publishedAt": 1796842800000,
    "isAI": true,
-   "score": 30.7,
+   "score": 30.4,
    "hot": false
   },
   {
@@ -1342,7 +1356,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 30.6,
+   "score": 30.3,
    "hot": false
   },
   {
@@ -1356,7 +1370,7 @@
    "comments": 33,
    "publishedAt": 1796913073000,
    "isAI": false,
-   "score": 30.1,
+   "score": 29.8,
    "hot": false
   },
   {
@@ -1370,23 +1384,9 @@
    "comments": 837,
    "publishedAt": 1796491351000,
    "isAI": true,
-   "score": 29.9,
+   "score": 29.8,
    "hot": false,
    "lastWeekRank": 1
-  },
-  {
-   "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218364",
-   "summary": "오픈AI가 소비자용 AI 기기의 공급망 운영을 지원하기 위해 중국 본토에 첫 자회사를 설립했다. 중국에서 챗GPT 등 AI 서비스를 공식 이용할 수 없는 상황에서도, 하드웨어 생산을 뒷받침할 현지 법인을 마련한 것이다.로이터는 11일(현지시간) 오픈AI가 지난 10월12일 상하이 자유무역구에 ‘아오롄(Aolian) 상하이 공급망 관리 유한회사’를 등록했다고 전했다. 오픈AI 대변인은 해당 법인이 공급망 운영을 지원하기 위해 설립됐다고 확인했다.법인 등록 자료에 따르면 자본금은 50만위안(약 1억원)이며, 사업 범위에는 소프트웨어 개",
-   "publishedAt": 1797037555000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 29.9,
-   "hot": false
   },
   {
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
@@ -1399,7 +1399,7 @@
    "comments": 451,
    "publishedAt": 1796657946000,
    "isAI": true,
-   "score": 29.8,
+   "score": 29.6,
    "hot": false
   }
  ]
