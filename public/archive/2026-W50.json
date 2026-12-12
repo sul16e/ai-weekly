@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797087589772,
+ "updatedAt": 1797091241486,
  "week": "2026-W50",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1577,
-   "comments": 874,
+   "engagement": 1605,
+   "comments": 890,
    "publishedAt": 1797015468000,
    "isAI": true,
-   "score": 63.9,
+   "score": 63.4,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 380,
-   "comments": 114,
+   "engagement": 436,
+   "comments": 130,
    "publishedAt": 1797055761000,
    "isAI": true,
-   "score": 59,
+   "score": 59.6,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 459,
-   "comments": 211,
+   "engagement": 466,
+   "comments": 212,
    "publishedAt": 1797023571000,
    "isAI": true,
-   "score": 55.5,
+   "score": 55.1,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 964,
-   "comments": 185,
+   "engagement": 968,
+   "comments": 184,
    "publishedAt": 1796979421000,
    "isAI": true,
-   "score": 54.8,
+   "score": 54.3,
    "hot": false
   },
   {
@@ -65,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1128,
+   "engagement": 1129,
    "comments": 197,
    "publishedAt": 1796965221000,
    "isAI": true,
-   "score": 54,
+   "score": 53.6,
    "hot": false
   },
   {
@@ -79,11 +79,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 477,
-   "comments": 326,
+   "engagement": 480,
+   "comments": 327,
    "publishedAt": 1797006982000,
    "isAI": true,
-   "score": 53.4,
+   "score": 52.9,
    "hot": true
   },
   {
@@ -93,12 +93,54 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 957,
-   "comments": 493,
+   "engagement": 958,
+   "comments": 494,
    "publishedAt": 1796956794000,
    "isAI": true,
-   "score": 51.9,
+   "score": 51.4,
    "hot": false
+  },
+  {
+   "title": "ARTEX: AI 자율 침투 테스트 시스템",
+   "url": "https://news.hada.io/topic?id=38859&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "ARTEX 는 자체 호스팅형 LLM 기반 침투 테스트 플랫폼으로, 계획 에이전트가 목표를 세부 작업으로 나누고 작업 에이전트가 실제 도구를 실행한 뒤 결과를 기록하는 폐쇄 루프로 동작함 자산 그래프와 탐색 그래프 를 연결해 대상에 관해 알아낸 정보와 테스트 진행 과정을 분리 관리하며, 어떤 자산을 어떤 작업으로 검증했는지 추적함 실제 HTTP 요청/응답 증거 를 취약점과 연결하고, 증거 인용 검증과 전용 재테스트 에이전트로 발견 사항의 검증 상태와 수정 여부를 관리함 사람의 승인, 범위 제한, 실행 예산 으로 자율 동작을 통제함. ",
+   "publishedAt": 1797086377000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.3,
+   "hot": true
+  },
+  {
+   "title": "대규모 진화 전략: 강화학습을 넘어선 LLM 미세조정",
+   "url": "https://news.hada.io/topic?id=38858&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "진화 전략(ES) 으로 차원 축소 없이 수십억 개 파라미터를 가진 LLM의 전체 파라미터를 미세조정하는 데 성공함 응답 단위 보상 만으로 최적화하며, 희소하고 지연된 결과 보상을 사용하는 Countdown 과제에서 비교 대상 강화학습(RL)보다 좋은 미세조정 결과를 얻음 수십억 차원의 탐색 공간에서도 개체군 크기 30 으로 좋은 해를 찾아, 대규모 개체군 없이도 ES를 적용할 수 있음을 보임 실험한 기본 LLM 전반에서 미세조정에 성공했으며, RL 대비 보상 해킹에 덜 취약 하고 반복 실행 간 학습 동작도 더 일관적이었음 역전파 없",
+   "publishedAt": 1797086196000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.2,
+   "hot": true
+  },
+  {
+   "title": "Show GN: offidia - 동기화 가능한 오프라인 노션 스타일 에디터",
+   "url": "https://news.hada.io/topic?id=38857&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "offidia는 편집기와 문서가 파일 하나로 구성되어 있는 단일 HTML 앱입니다. 네트워크와 서버 상태에 영향을 크게 받는 Notion Notion의 데이터베이스처럼 사용하기 어려운 Obsidion의 Base 위 두 대체제로 직접 사용하고자 만들었습니다. 로컬에서 종속성 없이 바로 작동하며, 클라우드 서비스에 동기화 설정을 지원합니다. 노션과 옵시디언 문서들을 마이그레이션 할 수 있습니다. OpenAI, OpenRouter를 연결해서 Agent를 사용하여 편집 할 수 있습니다.",
+   "publishedAt": 1797086166000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.2,
+   "hot": true
   },
   {
    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
@@ -107,11 +149,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 605,
-   "comments": 372,
+   "engagement": 608,
+   "comments": 380,
    "publishedAt": 1797012585000,
    "isAI": false,
-   "score": 49.5,
+   "score": 49.1,
    "hot": true
   },
   {
@@ -125,8 +167,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.4,
+   "score": 48.9,
    "hot": true
+  },
+  {
+   "title": "Ask HN: Technical books for learning AI?",
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50854831",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 286,
+   "comments": 125,
+   "publishedAt": 1797004635000,
+   "isAI": true,
+   "score": 48.7,
+   "hot": false
   },
   {
    "title": "검색 밀수: AI가 자기 결론을 입증하려고 조사를 왜곡함",
@@ -139,21 +195,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.2,
+   "score": 48.7,
    "hot": true
   },
   {
-   "title": "Ask HN: Technical books for learning AI?",
-   "url": "https://news.ycombinator.com/item?id=50854831",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50854831",
+   "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50864336",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 275,
-   "comments": 120,
-   "publishedAt": 1797004635000,
-   "isAI": true,
-   "score": 48.9,
+   "engagement": 221,
+   "comments": 110,
+   "publishedAt": 1797070456000,
+   "isAI": false,
+   "score": 48.5,
    "hot": true
   },
   {
@@ -167,7 +223,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.2,
+   "score": 47.7,
    "hot": true
   },
   {
@@ -177,11 +233,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 214,
+   "engagement": 215,
    "comments": 41,
    "publishedAt": 1797009176000,
    "isAI": true,
-   "score": 47.6,
+   "score": 47.2,
    "hot": true
   },
   {
@@ -195,7 +251,7 @@
    "comments": 287,
    "publishedAt": 1796954315000,
    "isAI": true,
-   "score": 47.6,
+   "score": 47.2,
    "hot": false
   },
   {
@@ -209,7 +265,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 47.3,
+   "score": 46.9,
    "hot": false
   },
   {
@@ -223,22 +279,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.8,
+   "score": 45.3,
    "hot": true
-  },
-  {
-   "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50864336",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 147,
-   "comments": 84,
-   "publishedAt": 1797070456000,
-   "isAI": false,
-   "score": 45.4,
-   "hot": false
   },
   {
    "title": "Gemini Transcribe 1",
@@ -248,10 +290,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 584,
-   "comments": 294,
+   "comments": 295,
    "publishedAt": 1796923054000,
    "isAI": true,
-   "score": 45,
+   "score": 44.7,
    "hot": false
   },
   {
@@ -265,7 +307,7 @@
    "comments": 108,
    "publishedAt": 1796907021000,
    "isAI": true,
-   "score": 45,
+   "score": 44.7,
    "hot": false
   },
   {
@@ -279,7 +321,7 @@
    "comments": 137,
    "publishedAt": 1796996643000,
    "isAI": false,
-   "score": 44.4,
+   "score": 44,
    "hot": false
   },
   {
@@ -293,7 +335,7 @@
    "comments": 166,
    "publishedAt": 1796969966000,
    "isAI": true,
-   "score": 44,
+   "score": 43.6,
    "hot": false
   },
   {
@@ -303,11 +345,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 399,
+   "engagement": 400,
    "comments": 162,
    "publishedAt": 1796991408000,
    "isAI": false,
-   "score": 43.9,
+   "score": 43.5,
    "hot": false
   },
   {
@@ -321,7 +363,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 43.5,
+   "score": 43,
    "hot": false
   },
   {
@@ -335,7 +377,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 43.4,
+   "score": 42.9,
    "hot": false
   },
   {
@@ -349,21 +391,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 43,
-   "hot": false
-  },
-  {
-   "title": "보여주기식 정형 검증",
-   "url": "https://news.hada.io/topic?id=38835&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "AI가 명세 작성과 증명을 도와주면서 정형 검증을 시도하기 쉬워졌지만, 무엇을 어떤 조건에서 증명했는지 설명할 수 없다면 ‘검증했다’는 말은 큰 의미가 없음 정형 기법은 코드가 명세나 특정 속성을 만족하는지 만 확인할 수 있으므로, 무엇을 증명했고 어떤 환경 가정이 필요한지 알아야 함 AI가 작성한 명세를 읽지 못하거나 코드와의 일치 여부를 확인하지 못한다면, AI의 증명 성공 보고 만으로 코드의 올바름을 믿어서는 안 됨 TLA+나 Lean은 검증할 문제에 맞춰 골라야 함. 함수 하나의 단위 테스트를 Lean으로 옮겨 통과시켰다 …",
-   "publishedAt": 1797033768000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 42.8,
+   "score": 42.6,
    "hot": false
   },
   {
@@ -377,8 +405,36 @@
    "comments": 10,
    "publishedAt": 1796929905000,
    "isAI": true,
-   "score": 42.4,
+   "score": 42.1,
    "hot": false
+  },
+  {
+   "title": "보험금 청구 데이터가 보여주는 Waymo의 안전성",
+   "url": "https://news.hada.io/topic?id=38862&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Swiss Re가 Waymo의 완전 자율주행 2억 2,070만 마일 에 걸친 제3자 배상책임 보험금 청구를 분석했으며, 이전 연구보다 8배 이상 커진 규모에서도 안전성 우위가 더 뚜렷해짐 동일한 우편번호 지역의 전체 인간 운전자와 비교해 대물 배상 청구는 93.7% , 대인 배상 청구는 95.2% 적었음 첨단 운전자 보조 시스템을 갖춘 신형 차량, 가장 우수한 자동차 제조사 집단, 위험도가 가장 낮은 운전자 연령대와 비교해도 청구 감소율이 90%를 넘음 제3자 배상책임 청구 는 단순 충돌 건수와 달리 운전자가 타인의 재산 피해나 부",
+   "publishedAt": 1797089830000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.8,
+   "hot": true
+  },
+  {
+   "title": "TRACE Act에 대한 단상",
+   "url": "https://news.hada.io/topic?id=38861&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "TRACE Act 는 중국 등 지정 국가에서 개발한 일정 규모 이상의 모델 가중치를 호스팅하는 개인과 기업에 업로드/다운로드 이용자의 신원 기록을 요구하는 법안임 발의 측은 중국 국가 지원 해커의 공격 추적을 목적으로 내세우지만, 해당 해커가 미국 관할 호스팅 플랫폼을 거치지 않고도 모델을 확보할 수 있어 실효성에 의문이 있음 적용 대상의 파라미터 수 기준 은 매년 정하도록 했으나 산정 지침이 없고, 이용자 기록도 삭제 기한만 있을 뿐 최소 보관 기간 은 정하지 않음 신원 기록 관리 부담은 대학, 스타트업, 개인 연구자의 직접 …",
+   "publishedAt": 1797089650000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.8,
+   "hot": true
   },
   {
    "title": "DeepSeek weighs $250B IPO, filing by February",
@@ -387,25 +443,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 471,
-   "comments": 441,
+   "engagement": 472,
+   "comments": 442,
    "publishedAt": 1796902819000,
    "isAI": true,
-   "score": 41.9,
-   "hot": false
-  },
-  {
-   "title": "Pi용 유료 모델 게이트웨이 Radius 정식 출시",
-   "url": "https://news.hada.io/topic?id=38830&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Earendil이 오픈소스 코딩 에이전트 Pi에서 여러 공급자의 언어, 이미지, 의사결정 모델을 쓸 수 있는 Radius Inference 를 정식 출시함. Radius를 추론 공급자로 선택해 이용할 수 있으며, 기존에 쓰던 공급자도 계속 지원함 Pi 네이티브 추론 계층 을 통해 Pi 인터페이스에서 가상 모델, 라우팅 규칙, 사용 분석, 예산을 직접 설정할 수 있음 월 15~195달러 멤버십 을 추가함. 월 15달러를 내면 3달러가 더해져 매월 18달러어치 를 쓸 수 있고, 사용액을 다 쓰면 종량제로 충전 가능 조직별 예산과 가상 ",
-   "publishedAt": 1797025366000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 41.9,
+   "score": 41.6,
    "hot": false
   },
   {
@@ -419,7 +461,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.4,
+   "score": 40.9,
    "hot": true
   },
   {
@@ -433,7 +475,7 @@
    "comments": 77,
    "publishedAt": 1796949096000,
    "isAI": true,
-   "score": 40.9,
+   "score": 40.5,
    "hot": false
   },
   {
@@ -447,7 +489,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.5,
+   "score": 40.1,
    "hot": true
   },
   {
@@ -461,7 +503,7 @@
    "comments": 109,
    "publishedAt": 1796980384000,
    "isAI": true,
-   "score": 40.4,
+   "score": 40,
    "hot": false
   },
   {
@@ -475,22 +517,8 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 40,
+   "score": 39.7,
    "hot": false
-  },
-  {
-   "title": "외교관은 세계를 어떻게 바라보는가",
-   "url": "https://news.hada.io/topic?id=38848&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "미국 외교 조직은 최선의 상태에서 분산된 사실 확인 체계 로 작동하며, 극적인 이야기보다 작고 정확한 정보 갱신으로 세계에 대한 판단을 다듬음 외교관은 현지 실무자와 비공개 정보원, 대리 지표를 활용해 상황을 파악하고, 외교 전문 에 관찰 결과와 적절한 확신 수준을 담음 여러 부서의 검토와 현지 맥락을 함께 고려하는 절차는 단면적인 판단을 억제 하며, 같은 사안에서도 언론이나 옹호단체와 다른 분석을 낳음 시험 중심 채용, 지역 간 순환 근무, 위원회 중심 승진은 특정 인맥이나 정치적 의제보다 정확한 분석과 직무 역량 을 …",
-   "publishedAt": 1797068064000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 39.6,
-   "hot": true
   },
   {
    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
@@ -499,11 +527,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 446,
+   "engagement": 447,
    "comments": 353,
    "publishedAt": 1796876675000,
    "isAI": true,
-   "score": 39.4,
+   "score": 39.2,
    "hot": false
   },
   {
@@ -517,8 +545,22 @@
    "comments": 792,
    "publishedAt": 1796826213000,
    "isAI": true,
-   "score": 39.4,
+   "score": 39.2,
    "hot": false
+  },
+  {
+   "title": "외교관은 세계를 어떻게 바라보는가",
+   "url": "https://news.hada.io/topic?id=38848&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "미국 외교 조직은 최선의 상태에서 분산된 사실 확인 체계 로 작동하며, 극적인 이야기보다 작고 정확한 정보 갱신으로 세계에 대한 판단을 다듬음 외교관은 현지 실무자와 비공개 정보원, 대리 지표를 활용해 상황을 파악하고, 외교 전문 에 관찰 결과와 적절한 확신 수준을 담음 여러 부서의 검토와 현지 맥락을 함께 고려하는 절차는 단면적인 판단을 억제 하며, 같은 사안에서도 언론이나 옹호단체와 다른 분석을 낳음 시험 중심 채용, 지역 간 순환 근무, 위원회 중심 승진은 특정 인맥이나 정치적 의제보다 정확한 분석과 직무 역량 을 …",
+   "publishedAt": 1797068064000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 39.2,
+   "hot": true
   },
   {
    "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
@@ -528,10 +570,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 215,
-   "comments": 196,
+   "comments": 197,
    "publishedAt": 1796929151000,
    "isAI": true,
-   "score": 39.3,
+   "score": 39,
    "hot": false
   },
   {
@@ -545,7 +587,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.8,
+   "score": 38.4,
    "hot": true
   },
   {
@@ -559,7 +601,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.4,
+   "score": 38,
    "hot": true
   },
   {
@@ -573,7 +615,7 @@
    "comments": 550,
    "publishedAt": 1796840207000,
    "isAI": false,
-   "score": 38.2,
+   "score": 37.9,
    "hot": false
   },
   {
@@ -587,7 +629,7 @@
    "comments": 24,
    "publishedAt": 1796931570000,
    "isAI": true,
-   "score": 38.1,
+   "score": 37.8,
    "hot": false
   },
   {
@@ -601,7 +643,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38,
+   "score": 37.6,
    "hot": true
   },
   {
@@ -615,7 +657,7 @@
    "comments": 208,
    "publishedAt": 1796828398000,
    "isAI": true,
-   "score": 37.8,
+   "score": 37.5,
    "hot": false
   },
   {
@@ -629,7 +671,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 37.2,
+   "score": 37,
    "hot": false
   },
   {
@@ -643,7 +685,7 @@
    "comments": 157,
    "publishedAt": 1796840652000,
    "isAI": true,
-   "score": 37.1,
+   "score": 36.9,
    "hot": false
   },
   {
@@ -657,7 +699,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 37,
+   "score": 36.7,
    "hot": false
   },
   {
@@ -671,7 +713,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36.9,
+   "score": 36.5,
    "hot": false
   },
   {
@@ -685,7 +727,7 @@
    "comments": 149,
    "publishedAt": 1796919263000,
    "isAI": true,
-   "score": 36.4,
+   "score": 36.1,
    "hot": false
   },
   {
@@ -699,7 +741,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 36.4,
+   "score": 36.1,
    "hot": false
   },
   {
@@ -713,7 +755,7 @@
    "comments": 94,
    "publishedAt": 1796891640000,
    "isAI": true,
-   "score": 36.3,
+   "score": 36,
    "hot": false
   },
   {
@@ -727,7 +769,7 @@
    "comments": 682,
    "publishedAt": 1796741333000,
    "isAI": true,
-   "score": 36.1,
+   "score": 35.9,
    "hot": false
   },
   {
@@ -741,35 +783,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 36,
-   "hot": false
-  },
-  {
-   "title": "jank가 ClojureNative로 이름을 변경함",
-   "url": "https://news.hada.io/topic?id=38834&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Clojure 방언인 jank 가 ClojureNative 로 이름을 바꿈. 전환은 수주에 걸쳐 진행하며, 베타 출시 전에 마칠 예정임 Rich Hickey 가 Clojure Conj 2026에서 Clojure 이름 사용을 먼저 제안했으며, 이후 ClojureNative라는 이름에 동의함 패키지 이름은 clojurenative 로, 실행 파일과 소스 파일 확장자, 리더 조건부 식별자는 cljn 계열로 변경됨 기존 jank 실행 파일 , .jank 확장자, :jank 리더 조건부는 전환을 돕기 위해 당분간 지원하지만, 최종적으로는 제",
-   "publishedAt": 1797032116000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 35.8,
-   "hot": false
-  },
-  {
-   "title": "IBM, HashiCorp 사고 관련 소통 금지",
-   "url": "https://news.hada.io/topic?id=38833&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Gergely Orosz에 따르면, IBM CEO Arvind Krishna 가 HashiCorp 사고 관련 소통을 직접 금지함 게시물 작성 시점에 사고 발생 후 52시간 이 지났지만 HashiCorp의 공개 업데이트는 없었음 HashiCorp 직원들 은 사고에 관해 소통하고 업데이트를 게시하기를 원함 직원들은 소통 금지에 반발하고 있음 게시물에 따르면, 직원들은 업데이트를 공개하고 싶어도 소통할 수 없는 상태 임 공개 업데이트 부재와 내부 반발 Gergely Orosz에 따르면, 사고 발생 52시간 이 지나도록 HashiCorp가",
-   "publishedAt": 1797031936000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 35.8,
+   "score": 35.6,
    "hot": false
   },
   {
@@ -779,11 +793,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 127,
+   "engagement": 128,
    "comments": 88,
    "publishedAt": 1796925836000,
    "isAI": true,
-   "score": 35.7,
+   "score": 35.5,
    "hot": false
   },
   {
@@ -797,7 +811,7 @@
    "comments": 188,
    "publishedAt": 1796877550000,
    "isAI": false,
-   "score": 35.7,
+   "score": 35.4,
    "hot": false
   },
   {
@@ -811,21 +825,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 35.4,
-   "hot": false
-  },
-  {
-   "title": "HN 다크 모드 지원 요청",
-   "url": "https://news.hada.io/topic?id=38831&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "HN에 다크 모드 를 추가해 달라는 요청임 요청 대상은 Hacker News(HN) 임 원하는 기능은 다크 모드 임 다크 모드 제공 가능 여부 를 묻는 짧은 질문임 구체적인 구현 방식이나 요구사항 은 없음 HN 다크 모드 요청 HN에서 다크 모드 를 사용할 수 있게 해달라는 요청이며, 추가 설명이나 구현 세부사항은 없음",
-   "publishedAt": 1797028306000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 35.4,
+   "score": 35.1,
    "hot": false
   },
   {
@@ -836,10 +836,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 601,
-   "comments": 306,
+   "comments": 307,
    "publishedAt": 1796851784000,
    "isAI": false,
-   "score": 34.7,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -853,7 +853,7 @@
    "comments": 283,
    "publishedAt": 1796850142000,
    "isAI": true,
-   "score": 34.7,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -867,7 +867,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 34.6,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -881,7 +881,7 @@
    "comments": 202,
    "publishedAt": 1796749216000,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -895,7 +895,7 @@
    "comments": 368,
    "publishedAt": 1796753367000,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -909,7 +909,7 @@
    "comments": 382,
    "publishedAt": 1796837944000,
    "isAI": false,
-   "score": 33.5,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -923,7 +923,7 @@
    "comments": 204,
    "publishedAt": 1796835981000,
    "isAI": true,
-   "score": 33.3,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -937,7 +937,7 @@
    "comments": 212,
    "publishedAt": 1796759850000,
    "isAI": true,
-   "score": 33.3,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -947,11 +947,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 273,
-   "comments": 269,
+   "engagement": 274,
+   "comments": 270,
    "publishedAt": 1796896828000,
    "isAI": false,
-   "score": 33.2,
+   "score": 33,
    "hot": false
   },
   {
@@ -962,10 +962,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 525,
-   "comments": 1381,
+   "comments": 1383,
    "publishedAt": 1796754327000,
    "isAI": true,
-   "score": 33.2,
+   "score": 33,
    "hot": false
   },
   {
@@ -979,7 +979,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -993,21 +993,7 @@
    "comments": 224,
    "publishedAt": 1796870375000,
    "isAI": false,
-   "score": 32.7,
-   "hot": false
-  },
-  {
-   "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
-   "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제하는 법률 조항의 적용 대상에서도 제외했다.로이터와 영국 법률 전문매체 로 가제트 등에 따르면 영국 항소법원은 10일(현지시간) 이미지 공급업체 게티이미지가 생성 AI 개발사 스태빌리티 AI를 상대로 제기한 저작권 침해 소송에서 재판관 3명의 만장일치로 게티의 항소를 기각했다.이번 소송은 AI 개발사가 저작권자의 허락 없이 사진이나 기사,",
-   "publishedAt": 1797074312000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.7,
+   "score": 32.5,
    "hot": false
   },
   {
@@ -1021,21 +1007,7 @@
    "comments": 221,
    "publishedAt": 1796787024000,
    "isAI": false,
-   "score": 32.5,
-   "hot": false
-  },
-  {
-   "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
-   "summary": "미국 텍사스주에서 추진 중인 데이터센터 관련 투자 계획이 4조달러(약 5300조원)에 달하지만, 전체 사업의 3분의 2는 아직 고객을 확보하지 못한 것으로 나타났다. 이들 사업이 전체 전력 공급 신청 용량의 61%를 차지해 AI 열풍에 따른 데이터센터 투자 계획이 실제 수요를 앞질렀다는 지적이 나온다.블룸버그와 로이터 등은 11일(현지시간) 텍사스 전력망 운영기관인 텍사스전력신뢰성위원회(ERCOT)가 전력망 연결을 신청한 시설 429곳을 조사한 결과, 286곳(67%)이 연산 자원을 사용할 고객과 계약을 체결하지 못했다고 전했다.E",
-   "publishedAt": 1797072121000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.5,
+   "score": 32.3,
    "hot": false
   },
   {
@@ -1049,14 +1021,14 @@
    "comments": 480,
    "publishedAt": 1796749181000,
    "isAI": false,
-   "score": 32.4,
+   "score": 32.3,
    "hot": false
   },
   {
-   "title": "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218377",
-   "summary": "미국 의회가 일정 기준을 충족하는 중국산 AI 모델을 내려받을 때 신원 확인을 의무화하는 법안을 발의하자 중국 AI 업계가 반발하고 나섰다. 미니맥스의 오픈소스 책임자가 규제의 실효성을 지적하며 AI 모델 11개의 토렌트 공유 정보를 직접 공개했으며, 오히려 중국 AI 플랫폼의 성장에 도움이 될 것이라는 전망도 나왔다.사우스차이나모닝포스트(SCMP)는 11일 중국 AI 업계 주요 인사들이 미국의 오픈웨이트 AI 모델 신원 확인 의무화 추진을 잇달아 비판했다고 전했다.앞서 미국 하원에서는 지난 9일 중국 등 안보 위협 국가에서 개발한",
-   "publishedAt": 1797070396000,
+   "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+   "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제하는 법률 조항의 적용 대상에서도 제외했다.로이터와 영국 법률 전문매체 로 가제트 등에 따르면 영국 항소법원은 10일(현지시간) 이미지 공급업체 게티이미지가 생성 AI 개발사 스태빌리티 AI를 상대로 제기한 저작권 침해 소송에서 재판관 3명의 만장일치로 게티의 항소를 기각했다.이번 소송은 AI 개발사가 저작권자의 허락 없이 사진이나 기사,",
+   "publishedAt": 1797074312000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
@@ -1067,17 +1039,17 @@
    "hot": false
   },
   {
-   "title": "Programming Vehicles in Games",
-   "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50837498",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 206,
-   "comments": 55,
-   "publishedAt": 1796906931000,
-   "isAI": false,
-   "score": 32.2,
+   "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
+   "summary": "미국 텍사스주에서 추진 중인 데이터센터 관련 투자 계획이 4조달러(약 5300조원)에 달하지만, 전체 사업의 3분의 2는 아직 고객을 확보하지 못한 것으로 나타났다. 이들 사업이 전체 전력 공급 신청 용량의 61%를 차지해 AI 열풍에 따른 데이터센터 투자 계획이 실제 수요를 앞질렀다는 지적이 나온다.블룸버그와 로이터 등은 11일(현지시간) 텍사스 전력망 운영기관인 텍사스전력신뢰성위원회(ERCOT)가 전력망 연결을 신청한 시설 429곳을 조사한 결과, 286곳(67%)이 연산 자원을 사용할 고객과 계약을 체결하지 못했다고 전했다.E",
+   "publishedAt": 1797072121000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.1,
    "hot": false
   },
   {
@@ -1091,7 +1063,7 @@
    "comments": 124,
    "publishedAt": 1796853025000,
    "isAI": true,
-   "score": 32.2,
+   "score": 32,
    "hot": false
   },
   {
@@ -1105,7 +1077,35 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 32.2,
+   "score": 32,
+   "hot": false
+  },
+  {
+   "title": "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218377",
+   "summary": "미국 의회가 일정 기준을 충족하는 중국산 AI 모델을 내려받을 때 신원 확인을 의무화하는 법안을 발의하자 중국 AI 업계가 반발하고 나섰다. 미니맥스의 오픈소스 책임자가 규제의 실효성을 지적하며 AI 모델 11개의 토렌트 공유 정보를 직접 공개했으며, 오히려 중국 AI 플랫폼의 성장에 도움이 될 것이라는 전망도 나왔다.사우스차이나모닝포스트(SCMP)는 11일 중국 AI 업계 주요 인사들이 미국의 오픈웨이트 AI 모델 신원 확인 의무화 추진을 잇달아 비판했다고 전했다.앞서 미국 하원에서는 지난 9일 중국 등 안보 위협 국가에서 개발한",
+   "publishedAt": 1797070396000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32,
+   "hot": false
+  },
+  {
+   "title": "Programming Vehicles in Games",
+   "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50837498",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 206,
+   "comments": 55,
+   "publishedAt": 1796906931000,
+   "isAI": false,
+   "score": 31.9,
    "hot": false
   },
   {
@@ -1119,7 +1119,7 @@
    "comments": 427,
    "publishedAt": 1796730209000,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.9,
    "hot": false
   },
   {
@@ -1133,35 +1133,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.1,
-   "hot": false
-  },
-  {
-   "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
-   "url": "https://seg6.space/underlay/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50848651",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 104,
-   "comments": 54,
-   "publishedAt": 1796963987000,
-   "isAI": false,
-   "score": 31.9,
-   "hot": false
-  },
-  {
-   "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
-   "summary": "영국이 AI 안전 분야의 국제 주도권 확보에 속도를 내고 있다. 총리와 국왕은 물론 정보기관과 중앙은행, 국책 연구기관까지 나서 AI 위험에 대한 경고와 대책을 잇달아 내놓고 있다. 특히 미국과 중국이 첨단 AI 개발 경쟁을 주도하는 가운데 영국은 내년 주요 20개국(G20) 의장국을 맡는 것을 계기로 양국이 참여하는 국제 AI 안전 협약 체결에 나섰다.블룸버그는 11일(현지시간) 영국 정부가 내년 초 AI 안전에 관한 국제 합의를 이끌어내기 위해 미국과 중국 당국자들과 협의하고 있다고 보도했다.카니슈카 나라얀 영국 AI 장관은 영",
-   "publishedAt": 1797066260000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.9,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -1175,7 +1147,35 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.7,
+   "hot": false
+  },
+  {
+   "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+   "url": "https://seg6.space/underlay/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50848651",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 104,
+   "comments": 54,
+   "publishedAt": 1796963987000,
+   "isAI": false,
+   "score": 31.6,
+   "hot": false
+  },
+  {
+   "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+   "summary": "영국이 AI 안전 분야의 국제 주도권 확보에 속도를 내고 있다. 총리와 국왕은 물론 정보기관과 중앙은행, 국책 연구기관까지 나서 AI 위험에 대한 경고와 대책을 잇달아 내놓고 있다. 특히 미국과 중국이 첨단 AI 개발 경쟁을 주도하는 가운데 영국은 내년 주요 20개국(G20) 의장국을 맡는 것을 계기로 양국이 참여하는 국제 AI 안전 협약 체결에 나섰다.블룸버그는 11일(현지시간) 영국 정부가 내년 초 AI 안전에 관한 국제 합의를 이끌어내기 위해 미국과 중국 당국자들과 협의하고 있다고 보도했다.카니슈카 나라얀 영국 AI 장관은 영",
+   "publishedAt": 1797066260000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31.6,
    "hot": false
   },
   {
@@ -1189,7 +1189,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1203,7 +1203,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.4,
    "hot": false
   },
   {
@@ -1217,7 +1217,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.6,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1231,7 +1231,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.4,
+   "score": 31.1,
    "hot": false
   },
   {
@@ -1245,7 +1245,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.3,
+   "score": 31,
    "hot": false
   },
   {
@@ -1253,48 +1253,6 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218365",
    "summary": "미니맥스가 최신 AI 모델 ‘M4’를 개발하는 과정에서 암호 해독 능력이 자체 예상을 뛰어넘자, 일부 기능을 제한한 채 모델을 공개한 것으로 나타났다. 오픈소스 전략을 앞세워 온 중국 AI 기업들도 기술 악용을 막기 위해 모델 공개 범위를 조정하기 시작했다.미니맥스는 11일 성명을 통해 M4 개발 과정에서 암호학 등 일부 첨단 연구 분야의 성능이 내부 예상을 뛰어넘었다며, 기술 악용을 막기 위해 공개용 모델에서 일부 기능을 제한했다고 밝혔다.해당 기능을 유지한 내부 모델 ‘MIM(MiniMax Internal Model)’은 이날부",
    "publishedAt": 1797058318000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.2,
-   "hot": false
-  },
-  {
-   "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218370",
-   "summary": "미국 최소 17개 주의 실업보험 시스템이 사이버 공격을 받아 7개 주 이상이 온라인 서비스를 중단했다. 메릴랜드주는 공격에 AI가 활용된 것으로 판단하고 이번 사태와 관련해 미국에서 처음으로 비상사태를 선포했다.웨스 무어 메릴랜드 주지사는 11일(현지시간) 공식 발표를 통해 최근 AI 기반 사이버 공격에 대응하기 위해 비상사태를 선포하고 주 방위군 사이버 전문 인력을 동원했다고 밝혔다. 주정부 실업보험 포털 ‘비컨(BEACON)’은 이용자 데이터와 시스템을 보호하기 위해 일시 중단된 상태다.AP는 주정부 관계자를 인용해 지난 4일부",
-   "publishedAt": 1797056705000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.1,
-   "hot": false
-  },
-  {
-   "title": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218373",
-   "summary": "일론 머스크 CEO가 미국 미시시피주 사우스헤이븐의 데이터센터 발전시설 주변에 높이 64피트(약 20m)의 대형 방음벽을 짓고 있다. 발전시설에서 발생하는 소음으로 인근 주민들의 민원과 소송이 이어지자, 대응에 나선 것이다.월스트리트저널(WSJ)은 11일(현지시간) 이 방음벽이 약 6층 건물 높이로, 미국·멕시코 국경 장벽의 최고 높이인 30피트(약 9m)의 두 배를 넘는다고 전했다. 산업시설이나 데이터센터 주변에 방음벽을 설치하는 사례는 있지만, 이 정도 높이는 이례적이다.방음벽은 스페이스X의 AI 사업 부문인 스페이스XSI가 운",
-   "publishedAt": 1797055805000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31,
-   "hot": false
-  },
-  {
-   "title": "챗GPT, 컴퓨터 상담 중 뇌졸중 의심 증세 포착…응급실 권고",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218366",
-   "summary": "챗GPT가 컴퓨터 문제를 상담하던 중 이용자의 뇌졸중 의심 증세를 포착하고 응급실 방문을 권고해 실제 치료로 이어진 사례가 나왔다. 의료 상담이 아닌 일상적인 기술 지원 대화에서도 AI가 건강 이상 징후를 발견했다는 점에서 주목된다.BBC는 10일(현지시간) 이스라엘의 60세 남성 A씨가 챗GPT와 컴퓨터 문제를 상담하던 중 챗GPT의 권고로 병원을 찾아 일과성 허혈 발작(TIA)을 겪은 사실을 확인했다고 전했다.A씨는 당시 자신이 생각하는 내용과 실제 입력하는 문장이 일치하지 않는 현상을 경험했다. 말할 때도 비슷한 문제가 나타났",
-   "publishedAt": 1797055188000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
@@ -1319,6 +1277,48 @@
    "hot": false
   },
   {
+   "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218370",
+   "summary": "미국 최소 17개 주의 실업보험 시스템이 사이버 공격을 받아 7개 주 이상이 온라인 서비스를 중단했다. 메릴랜드주는 공격에 AI가 활용된 것으로 판단하고 이번 사태와 관련해 미국에서 처음으로 비상사태를 선포했다.웨스 무어 메릴랜드 주지사는 11일(현지시간) 공식 발표를 통해 최근 AI 기반 사이버 공격에 대응하기 위해 비상사태를 선포하고 주 방위군 사이버 전문 인력을 동원했다고 밝혔다. 주정부 실업보험 포털 ‘비컨(BEACON)’은 이용자 데이터와 시스템을 보호하기 위해 일시 중단된 상태다.AP는 주정부 관계자를 인용해 지난 4일부",
+   "publishedAt": 1797056705000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.7,
+   "hot": false
+  },
+  {
+   "title": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218373",
+   "summary": "일론 머스크 CEO가 미국 미시시피주 사우스헤이븐의 데이터센터 발전시설 주변에 높이 64피트(약 20m)의 대형 방음벽을 짓고 있다. 발전시설에서 발생하는 소음으로 인근 주민들의 민원과 소송이 이어지자, 대응에 나선 것이다.월스트리트저널(WSJ)은 11일(현지시간) 이 방음벽이 약 6층 건물 높이로, 미국·멕시코 국경 장벽의 최고 높이인 30피트(약 9m)의 두 배를 넘는다고 전했다. 산업시설이나 데이터센터 주변에 방음벽을 설치하는 사례는 있지만, 이 정도 높이는 이례적이다.방음벽은 스페이스X의 AI 사업 부문인 스페이스XSI가 운",
+   "publishedAt": 1797055805000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.7,
+   "hot": false
+  },
+  {
+   "title": "챗GPT, 컴퓨터 상담 중 뇌졸중 의심 증세 포착…응급실 권고",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218366",
+   "summary": "챗GPT가 컴퓨터 문제를 상담하던 중 이용자의 뇌졸중 의심 증세를 포착하고 응급실 방문을 권고해 실제 치료로 이어진 사례가 나왔다. 의료 상담이 아닌 일상적인 기술 지원 대화에서도 AI가 건강 이상 징후를 발견했다는 점에서 주목된다.BBC는 10일(현지시간) 이스라엘의 60세 남성 A씨가 챗GPT와 컴퓨터 문제를 상담하던 중 챗GPT의 권고로 병원을 찾아 일과성 허혈 발작(TIA)을 겪은 사실을 확인했다고 전했다.A씨는 당시 자신이 생각하는 내용과 실제 입력하는 문장이 일치하지 않는 현상을 경험했다. 말할 때도 비슷한 문제가 나타났",
+   "publishedAt": 1797055188000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.6,
+   "hot": false
+  },
+  {
    "title": "Security Update Regarding HashiCorp CI Systems",
    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
    "commentsUrl": "https://news.ycombinator.com/item?id=50807594",
@@ -1329,7 +1329,7 @@
    "comments": 349,
    "publishedAt": 1796734635000,
    "isAI": false,
-   "score": 30.5,
+   "score": 30.3,
    "hot": false
   },
   {
@@ -1342,7 +1342,7 @@
    "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, ap",
    "publishedAt": 1796842800000,
    "isAI": true,
-   "score": 30.4,
+   "score": 30.2,
    "hot": false
   },
   {
@@ -1356,21 +1356,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 30.3,
-   "hot": false
-  },
-  {
-   "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
-   "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50838714",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 130,
-   "comments": 33,
-   "publishedAt": 1796913073000,
-   "isAI": false,
-   "score": 29.8,
+   "score": 30.1,
    "hot": false
   },
   {
@@ -1389,6 +1375,20 @@
    "lastWeekRank": 1
   },
   {
+   "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+   "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50838714",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 130,
+   "comments": 33,
+   "publishedAt": 1796913073000,
+   "isAI": false,
+   "score": 29.6,
+   "hot": false
+  },
+  {
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "commentsUrl": "https://news.ycombinator.com/item?id=50796504",
@@ -1399,7 +1399,7 @@
    "comments": 451,
    "publishedAt": 1796657946000,
    "isAI": true,
-   "score": 29.6,
+   "score": 29.5,
    "hot": false
   }
  ]
