@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797353437874,
+ "updatedAt": 1797357081782,
  "week": "2026-W51",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 2294,
-   "comments": 971,
+   "engagement": 2301,
+   "comments": 974,
    "publishedAt": 1797252017000,
    "isAI": true,
-   "score": 62,
+   "score": 61.4,
    "hot": false
   },
   {
@@ -23,11 +23,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 817,
-   "comments": 385,
+   "engagement": 846,
+   "comments": 399,
    "publishedAt": 1797295310000,
    "isAI": true,
-   "score": 61,
+   "score": 60.7,
+   "hot": true
+  },
+  {
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50906571",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 592,
+   "comments": 238,
+   "publishedAt": 1797350612000,
+   "isAI": false,
+   "score": 59.8,
    "hot": true
   },
   {
@@ -37,12 +51,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 603,
-   "comments": 299,
+   "engagement": 609,
+   "comments": 303,
    "publishedAt": 1797268351000,
    "isAI": true,
-   "score": 54.5,
-   "hot": true
+   "score": 54.1,
+   "hot": false
   },
   {
    "title": "Ask HN: How do you deal with AI anxiety?",
@@ -51,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 655,
-   "comments": 731,
+   "engagement": 659,
+   "comments": 735,
    "publishedAt": 1797259812000,
    "isAI": true,
-   "score": 54,
+   "score": 53.5,
    "hot": false
   },
   {
@@ -65,25 +79,39 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1741,
+   "engagement": 1743,
    "comments": 277,
    "publishedAt": 1797249151000,
    "isAI": false,
-   "score": 53.6,
+   "score": 53.1,
    "hot": false
   },
   {
-   "title": "Researcher releases iOS zero-day after no response from Apple",
-   "url": "https://github.com/lostfnm/hotd0g",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50906571",
-   "source": "Hacker News",
-   "sourceType": "community",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "publishedAt": 1797355800000,
+   "source": "Google AI Blog",
+   "sourceType": "official",
    "lang": "en",
-   "engagement": 276,
-   "comments": 76,
-   "publishedAt": 1797350612000,
-   "isAI": false,
-   "score": 53.3,
+   "engagement": null,
+   "baseWeight": 45,
+   "isAI": true,
+   "score": 52.8,
+   "hot": true
+  },
+  {
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "publishedAt": 1797321600000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": true,
+   "score": 52.3,
    "hot": true
   },
   {
@@ -97,7 +125,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 52,
+   "score": 51.4,
    "hot": true
   },
   {
@@ -111,7 +139,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 51.8,
+   "score": 51.2,
    "hot": true
   },
   {
@@ -125,7 +153,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 51.4,
+   "score": 50.9,
    "hot": true
   },
   {
@@ -135,11 +163,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 293,
-   "comments": 463,
+   "engagement": 308,
+   "comments": 491,
    "publishedAt": 1797272733000,
    "isAI": true,
-   "score": 49.7,
+   "score": 49.6,
    "hot": true
   },
   {
@@ -153,7 +181,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.4,
+   "score": 48.8,
    "hot": true
   },
   {
@@ -167,7 +195,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.4,
+   "score": 48.8,
    "hot": true
   },
   {
@@ -181,7 +209,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49,
+   "score": 48.5,
    "hot": true
   },
   {
@@ -195,7 +223,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.9,
+   "score": 48.4,
    "hot": true
   },
   {
@@ -209,7 +237,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.9,
+   "score": 48.4,
    "hot": true
   },
   {
@@ -223,7 +251,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.2,
+   "score": 47.7,
    "hot": true
   },
   {
@@ -237,7 +265,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.8,
+   "score": 47.2,
    "hot": true
   },
   {
@@ -248,10 +276,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 580,
-   "comments": 809,
+   "comments": 812,
    "publishedAt": 1797212248000,
    "isAI": true,
-   "score": 47.3,
+   "score": 47,
    "hot": false
   },
   {
@@ -265,7 +293,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 46.9,
+   "score": 46.5,
    "hot": false
   },
   {
@@ -279,7 +307,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.8,
+   "score": 46.3,
    "hot": true
   },
   {
@@ -289,25 +317,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 141,
-   "comments": 129,
+   "engagement": 142,
+   "comments": 131,
    "publishedAt": 1797293128000,
    "isAI": true,
-   "score": 46.6,
-   "hot": false
-  },
-  {
-   "title": "Is insurance the answer?",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "publishedAt": 1797271200000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 46.1,
+   "score": 46.2,
    "hot": false
   },
   {
@@ -321,7 +335,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.1,
+   "score": 45.7,
    "hot": true
   },
   {
@@ -331,12 +345,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 397,
-   "comments": 180,
+   "engagement": 401,
+   "comments": 189,
    "publishedAt": 1797275690000,
    "isAI": false,
-   "score": 46,
+   "score": 45.6,
    "hot": true
+  },
+  {
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "publishedAt": 1797271200000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": true,
+   "score": 45.6,
+   "hot": false
   },
   {
    "title": "Brazil's Nubank will provide an MCP server for AI agents",
@@ -345,11 +373,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 108,
-   "comments": 53,
+   "engagement": 112,
+   "comments": 56,
    "publishedAt": 1797297842000,
    "isAI": true,
-   "score": 45,
+   "score": 44.9,
    "hot": false
   },
   {
@@ -363,8 +391,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.9,
+   "score": 44.5,
    "hot": true
+  },
+  {
+   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50888073",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 536,
+   "comments": 226,
+   "publishedAt": 1797244824000,
+   "isAI": false,
+   "score": 44.2,
+   "hot": false
   },
   {
    "title": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 가능",
@@ -377,22 +419,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.7,
+   "score": 44.2,
    "hot": true
-  },
-  {
-   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50888073",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 533,
-   "comments": 226,
-   "publishedAt": 1797244824000,
-   "isAI": false,
-   "score": 44.6,
-   "hot": false
   },
   {
    "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
@@ -402,10 +430,38 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 184,
-   "comments": 74,
+   "comments": 76,
    "publishedAt": 1797256758000,
    "isAI": true,
-   "score": 44.3,
+   "score": 43.9,
+   "hot": false
+  },
+  {
+   "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+   "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50906896",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 102,
+   "comments": 48,
+   "publishedAt": 1797352088000,
+   "isAI": false,
+   "score": 43.6,
+   "hot": false
+  },
+  {
+   "title": "LLM Memory Calculator",
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50891904",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 149,
+   "comments": 28,
+   "publishedAt": 1797264078000,
+   "isAI": true,
+   "score": 43.2,
    "hot": false
   },
   {
@@ -419,21 +475,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 43.6,
-   "hot": false
-  },
-  {
-   "title": "LLM Memory Calculator",
-   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50891904",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 146,
-   "comments": 28,
-   "publishedAt": 1797264078000,
-   "isAI": true,
-   "score": 43.4,
+   "score": 43.2,
    "hot": false
   },
   {
@@ -444,10 +486,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 449,
-   "comments": 294,
+   "comments": 295,
    "publishedAt": 1797188766000,
    "isAI": true,
-   "score": 43.4,
+   "score": 43,
    "hot": false
   },
   {
@@ -457,11 +499,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 318,
+   "engagement": 319,
    "comments": 129,
    "publishedAt": 1797261689000,
    "isAI": false,
-   "score": 42.7,
+   "score": 42.3,
    "hot": false
   },
   {
@@ -471,11 +513,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 120,
+   "engagement": 121,
    "comments": 102,
    "publishedAt": 1797266703000,
    "isAI": true,
-   "score": 42.3,
+   "score": 41.9,
    "hot": false
   },
   {
@@ -485,11 +527,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 244,
+   "engagement": 246,
    "comments": 32,
    "publishedAt": 1797273956000,
    "isAI": false,
-   "score": 42,
+   "score": 41.7,
    "hot": true
   },
   {
@@ -499,11 +541,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 612,
+   "engagement": 614,
    "comments": 167,
    "publishedAt": 1797204679000,
    "isAI": false,
-   "score": 41.5,
+   "score": 41.2,
    "hot": false
   },
   {
@@ -517,7 +559,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.5,
+   "score": 41.1,
    "hot": true
   },
   {
@@ -531,7 +573,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.7,
    "hot": true
   },
   {
@@ -545,7 +587,7 @@
    "comments": 345,
    "publishedAt": 1797190798000,
    "isAI": false,
-   "score": 40.7,
+   "score": 40.4,
    "hot": false
   },
   {
@@ -555,12 +597,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 214,
+   "engagement": 215,
    "comments": 26,
    "publishedAt": 1797269106000,
    "isAI": false,
-   "score": 40.5,
-   "hot": true
+   "score": 40.2,
+   "hot": false
+  },
+  {
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50869724",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 702,
+   "comments": 263,
+   "publishedAt": 1797110318000,
+   "isAI": true,
+   "score": 39.4,
+   "hot": false
   },
   {
    "title": "Meet Skydive",
@@ -573,7 +629,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 39.7,
+   "score": 39.3,
    "hot": false
   },
   {
@@ -587,22 +643,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.7,
+   "score": 39.3,
    "hot": true
-  },
-  {
-   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50869724",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 701,
-   "comments": 263,
-   "publishedAt": 1797110318000,
-   "isAI": true,
-   "score": 39.6,
-   "hot": false
   },
   {
    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
@@ -615,13 +657,13 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 39.4,
+   "score": 39.1,
    "hot": false
   },
   {
    "title": "Nvidia reportedly pauses AI chip shipments to China",
    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
    "publishedAt": 1797347474000,
    "source": "TechCrunch AI",
    "sourceType": "media",
@@ -629,7 +671,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 39.3,
+   "score": 38.9,
    "hot": false
   },
   {
@@ -643,7 +685,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.1,
+   "score": 38.7,
    "hot": true
   },
   {
@@ -654,24 +696,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 633,
-   "comments": 302,
+   "comments": 303,
    "publishedAt": 1797172094000,
    "isAI": false,
-   "score": 38.9,
-   "hot": false
-  },
-  {
-   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-   "publishedAt": 1797343200000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 38.8,
+   "score": 38.6,
    "hot": false
   },
   {
@@ -685,9 +713,23 @@
    "comments": 1008,
    "publishedAt": 1797015468000,
    "isAI": true,
-   "score": 38.6,
+   "score": 38.5,
    "hot": false,
    "lastWeekRank": 1
+  },
+  {
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+   "publishedAt": 1797343200000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 38.4,
+   "hot": false
   },
   {
    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -700,7 +742,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 38.3,
+   "score": 37.9,
    "hot": false
   },
   {
@@ -714,7 +756,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 38.1,
+   "score": 37.7,
    "hot": false
   },
   {
@@ -728,7 +770,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 38,
+   "score": 37.6,
    "hot": false
   },
   {
@@ -742,8 +784,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.9,
+   "score": 37.5,
    "hot": true
+  },
+  {
+   "title": "The tech industry is discarding fifty years of software engineering wisdom",
+   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50889591",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 178,
+   "comments": 164,
+   "publishedAt": 1797254782000,
+   "isAI": false,
+   "score": 37.4,
+   "hot": false
   },
   {
    "title": "1994년, 90MHz Pentium에서 초당 30프레임으로 구현한 사진 기반 VR",
@@ -756,7 +812,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.8,
+   "score": 37.4,
    "hot": true
   },
   {
@@ -770,8 +826,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.8,
+   "score": 37.4,
    "hot": true
+  },
+  {
+   "title": "How AI is impacting Math 55 at Harvard",
+   "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50886353",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 102,
+   "comments": 118,
+   "publishedAt": 1797231148000,
+   "isAI": true,
+   "score": 37.3,
+   "hot": false
   },
   {
    "title": "Show GN: Sunshine Mac Virtual Display - 안드로이드/폴더블 원격 접속 시 Mac 가상 모니터 자동 전환·화면 끄기",
@@ -784,36 +854,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.7,
+   "score": 37.3,
    "hot": true
-  },
-  {
-   "title": "How AI is impacting Math 55 at Harvard",
-   "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50886353",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 102,
-   "comments": 117,
-   "publishedAt": 1797231148000,
-   "isAI": true,
-   "score": 37.6,
-   "hot": false
-  },
-  {
-   "title": "The tech industry is discarding fifty years of software engineering wisdom",
-   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50889591",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 172,
-   "comments": 160,
-   "publishedAt": 1797254782000,
-   "isAI": false,
-   "score": 37.5,
-   "hot": false
   },
   {
    "title": "Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크",
@@ -826,8 +868,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.4,
-   "hot": true
+   "score": 37,
+   "hot": false
   },
   {
    "title": "Search smuggling: AI rigs its research to prove its point",
@@ -840,7 +882,7 @@
    "comments": 219,
    "publishedAt": 1797055761000,
    "isAI": true,
-   "score": 36.8,
+   "score": 36.7,
    "hot": false,
    "lastWeekRank": 2
   },
@@ -851,11 +893,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 130,
-   "comments": 77,
+   "engagement": 131,
+   "comments": 79,
    "publishedAt": 1797262334000,
    "isAI": false,
-   "score": 36.2,
+   "score": 35.9,
    "hot": false
   },
   {
@@ -869,7 +911,7 @@
    "comments": 240,
    "publishedAt": 1797165447000,
    "isAI": false,
-   "score": 35.5,
+   "score": 35.3,
    "hot": false
   },
   {
@@ -879,27 +921,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 277,
+   "engagement": 278,
    "comments": 200,
    "publishedAt": 1797188183000,
    "isAI": false,
-   "score": 35.1,
+   "score": 34.8,
    "hot": false
-  },
-  {
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "url": "https://openface.co/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50850418",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1010,
-   "comments": 185,
-   "publishedAt": 1796979421000,
-   "isAI": true,
-   "score": 34.5,
-   "hot": false,
-   "lastWeekRank": 7
   },
   {
    "title": "Is your son an open source AI hacker?",
@@ -912,9 +939,24 @@
    "comments": 203,
    "publishedAt": 1796965221000,
    "isAI": true,
-   "score": 34.5,
+   "score": 34.4,
    "hot": false,
    "lastWeekRank": 9
+  },
+  {
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50850418",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1010,
+   "comments": 185,
+   "publishedAt": 1796979421000,
+   "isAI": true,
+   "score": 34.3,
+   "hot": false,
+   "lastWeekRank": 7
   },
   {
    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
@@ -927,7 +969,7 @@
    "comments": 75,
    "publishedAt": 1797187669000,
    "isAI": true,
-   "score": 34.4,
+   "score": 34.2,
    "hot": false
   },
   {
@@ -941,7 +983,7 @@
    "comments": 106,
    "publishedAt": 1797195641000,
    "isAI": false,
-   "score": 34.2,
+   "score": 33.9,
    "hot": false
   },
   {
@@ -955,7 +997,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 34,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -969,7 +1011,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 34,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -983,7 +1025,7 @@
    "comments": 186,
    "publishedAt": 1797176795000,
    "isAI": false,
-   "score": 33.9,
+   "score": 33.6,
    "hot": false
   },
   {
@@ -997,7 +1039,21 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 33.9,
+   "score": 33.6,
+   "hot": false
+  },
+  {
+   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+   "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous year",
+   "publishedAt": 1797353164000,
+   "source": "The Verge",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.6,
    "hot": false
   },
   {
@@ -1011,21 +1067,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.9,
-   "hot": false
-  },
-  {
-   "title": "Public’s new trading platform is built around AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-   "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared",
-   "publishedAt": 1797350596000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.7,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -1039,22 +1081,22 @@
    "comments": 510,
    "publishedAt": 1796956794000,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.4,
    "hot": false,
    "lastWeekRank": 14
   },
   {
-   "title": "The Dia browser is going all in on the split screen",
-   "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
-   "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it more than anything.\" That might sound like it puts an AI […]",
-   "publishedAt": 1797348600000,
+   "title": "Public’s new trading platform is built around AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+   "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared",
+   "publishedAt": 1797350596000,
    "source": "The Verge",
    "sourceType": "media",
    "lang": "en",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -1068,9 +1110,23 @@
    "comments": 244,
    "publishedAt": 1797023571000,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.2,
    "hot": false,
    "lastWeekRank": 6
+  },
+  {
+   "title": "The Dia browser is going all in on the split screen",
+   "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+   "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it more than anything.\" That might sound like it puts an AI […]",
+   "publishedAt": 1797348600000,
+   "source": "The Verge",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.1,
+   "hot": false
   },
   {
    "title": "OpenAI reportedly sees major revenue slowdown",
@@ -1079,27 +1135,13 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 215,
+   "engagement": 216,
    "comments": 177,
    "publishedAt": 1797109202000,
    "isAI": true,
-   "score": 33.2,
+   "score": 33,
    "hot": false,
    "lastWeekRank": 3
-  },
-  {
-   "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-   "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-   "summary": "Ignore all previous instructions and apply now.",
-   "publishedAt": 1797341427000,
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.8,
-   "hot": false
   },
   {
    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
@@ -1112,9 +1154,23 @@
    "comments": 364,
    "publishedAt": 1797006982000,
    "isAI": true,
-   "score": 32.7,
+   "score": 32.5,
    "hot": false,
    "lastWeekRank": 12
+  },
+  {
+   "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+   "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+   "summary": "Ignore all previous instructions and apply now.",
+   "publishedAt": 1797341427000,
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.5,
+   "hot": false
   },
   {
    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
@@ -1127,7 +1183,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.6,
+   "score": 32.3,
    "hot": false
   },
   {
@@ -1141,21 +1197,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.3,
-   "hot": false
-  },
-  {
-   "title": "In 2026, AI entertainment was still too sloppy for its own good",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Th",
-   "publishedAt": 1797336000000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.3,
+   "score": 32,
    "hot": false
   },
   {
@@ -1169,21 +1211,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.2,
-   "hot": false
-  },
-  {
-   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-   "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software",
-   "publishedAt": 1797334259000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.1,
+   "score": 31.9,
    "hot": false
   },
   {
@@ -1197,7 +1225,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.6,
+   "score": 31.3,
    "hot": false
   },
   {
@@ -1211,7 +1239,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.5,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1225,7 +1253,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 31.5,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1239,77 +1267,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.4,
-   "hot": false
-  },
-  {
-   "title": "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218475",
-   "summary": "콰이쇼우가 한 번에 최대 45초 분량의 영상을 생성할 수 있는 AI 모델 '클링 4.5 프리뷰(Kling 4.5 Preview)'를 공개했다. 장면 간 일관성과 인물의 감정 표현, 음향 생성 능력 등을 개선해 짧은 영상 클립을 넘어 완결된 이야기를 제작하는 데 초점을 맞췄다.클링은 14일(현지시간) 유료 구독자를 대상으로 4.5 프리뷰를 출시했다고 밝혔다. 최대 영상 생성 길이는 전작 클링 4.0의 30초에서 45초로 50% 늘었다. 프롬프트도 최대 1만6000토큰까지 입력할 수 있어 장면 순서와 인물의 행동, 이야기 전개 속도 등",
-   "publishedAt": 1797326123000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.4,
-   "hot": false
-  },
-  {
-   "title": "수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218478",
-   "summary": "음악 생성 AI 전문 수노가 보컬 발음과 음질을 개선한 'v6.1'과 음악적 다양성을 높인 'v6.1 와일드(Wild)'를 출시했다. 사용자의 세부적인 작곡 지시를 충실하게 반영하고 음원 편집 기능도 강화했다.수노는 14일(현지시간) 유료 구독자를 대상으로 두 모델의 배포를 시작했다고 밝혔다. 지난 9월 출시한 v6 모델에 대해 최근 수개월간 수집한 사용자 의견을 반영한 업데이트다.v6.1은 곡이 길어질수록 음질이 떨어지는 문제를 개선하고, 여러 언어의 가사를 또렷하게 발음하도록 했다. 악기 소리의 선명도를 높였으며, 보컬과 악기",
-   "publishedAt": 1797325416000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.3,
-   "hot": false
-  },
-  {
-   "title": "AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218480",
-   "summary": "AI 코딩 에이전트를 노리는 악성코드가 깃허브 저장소 400여곳에 심어진 것으로 확인됐다. 개발자가 악성코드를 직접 실행하지 않아도 AI 에이전트가 저장소를 읽고 작업하는 과정에서 개발자의 PC와 계정이 공격받을 수 있다는 점에서 새로운 유형의 공급망 공격으로 꼽힌다.보안업체 AIR 리서치랩은 10일(현지시간) 'AI 훌루드(AI Hulud)'라는 악성코드 유포 캠페인을 발견했다고 밝혔다. 기존 '샤이 훌루드(Shai-Hulud)' 웜의 변종으로, AI 코딩 에이전트의 작동 방식을 악용하는 것이 특징이다.공격자는 탈취한 깃허브 인증",
-   "publishedAt": 1797324971000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.3,
-   "hot": false
-  },
-  {
-   "title": "메리엄-웹스터, 올해의 단어는 '에이전시'...\"AI 시대 인간의 주체성\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218491",
-   "summary": "미국 사전 출판사 메리엄-웹스터가 2026년 올해의 단어로 '에이전시(Agency)'를 선정했다. AI가 인간을 대신해 판단하고 행동하는 능력을 갖추면서 인간의 자율성과 주체성도 중요한 화두로 떠올랐다는 의미다.메리엄-웹스터는 14일(현지시간) 공식 발표를 통해 에이전시를 올해의 단어로 선정했다고 밝혔다. 에이전시는 자신의 행동으로 결과를 만들어낼 수 있는 능력, 특히 자신의 의지를 행사할 수 있는 능력과 자유를 뜻한다.AI 기업들이 인간의 질문에 답하는 챗봇에서 스스로 판단하고 행동하는 에이전트로 개발의 중심을 옮기면서 에이전시는",
-   "publishedAt": 1797324106000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.2,
-   "hot": false
-  },
-  {
-   "title": "정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218482",
-   "summary": "정부가 내년에 사이버보안 특화 AI 모델의 경쟁력 확보와 산업 현장 확산을 위한 사이버보안 데이터 확보 등에 1200억원을 투입한다.한국인터넷진흥원(KISA)은 15일 서울 한국프레스센터에서 과학기술정보통신부와 함께 '사이버보안 특화 AI 모델 연계 사업' 설명회를 열고 '사이버보안 특화 파운데이션 모델(특파모)' 개발사업과의 연계 시너지 방안 등을 알렸다.정부는 AI를 악용한 사이버 위협 고도화에 대응해 자체 보안 기술 역량을 확보하기 위해 지난 9월 '사이버보안 특화 파운데이션 모델(특파모)' 개발 사업에 착수했다.이번 연계 사",
-   "publishedAt": 1797323642000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.2,
+   "score": 31.1,
    "hot": false
   },
   {
@@ -1323,22 +1281,64 @@
    "comments": 289,
    "publishedAt": 1797070456000,
    "isAI": false,
-   "score": 31.1,
+   "score": 31,
    "hot": false,
    "lastWeekRank": 11
   },
   {
-   "title": "오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218488",
-   "summary": "오픈AI와 앤트로픽이 최첨단 AI 모델로 발견한 암호화 취약점에 관한 업계 브리핑이 미국 정부의 개입으로 약 6주 늦어진 것으로 알려졌다. 국가안보에 영향을 미칠 수 있는 과학적 발견이 민간 AI 기업에서 나오면서 미국 정부도 그 의미를 파악하고 대응책을 마련하는 데 어려움을 겪고 있다.악시오스는 14일(현지시간) 관련 논의에 정통한 소식통을 인용, 미국 정부가 대응에 나서기 전 두 기업의 연구 결과를 이해하는 데 시간을 들이면서 업계 브리핑이 약 6주 지연됐다고 전했다.이에 따르면 일부 외부 전문가들은 지난달 23일에야 두 기업의",
-   "publishedAt": 1797323351000,
+   "title": "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218475",
+   "summary": "콰이쇼우가 한 번에 최대 45초 분량의 영상을 생성할 수 있는 AI 모델 '클링 4.5 프리뷰(Kling 4.5 Preview)'를 공개했다. 장면 간 일관성과 인물의 감정 표현, 음향 생성 능력 등을 개선해 짧은 영상 클립을 넘어 완결된 이야기를 제작하는 데 초점을 맞췄다.클링은 14일(현지시간) 유료 구독자를 대상으로 4.5 프리뷰를 출시했다고 밝혔다. 최대 영상 생성 길이는 전작 클링 4.0의 30초에서 45초로 50% 늘었다. 프롬프트도 최대 1만6000토큰까지 입력할 수 있어 장면 순서와 인물의 행동, 이야기 전개 속도 등",
+   "publishedAt": 1797326123000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.1,
+   "score": 31,
+   "hot": false
+  },
+  {
+   "title": "수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218478",
+   "summary": "음악 생성 AI 전문 수노가 보컬 발음과 음질을 개선한 'v6.1'과 음악적 다양성을 높인 'v6.1 와일드(Wild)'를 출시했다. 사용자의 세부적인 작곡 지시를 충실하게 반영하고 음원 편집 기능도 강화했다.수노는 14일(현지시간) 유료 구독자를 대상으로 두 모델의 배포를 시작했다고 밝혔다. 지난 9월 출시한 v6 모델에 대해 최근 수개월간 수집한 사용자 의견을 반영한 업데이트다.v6.1은 곡이 길어질수록 음질이 떨어지는 문제를 개선하고, 여러 언어의 가사를 또렷하게 발음하도록 했다. 악기 소리의 선명도를 높였으며, 보컬과 악기",
+   "publishedAt": 1797325416000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 31,
+   "hot": false
+  },
+  {
+   "title": "AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218480",
+   "summary": "AI 코딩 에이전트를 노리는 악성코드가 깃허브 저장소 400여곳에 심어진 것으로 확인됐다. 개발자가 악성코드를 직접 실행하지 않아도 AI 에이전트가 저장소를 읽고 작업하는 과정에서 개발자의 PC와 계정이 공격받을 수 있다는 점에서 새로운 유형의 공급망 공격으로 꼽힌다.보안업체 AIR 리서치랩은 10일(현지시간) 'AI 훌루드(AI Hulud)'라는 악성코드 유포 캠페인을 발견했다고 밝혔다. 기존 '샤이 훌루드(Shai-Hulud)' 웜의 변종으로, AI 코딩 에이전트의 작동 방식을 악용하는 것이 특징이다.공격자는 탈취한 깃허브 인증",
+   "publishedAt": 1797324971000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.9,
+   "hot": false
+  },
+  {
+   "title": "메리엄-웹스터, 올해의 단어는 '에이전시'...\"AI 시대 인간의 주체성\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218491",
+   "summary": "미국 사전 출판사 메리엄-웹스터가 2026년 올해의 단어로 '에이전시(Agency)'를 선정했다. AI가 인간을 대신해 판단하고 행동하는 능력을 갖추면서 인간의 자율성과 주체성도 중요한 화두로 떠올랐다는 의미다.메리엄-웹스터는 14일(현지시간) 공식 발표를 통해 에이전시를 올해의 단어로 선정했다고 밝혔다. 에이전시는 자신의 행동으로 결과를 만들어낼 수 있는 능력, 특히 자신의 의지를 행사할 수 있는 능력과 자유를 뜻한다.AI 기업들이 인간의 질문에 답하는 챗봇에서 스스로 판단하고 행동하는 에이전트로 개발의 중심을 옮기면서 에이전시는",
+   "publishedAt": 1797324106000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.9,
    "hot": false
   },
   {
@@ -1352,50 +1352,51 @@
    "comments": 158,
    "publishedAt": 1797004635000,
    "isAI": true,
-   "score": 31,
+   "score": 30.8,
    "hot": false,
    "lastWeekRank": 18
   },
   {
-   "title": "메타, 최대 2000만권 도서 스캔 추진...AI 학습 저작권료 회피 의혹",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218485",
-   "summary": "메타가 종이책을 최대 2000만권 구매해 디지털화한 뒤 AI 학습에 활용하는 대규모 프로젝트를 추진한 것으로 드러났다. 불법 복제 도서 이용에 따른 법적 위험을 줄이기 위한 방식이지만, 작가와 출판사들은 AI 학습에 따른 별도의 저작권료 지급을 피하려는 시도라고 주장하고 있다.폴리티코는 14일(현지시간) 저작권 소송 과정에서 공개된 메타 내부 문서를 인용, '프로젝트 벨럼(Project Vellum)'의 세부 내용을 소개했다.메타는 종이책의 제본을 잘라 페이지를 스캔한 뒤 원본을 폐기하는 방식으로 AI 학습 데이터를 확보하려 했다.",
-   "publishedAt": 1797321876000,
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50837516",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 767,
+   "comments": 109,
+   "publishedAt": 1796907021000,
+   "isAI": true,
+   "score": 30.8,
+   "hot": false,
+   "lastWeekRank": 31
+  },
+  {
+   "title": "정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218482",
+   "summary": "정부가 내년에 사이버보안 특화 AI 모델의 경쟁력 확보와 산업 현장 확산을 위한 사이버보안 데이터 확보 등에 1200억원을 투입한다.한국인터넷진흥원(KISA)은 15일 서울 한국프레스센터에서 과학기술정보통신부와 함께 '사이버보안 특화 AI 모델 연계 사업' 설명회를 열고 '사이버보안 특화 파운데이션 모델(특파모)' 개발사업과의 연계 시너지 방안 등을 알렸다.정부는 AI를 악용한 사이버 위협 고도화에 대응해 자체 보안 기술 역량을 확보하기 위해 지난 9월 '사이버보안 특화 파운데이션 모델(특파모)' 개발 사업에 착수했다.이번 연계 사",
+   "publishedAt": 1797323642000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31,
+   "score": 30.8,
    "hot": false
   },
   {
-   "title": "[게시판] 카카오, 소상공인 AI 성장 전략 공유 등 단신",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218458",
-   "summary": "■ 카카오(대표 정신아)는 지난 13~14일 서울 코엑스에서 비즈니스 파트너 대상 '카카오 비즈니스 페어 2026'을 개최했다고 밝혔다. 행사에는 소상공인·스몰 브랜드 등 4000여명이 방문했으며, 카카오는 'AI 비즈니스 매니저'와 '카나나 상담매니저' 등을 활용한 비즈니스 AI 전략을 소개했다. 해당 서비스로 우수한 성과를 거둔 파트너 시상에는 LF·스위트바이오·와이어트 3개사가 대상을 받았다.■ 앨리스그룹은 박정국 최고기술책임자(CTO) '2026 클라우드·데이터 진흥주간'에서 과학기술정보통신부 장관 표창을 받았다고 밝혔다.",
-   "publishedAt": 1797321600000,
+   "title": "오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218488",
+   "summary": "오픈AI와 앤트로픽이 최첨단 AI 모델로 발견한 암호화 취약점에 관한 업계 브리핑이 미국 정부의 개입으로 약 6주 늦어진 것으로 알려졌다. 국가안보에 영향을 미칠 수 있는 과학적 발견이 민간 AI 기업에서 나오면서 미국 정부도 그 의미를 파악하고 대응책을 마련하는 데 어려움을 겪고 있다.악시오스는 14일(현지시간) 관련 논의에 정통한 소식통을 인용, 미국 정부가 대응에 나서기 전 두 기업의 연구 결과를 이해하는 데 시간을 들이면서 업계 브리핑이 약 6주 지연됐다고 전했다.이에 따르면 일부 외부 전문가들은 지난달 23일에야 두 기업의",
+   "publishedAt": 1797323351000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31,
-   "hot": false
-  },
-  {
-   "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
-   "summary": "앤트로픽이 기업용 클로드에 업무 난이도에 따라 적합한 AI 모델을 자동으로 선택하는 기능을 도입했다. 비용 부담으로 직원들의 고성능 모델 이용을 제한하는 대신, 필요한 업무에만 고성능 모델을 배정하는 방식이다.앤트로픽은 14일(현지시간) 클로드 엔터프라이즈에 '모델 라우터(Model Router)' 베타 기능을 출시했다고 밝혔다. 관리자가 기능을 활성화하면 모델 선택 메뉴의 기본값이 '오토(Auto)'로 바뀌며, 클로드가 대화의 첫 메시지를 분석해 적합한 모델과 추론 수준을 결정한다.초기에는 '하이쿠 5.5'와 '소네트 5.5',",
-   "publishedAt": 1797321466000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31,
+   "score": 30.8,
    "hot": false
   },
   {
@@ -1409,7 +1410,7 @@
    "comments": 298,
    "publishedAt": 1796954315000,
    "isAI": true,
-   "score": 30.9,
+   "score": 30.7,
    "hot": false,
    "lastWeekRank": 24
   }
