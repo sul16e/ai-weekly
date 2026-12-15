@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797326775788,
+ "updatedAt": 1797330433460,
  "week": "2026-W51",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 2141,
-   "comments": 903,
+   "engagement": 2170,
+   "comments": 907,
    "publishedAt": 1797252017000,
    "isAI": true,
-   "score": 65.8,
+   "score": 65.3,
    "hot": true
   },
   {
@@ -23,25 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 589,
-   "comments": 263,
+   "engagement": 624,
+   "comments": 282,
    "publishedAt": 1797295310000,
    "isAI": true,
-   "score": 62.9,
-   "hot": true
-  },
-  {
-   "title": "Ask HN: How do you deal with AI anxiety?",
-   "url": "https://news.ycombinator.com/item?id=50890747",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50890747",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 625,
-   "comments": 710,
-   "publishedAt": 1797259812000,
-   "isAI": true,
-   "score": 57.5,
+   "score": 62.7,
    "hot": true
   },
   {
@@ -51,11 +37,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 527,
-   "comments": 260,
+   "engagement": 538,
+   "comments": 261,
    "publishedAt": 1797268351000,
    "isAI": true,
-   "score": 57.4,
+   "score": 57,
+   "hot": true
+  },
+  {
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50890747",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 630,
+   "comments": 711,
+   "publishedAt": 1797259812000,
+   "isAI": true,
+   "score": 57,
    "hot": true
   },
   {
@@ -65,12 +65,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1710,
-   "comments": 267,
+   "engagement": 1715,
+   "comments": 268,
    "publishedAt": 1797249151000,
    "isAI": false,
-   "score": 57.2,
+   "score": 56.7,
    "hot": true
+  },
+  {
+   "title": "Young viewers are losing interest in AI-made content",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50883914",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 575,
+   "comments": 798,
+   "publishedAt": 1797212248000,
+   "isAI": true,
+   "score": 49.9,
+   "hot": false
   },
   {
    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -83,21 +97,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 50.4,
-   "hot": false
-  },
-  {
-   "title": "Young viewers are losing interest in AI-made content",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50883914",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 575,
-   "comments": 794,
-   "publishedAt": 1797212248000,
-   "isAI": true,
-   "score": 50.3,
+   "score": 49.9,
    "hot": false
   },
   {
@@ -107,11 +107,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 185,
-   "comments": 240,
+   "engagement": 197,
+   "comments": 258,
    "publishedAt": 1797272733000,
    "isAI": true,
    "score": 49.6,
+   "hot": true
+  },
+  {
+   "title": "AI 에이전트에게 '망상적(Delusional)' 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
+   "url": "https://news.hada.io/topic?id=39046&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "핵심 배경: 왜 '망상적' 프롬프트가 필요한가 기존 LLM은 '사람이 직접 코드를 유지보수하던 시대'의 데이터로 학습되어, 리스크가 큰 대규모 재작성이나 극단적인 최적화를 본능적으로 피하려는 성향이 있음 에이전트가 수 시간씩 자율적으로 코딩하고 검증할 수 있는 현재는 \"코드를 절반 삭제해\" , *\"속도를 100배 높여\"*처럼 무모해 보이는 목표를 주어야 모델이 보수적 한계를 넘어섬 프롬프트에 \"대담하게(bold)\" , \"바다를 끓이는 것을 두려워하지 마(not be scared of boiling the ocean)\" 같은 표현을 ",
+   "publishedAt": 1797326174000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.4,
    "hot": true
   },
   {
@@ -125,7 +139,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 49.4,
+   "score": 49,
    "hot": false
   },
   {
@@ -139,7 +153,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.5,
+   "score": 48,
    "hot": true
   },
   {
@@ -153,7 +167,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.2,
+   "score": 47.7,
    "hot": true
   },
   {
@@ -167,7 +181,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48,
+   "score": 47.5,
    "hot": true
   },
   {
@@ -181,7 +195,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48,
+   "score": 47.5,
    "hot": true
   },
   {
@@ -191,11 +205,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 105,
-   "comments": 76,
+   "engagement": 106,
+   "comments": 83,
    "publishedAt": 1797293128000,
    "isAI": true,
-   "score": 47.6,
+   "score": 47.2,
    "hot": false
   },
   {
@@ -206,10 +220,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 530,
-   "comments": 216,
+   "comments": 219,
    "publishedAt": 1797244824000,
    "isAI": false,
-   "score": 47.6,
+   "score": 47.2,
    "hot": true
   },
   {
@@ -219,11 +233,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 300,
-   "comments": 113,
+   "engagement": 312,
+   "comments": 118,
    "publishedAt": 1797275690000,
    "isAI": false,
-   "score": 47.1,
+   "score": 46.9,
    "hot": true
   },
   {
@@ -234,10 +248,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 175,
-   "comments": 67,
+   "comments": 68,
    "publishedAt": 1797256758000,
    "isAI": true,
-   "score": 47.1,
+   "score": 46.6,
    "hot": true
   },
   {
@@ -251,7 +265,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 46.7,
+   "score": 46.2,
    "hot": false
   },
   {
@@ -265,7 +279,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.5,
+   "score": 46,
    "hot": true
   },
   {
@@ -279,8 +293,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.3,
+   "score": 45.8,
    "hot": true
+  },
+  {
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50879862",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 446,
+   "comments": 293,
+   "publishedAt": 1797188766000,
+   "isAI": true,
+   "score": 45.6,
+   "hot": false
   },
   {
    "title": "Oxide의 기술 리뷰 방식",
@@ -293,22 +321,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46,
+   "score": 45.6,
    "hot": true
-  },
-  {
-   "title": "AI is writing the equivalent of the public internet every 15 days",
-   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50879862",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 445,
-   "comments": 293,
-   "publishedAt": 1797188766000,
-   "isAI": true,
-   "score": 45.9,
-   "hot": false
   },
   {
    "title": "AI 시대, 스타트업이 채용하는 두 유형의 인재와 사라지는 중간층",
@@ -321,21 +335,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.9,
+   "score": 45.4,
    "hot": true
   },
   {
-   "title": "Show GN: SNAP-STT - GPU 없이 PC·스마트폰·소형 기기에서 동작하는 경량 한국어 음성인식 엔진",
-   "url": "https://news.hada.io/topic?id=39017&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "안녕하세요. SNAP-STT 한국어 음성인식 엔진 개발자입니다. SNAP-STT는 대형 모델급의 한국어 인식률을 유지하면서도, 외장 GPU 없이 일반 PC·노트북·스마트폰은 물론 라즈베리파이 같은 소형 기기까지 겨냥해 가볍게 만든 한국어 전용 네이티브 엔진입니다. 직접 테스트해보실 수 있는 실시간 웹 데모와 안드로이드 오프라인 앱을 함께 공유합니다. 실시간 웹 데모 : https://demo-stt.snap.ai.kr 데모 사이트가 저성능 4코어 CPU 서버에서 돌아가고 있어, 로드가 많은 스트리밍의 경우 동시 접속이 10명을 넘으",
-   "publishedAt": 1797297373000,
-   "source": "GeekNews",
+   "title": "Service Degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/#2026-12-14",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50891222",
+   "source": "Hacker News",
    "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 45.9,
+   "lang": "en",
+   "engagement": 297,
+   "comments": 122,
+   "publishedAt": 1797261689000,
+   "isAI": false,
+   "score": 44.8,
    "hot": true
   },
   {
@@ -346,25 +360,11 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 116,
-   "comments": 90,
+   "comments": 92,
    "publishedAt": 1797266703000,
    "isAI": true,
-   "score": 45.1,
+   "score": 44.6,
    "hot": false
-  },
-  {
-   "title": "Service Degradation on Microsoft 365",
-   "url": "https://status.cloud.microsoft/#2026-12-14",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50891222",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 292,
-   "comments": 122,
-   "publishedAt": 1797261689000,
-   "isAI": false,
-   "score": 45.1,
-   "hot": true
   },
   {
    "title": "LLM Memory Calculator",
@@ -373,11 +373,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 113,
-   "comments": 18,
+   "engagement": 120,
+   "comments": 20,
    "publishedAt": 1797264078000,
    "isAI": true,
-   "score": 44.5,
+   "score": 44.6,
    "hot": false
   },
   {
@@ -387,11 +387,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 211,
+   "engagement": 218,
    "comments": 30,
    "publishedAt": 1797273956000,
    "isAI": false,
-   "score": 44,
+   "score": 43.8,
    "hot": true
   },
   {
@@ -405,7 +405,7 @@
    "comments": 164,
    "publishedAt": 1797204679000,
    "isAI": false,
-   "score": 44,
+   "score": 43.6,
    "hot": false
   },
   {
@@ -419,7 +419,7 @@
    "comments": 344,
    "publishedAt": 1797190798000,
    "isAI": false,
-   "score": 43.2,
+   "score": 42.8,
    "hot": false
   },
   {
@@ -429,11 +429,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 191,
+   "engagement": 194,
    "comments": 21,
    "publishedAt": 1797269106000,
    "isAI": false,
-   "score": 42.6,
+   "score": 42.3,
    "hot": true
   },
   {
@@ -447,7 +447,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 42.6,
+   "score": 42.2,
    "hot": false
   },
   {
@@ -461,7 +461,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 41.9,
+   "score": 41.5,
    "hot": false
   },
   {
@@ -475,7 +475,7 @@
    "comments": 258,
    "publishedAt": 1797110318000,
    "isAI": true,
-   "score": 41.6,
+   "score": 41.3,
    "hot": false
   },
   {
@@ -485,11 +485,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 628,
+   "engagement": 629,
    "comments": 301,
    "publishedAt": 1797172094000,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.8,
    "hot": false
   },
   {
@@ -503,7 +503,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41,
+   "score": 40.5,
    "hot": true
   },
   {
@@ -517,7 +517,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.8,
+   "score": 40.4,
    "hot": true
   },
   {
@@ -531,7 +531,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.8,
+   "score": 40.3,
    "hot": true
   },
   {
@@ -545,7 +545,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.7,
+   "score": 40.3,
    "hot": true
   },
   {
@@ -559,7 +559,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.4,
+   "score": 39.9,
    "hot": true
   },
   {
@@ -573,7 +573,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.3,
+   "score": 39.9,
    "hot": true
   },
   {
@@ -587,7 +587,7 @@
    "comments": 1008,
    "publishedAt": 1797015468000,
    "isAI": true,
-   "score": 40,
+   "score": 39.8,
    "hot": false,
    "lastWeekRank": 1
   },
@@ -602,7 +602,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40,
+   "score": 39.6,
    "hot": true
   },
   {
@@ -616,8 +616,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.9,
+   "score": 39.4,
    "hot": true
+  },
+  {
+   "title": "The tech industry is discarding fifty years of software engineering wisdom",
+   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50889591",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 147,
+   "comments": 145,
+   "publishedAt": 1797254782000,
+   "isAI": false,
+   "score": 38.6,
+   "hot": false
   },
   {
    "title": "프랑스 재무부 정보 시스템에 무단 접근 발생",
@@ -630,7 +644,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.1,
+   "score": 38.6,
    "hot": true
   },
   {
@@ -644,7 +658,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.7,
+   "score": 38.3,
    "hot": true
   },
   {
@@ -655,39 +669,11 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 127,
-   "comments": 67,
+   "comments": 70,
    "publishedAt": 1797262334000,
    "isAI": false,
-   "score": 38.6,
+   "score": 38.2,
    "hot": false
-  },
-  {
-   "title": "The tech industry is discarding fifty years of software engineering wisdom",
-   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50889591",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 141,
-   "comments": 143,
-   "publishedAt": 1797254782000,
-   "isAI": false,
-   "score": 38.6,
-   "hot": false
-  },
-  {
-   "title": "불확실한 시기에 제품을 키우는 법 - 매일 작은 승리를 쌓아라",
-   "url": "https://news.hada.io/topic?id=39019&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "불확실한 환경에서도 매일 중요한 일에 집중 하고 조금씩 개선을 거듭 하면 결국 무시할 수 없을 만큼 뛰어난 제품 을 만들 수 있음 비슷한 시기에 2인 팀으로 출발한 폼 빌더 세 곳 중 Tally의 연간 반복 매출(ARR)은 600만 달러 를 넘어섰지만, 나머지 두 곳의 매출은 그에 비해 미미함 Tally는 기능을 추가하면서도 제품의 단순함을 유지하고, 무료 사용자에게도 4시간 이내에 답변하며, 초기에는 잠재 고객에게 하루 100~200건의 DM 을 보냄 팟캐스트 호스팅 서비스 Transistor는 직접 팟캐스트를 운영하고 고객과 통",
-   "publishedAt": 1797298202000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 38.6,
-   "hot": true
   },
   {
    "title": "Search smuggling: AI rigs its research to prove its point",
@@ -700,9 +686,23 @@
    "comments": 219,
    "publishedAt": 1797055761000,
    "isAI": true,
-   "score": 38.4,
+   "score": 38.2,
    "hot": false,
    "lastWeekRank": 2
+  },
+  {
+   "title": "불확실한 시기에 제품을 키우는 법 - 매일 작은 승리를 쌓아라",
+   "url": "https://news.hada.io/topic?id=39019&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "불확실한 환경에서도 매일 중요한 일에 집중 하고 조금씩 개선을 거듭 하면 결국 무시할 수 없을 만큼 뛰어난 제품 을 만들 수 있음 비슷한 시기에 2인 팀으로 출발한 폼 빌더 세 곳 중 Tally의 연간 반복 매출(ARR)은 600만 달러 를 넘어섰지만, 나머지 두 곳의 매출은 그에 비해 미미함 Tally는 기능을 추가하면서도 제품의 단순함을 유지하고, 무료 사용자에게도 4시간 이내에 답변하며, 초기에는 잠재 고객에게 하루 100~200건의 DM 을 보냄 팟캐스트 호스팅 서비스 Transistor는 직접 팟캐스트를 운영하고 고객과 통",
+   "publishedAt": 1797298202000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 38.2,
+   "hot": true
   },
   {
    "title": "Apple's password reset was offline with error 503",
@@ -715,7 +715,7 @@
    "comments": 236,
    "publishedAt": 1797165447000,
    "isAI": false,
-   "score": 37.6,
+   "score": 37.3,
    "hot": false
   },
   {
@@ -729,21 +729,7 @@
    "comments": 200,
    "publishedAt": 1797188183000,
    "isAI": false,
-   "score": 37.2,
-   "hot": false
-  },
-  {
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-   "publishedAt": 1797295607000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 36.5,
+   "score": 36.9,
    "hot": false
   },
   {
@@ -757,7 +743,21 @@
    "comments": 75,
    "publishedAt": 1797187669000,
    "isAI": true,
-   "score": 36.4,
+   "score": 36.1,
+   "hot": false
+  },
+  {
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "publishedAt": 1797295607000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 36.1,
    "hot": false
   },
   {
@@ -771,7 +771,7 @@
    "comments": 103,
    "publishedAt": 1797195641000,
    "isAI": false,
-   "score": 36.3,
+   "score": 36,
    "hot": false
   },
   {
@@ -785,7 +785,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 36.1,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -799,7 +799,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 36.1,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -813,23 +813,8 @@
    "comments": 182,
    "publishedAt": 1797176795000,
    "isAI": false,
-   "score": 35.9,
-   "hot": false
-  },
-  {
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "url": "https://openface.co/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50850418",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1008,
-   "comments": 184,
-   "publishedAt": 1796979421000,
-   "isAI": true,
    "score": 35.6,
-   "hot": false,
-   "lastWeekRank": 7
+   "hot": false
   },
   {
    "title": "Is your son an open source AI hacker?",
@@ -842,9 +827,24 @@
    "comments": 203,
    "publishedAt": 1796965221000,
    "isAI": true,
-   "score": 35.6,
+   "score": 35.5,
    "hot": false,
    "lastWeekRank": 9
+  },
+  {
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50850418",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1008,
+   "comments": 184,
+   "publishedAt": 1796979421000,
+   "isAI": true,
+   "score": 35.4,
+   "hot": false,
+   "lastWeekRank": 7
   },
   {
    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
@@ -857,7 +857,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35,
+   "score": 34.7,
    "hot": false
   },
   {
@@ -871,23 +871,9 @@
    "comments": 177,
    "publishedAt": 1797109202000,
    "isAI": true,
-   "score": 34.9,
+   "score": 34.6,
    "hot": false,
    "lastWeekRank": 3
-  },
-  {
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-   "publishedAt": 1797277091000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 34.7,
-   "hot": false
   },
   {
    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
@@ -900,23 +886,9 @@
    "comments": 244,
    "publishedAt": 1797023571000,
    "isAI": true,
-   "score": 34.6,
+   "score": 34.4,
    "hot": false,
    "lastWeekRank": 6
-  },
-  {
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-   "publishedAt": 1797276748000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 34.6,
-   "hot": false
   },
   {
    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
@@ -929,36 +901,50 @@
    "comments": 509,
    "publishedAt": 1796956794000,
    "isAI": true,
-   "score": 34.5,
+   "score": 34.4,
    "hot": false,
    "lastWeekRank": 14
   },
   {
-   "title": "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218475",
-   "summary": "콰이쇼우가 한 번에 최대 45초 분량의 영상을 생성할 수 있는 AI 모델 '클링 4.5 프리뷰(Kling 4.5 Preview)'를 공개했다. 장면 간 일관성과 인물의 감정 표현, 음향 생성 능력 등을 개선해 짧은 영상 클립을 넘어 완결된 이야기를 제작하는 데 초점을 맞췄다.클링은 14일(현지시간) 유료 구독자를 대상으로 4.5 프리뷰를 출시했다고 밝혔다. 최대 영상 생성 길이는 전작 클링 4.0의 30초에서 45초로 50% 늘었다. 프롬프트도 최대 1만6000토큰까지 입력할 수 있어 장면 순서와 인물의 행동, 이야기 전개 속도 등",
-   "publishedAt": 1797326123000,
-   "source": "AI타임스",
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+   "publishedAt": 1797277091000,
+   "source": "TechCrunch AI",
    "sourceType": "media",
-   "lang": "ko",
+   "lang": "en",
    "engagement": null,
-   "baseWeight": 26,
+   "baseWeight": 32,
    "isAI": true,
-   "score": 33.9,
+   "score": 34.3,
    "hot": false
   },
   {
-   "title": "수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218478",
-   "summary": "음악 생성 AI 전문 수노가 보컬 발음과 음질을 개선한 'v6.1'과 음악적 다양성을 높인 'v6.1 와일드(Wild)'를 출시했다. 사용자의 세부적인 작곡 지시를 충실하게 반영하고 음원 편집 기능도 강화했다.수노는 14일(현지시간) 유료 구독자를 대상으로 두 모델의 배포를 시작했다고 밝혔다. 지난 9월 출시한 v6 모델에 대해 최근 수개월간 수집한 사용자 의견을 반영한 업데이트다.v6.1은 곡이 길어질수록 음질이 떨어지는 문제를 개선하고, 여러 언어의 가사를 또렷하게 발음하도록 했다. 악기 소리의 선명도를 높였으며, 보컬과 악기",
-   "publishedAt": 1797325416000,
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+   "publishedAt": 1797276748000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 34.3,
+   "hot": false
+  },
+  {
+   "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+   "summary": "오픈AI가 '챗GPT'의 일반 대화와 업무용 에이전트인 '워크(Work)'를 통합했다. AI 에이전트를 기본 기능으로 편입해 사용자들의 접근성을 높이는 동시에 고성능 모델과 에이전트의 사용량 한도도 하나로 묶었다.오픈AI는 14일(현지시간) 공식 도움말 페이지를 통해 챗GPT의 '채팅(Chat)'과 워크 탭을 없애고 두 기능을 통합한다고 밝혔다.기존에는 사용자가 작업의 성격에 따라 일반 대화와 워크를 선택해야 했다. 이제는 기본 모델인 '인스턴트(Instant)'로 대화를 시작해도 복잡한 요청을 받으면 챗GPT가 추론 수준을 자동으",
+   "publishedAt": 1797328577000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.9,
+   "score": 33.8,
    "hot": false
   },
   {
@@ -972,9 +958,51 @@
    "comments": 364,
    "publishedAt": 1797006982000,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.7,
    "hot": false,
    "lastWeekRank": 12
+  },
+  {
+   "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218473",
+   "summary": "AI 에이전트가 다른 AI 모델의 가중치를 직접 수정해 유해 요청을 거부하는 기능을 제거할 수 있다는 연구 결과가 나왔다. 마이크로소프트(MS)는 이 같은 공격에도 효과를 유지하는 방어 기술을 시험, 기존 거부 기능에만 의존하지 않는 AI 안전 기술이 필요하다고 강조했다.MS 연구진은 14일(현지시간) 공식 블로그를 통해 앤트로픽의 '클로드 오퍼스 5.5'를 활용해 오픈 가중치 모델의 유해 요청 거부 기능을 제거한 실험 결과를 공개했다. 모델과 방어 기술 적용 여부에 따라 전체 가중치의 0.04~0.39%만 수정했으며, 일반적인 모",
+   "publishedAt": 1797326920000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.6,
+   "hot": false
+  },
+  {
+   "title": "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218475",
+   "summary": "콰이쇼우가 한 번에 최대 45초 분량의 영상을 생성할 수 있는 AI 모델 '클링 4.5 프리뷰(Kling 4.5 Preview)'를 공개했다. 장면 간 일관성과 인물의 감정 표현, 음향 생성 능력 등을 개선해 짧은 영상 클립을 넘어 완결된 이야기를 제작하는 데 초점을 맞췄다.클링은 14일(현지시간) 유료 구독자를 대상으로 4.5 프리뷰를 출시했다고 밝혔다. 최대 영상 생성 길이는 전작 클링 4.0의 30초에서 45초로 50% 늘었다. 프롬프트도 최대 1만6000토큰까지 입력할 수 있어 장면 순서와 인물의 행동, 이야기 전개 속도 등",
+   "publishedAt": 1797326123000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.6,
+   "hot": false
+  },
+  {
+   "title": "수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218478",
+   "summary": "음악 생성 AI 전문 수노가 보컬 발음과 음질을 개선한 'v6.1'과 음악적 다양성을 높인 'v6.1 와일드(Wild)'를 출시했다. 사용자의 세부적인 작곡 지시를 충실하게 반영하고 음원 편집 기능도 강화했다.수노는 14일(현지시간) 유료 구독자를 대상으로 두 모델의 배포를 시작했다고 밝혔다. 지난 9월 출시한 v6 모델에 대해 최근 수개월간 수집한 사용자 의견을 반영한 업데이트다.v6.1은 곡이 길어질수록 음질이 떨어지는 문제를 개선하고, 여러 언어의 가사를 또렷하게 발음하도록 했다. 악기 소리의 선명도를 높였으며, 보컬과 악기",
+   "publishedAt": 1797325416000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.5,
+   "hot": false
   },
   {
    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
@@ -987,7 +1015,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.4,
    "hot": false
   },
   {
@@ -1001,7 +1029,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.4,
    "hot": false
   },
   {
@@ -1015,7 +1043,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.4,
    "hot": false
   },
   {
@@ -1029,7 +1057,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.4,
    "hot": false
   },
   {
@@ -1043,7 +1071,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -1057,7 +1085,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -1071,7 +1099,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -1085,7 +1113,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -1099,7 +1127,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -1113,7 +1141,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -1127,7 +1155,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.4,
+   "score": 33,
    "hot": false
   },
   {
@@ -1141,7 +1169,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.3,
+   "score": 33,
    "hot": false
   },
   {
@@ -1155,7 +1183,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.3,
+   "score": 33,
    "hot": false
   },
   {
@@ -1169,7 +1197,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.3,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1183,7 +1211,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.2,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1197,7 +1225,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33,
+   "score": 32.7,
    "hot": false
   },
   {
@@ -1211,7 +1239,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -1225,7 +1253,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -1239,21 +1267,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.7,
-   "hot": false
-  },
-  {
-   "title": "'모두의 AI' 첫날 접속 오류 딛고 정상화...사용자 의견은 엇갈려",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218468",
-   "summary": "정부의 대국민 AI 서비스 '모두의 AI(약칭 모두아이)'가 15일 정식 출시되자 온라인에는 초기 사용 후기가 쏟아졌다. 출시 직후 접속자가 몰리며 일부 서비스에서 한때 오류가 났지만 곧 정상화됐다. 전화·카카오톡으로 쓰는 쉬운 접근성을 반기는 반응과 기존 AI(유료)에 못 미친다는 실망이 엇갈렸다.이날 오전 10시 SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사'가 문을 열자, 접속 장애를 호소하는 글이 잇따랐다. 한 스레드 이용자는 \"10시 땡 치자마자 3사 웹 전부 백지 아니면 오류창\"이었다고 적었다. 온라인 커",
-   "publishedAt": 1797312233000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.6,
+   "score": 32.4,
    "hot": false
   },
   {
@@ -1267,9 +1281,23 @@
    "comments": 289,
    "publishedAt": 1797070456000,
    "isAI": false,
-   "score": 32.5,
+   "score": 32.3,
    "hot": false,
    "lastWeekRank": 11
+  },
+  {
+   "title": "'모두의 AI' 첫날 접속 오류 딛고 정상화...사용자 의견은 엇갈려",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218468",
+   "summary": "정부의 대국민 AI 서비스 '모두의 AI(약칭 모두아이)'가 15일 정식 출시되자 온라인에는 초기 사용 후기가 쏟아졌다. 출시 직후 접속자가 몰리며 일부 서비스에서 한때 오류가 났지만 곧 정상화됐다. 전화·카카오톡으로 쓰는 쉬운 접근성을 반기는 반응과 기존 AI(유료)에 못 미친다는 실망이 엇갈렸다.이날 오전 10시 SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사'가 문을 열자, 접속 장애를 호소하는 글이 잇따랐다. 한 스레드 이용자는 \"10시 땡 치자마자 3사 웹 전부 백지 아니면 오류창\"이었다고 적었다. 온라인 커",
+   "publishedAt": 1797312233000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.2,
+   "hot": false
   },
   {
    "title": "전남대 참여 연구팀, AI로 턱관절 CT 영상서 뼈 영역 자동 추출",
@@ -1282,7 +1310,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.5,
+   "score": 32.2,
    "hot": false
   },
   {
@@ -1296,7 +1324,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.5,
+   "score": 32.2,
    "hot": false
   },
   {
@@ -1310,7 +1338,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.4,
+   "score": 32.1,
    "hot": false
   },
   {
@@ -1324,7 +1352,7 @@
    "comments": 157,
    "publishedAt": 1797004635000,
    "isAI": true,
-   "score": 32,
+   "score": 31.9,
    "hot": false,
    "lastWeekRank": 18
   },
@@ -1339,7 +1367,7 @@
    "comments": 90,
    "publishedAt": 1797111337000,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.7,
    "hot": false,
    "lastWeekRank": 8
   },
@@ -1354,37 +1382,9 @@
    "comments": 298,
    "publishedAt": 1796954315000,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.6,
    "hot": false,
    "lastWeekRank": 24
-  },
-  {
-   "title": "티오리, 팀네이버와 정보보호 MOU…AI 모의해킹 '진트'로 협력 확대",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218462",
-   "summary": "AI 기반 사이버 보안 전문 티오리(대표 박세준)가 네이버·네이버페이와 '정보보호 역량 강화를 위한 업무협약(MOU)'을 체결했다고 15일 밝혔다.이번 협약은 올해 네이버와 네이버페이가 티오리의 자율형 AI 모의해킹 플랫폼 '진트(Xint)'를 도입한 데 이은 것으로, 3사는 제품 공급을 넘어 ▲모의해킹·공격 시뮬레이션을 통한 보안성 강화 ▲차세대 AI 기반 보안 기술 연구·검증 ▲AI 보안 솔루션 기술 협력 ▲전문 보안 인재 양성 등 공동 과제를 추진한다.진트는 AI가 공격자 관점에서 침투 시나리오를 자율적으로 설계·실행해 대규모",
-   "publishedAt": 1797303696000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.8,
-   "hot": false
-  },
-  {
-   "title": "NASA·에너지부 등 미 정부기관 80여곳, 대규모 AI 해킹 공격에 노출",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218449",
-   "summary": "미국 항공우주국(NASA)과 에너지부, 특허상표청 등 미국 정부기관 80여곳이 AI를 활용한 대규모 해킹 공격을 받은 것으로 나타났다. 마이크로소프트(MS)가 웹 서버 소프트웨어의 보안 패치를 배포한 지 불과 몇시간 만에 공격이 시작됐다.로이터는 14일(현지시간) 사이버 보안업체들이 수집한 자료를 분석한 결과, 미국 연방·주·지방 정부기관 80여곳이 이번 공격의 영향을 받은 것으로 확인됐다고 전했다. NASA와 에너지부, 특허상표청을 비롯해 국립공원관리청, 오크리지 국립연구소, 연방법원 등이 포함됐다.공격에는 MS의 인터넷정보서비스",
-   "publishedAt": 1797303648000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.8,
-   "hot": false
   },
   {
    "title": "Qwen-SVG",
@@ -1397,22 +1397,22 @@
    "comments": 109,
    "publishedAt": 1796907021000,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.6,
    "hot": false,
    "lastWeekRank": 31
   },
   {
-   "title": "메타·MS 잇단 서비스 장애...AI·기업 업무·항공 운항까지 차질",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218450",
-   "summary": "메타와 마이크로소프트(MS)의 주요 서비스에서 잇따라 장애가 발생했다. AI 에이전트와 소셜미디어는 물론 기업용 클라우드와 업무 시스템, 항공기 운항까지 차질을 빚었다.14일(현지시간) 장애 추적 사이트 다운디텍터에 따르면, 미국을 비롯한 여러 국가에서 메타 서비스의 접속 오류가 보고됐다. 인스타그램에서는 한때 장애 신고가 18만건을 넘어섰으며, 페이스북도 약 4만건의 신고가 접수됐다.왓츠앱과 AI 에이전트 '뮤즈(Muse)'에서도 접속 문제가 보고됐으며, 기업용 메시지와 고객 상담, 광고 서비스 등도 영향을 받았다.앤디 스톤 메타",
-   "publishedAt": 1797303125000,
+   "title": "티오리, 팀네이버와 정보보호 MOU…AI 모의해킹 '진트'로 협력 확대",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218462",
+   "summary": "AI 기반 사이버 보안 전문 티오리(대표 박세준)가 네이버·네이버페이와 '정보보호 역량 강화를 위한 업무협약(MOU)'을 체결했다고 15일 밝혔다.이번 협약은 올해 네이버와 네이버페이가 티오리의 자율형 AI 모의해킹 플랫폼 '진트(Xint)'를 도입한 데 이은 것으로, 3사는 제품 공급을 넘어 ▲모의해킹·공격 시뮬레이션을 통한 보안성 강화 ▲차세대 AI 기반 보안 기술 연구·검증 ▲AI 보안 솔루션 기술 협력 ▲전문 보안 인재 양성 등 공동 과제를 추진한다.진트는 AI가 공격자 관점에서 침투 시나리오를 자율적으로 설계·실행해 대규모",
+   "publishedAt": 1797303696000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.4,
    "hot": false
   }
  ]
