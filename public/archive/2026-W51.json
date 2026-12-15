@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797346124692,
+ "updatedAt": 1797349780939,
  "week": "2026-W51",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 2266,
-   "comments": 962,
+   "engagement": 2278,
+   "comments": 966,
    "publishedAt": 1797252017000,
    "isAI": true,
-   "score": 63,
+   "score": 62.5,
    "hot": false
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 763,
-   "comments": 352,
+   "engagement": 786,
+   "comments": 367,
    "publishedAt": 1797295310000,
    "isAI": true,
-   "score": 61.7,
+   "score": 61.3,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 585,
-   "comments": 288,
+   "engagement": 596,
+   "comments": 294,
    "publishedAt": 1797268351000,
    "isAI": true,
-   "score": 55.4,
+   "score": 55,
    "hot": true
   },
   {
@@ -51,12 +51,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 647,
-   "comments": 723,
+   "engagement": 652,
+   "comments": 727,
    "publishedAt": 1797259812000,
    "isAI": true,
-   "score": 54.9,
-   "hot": true
+   "score": 54.4,
+   "hot": false
   },
   {
    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
@@ -65,12 +65,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1734,
-   "comments": 272,
+   "engagement": 1737,
+   "comments": 274,
    "publishedAt": 1797249151000,
    "isAI": false,
-   "score": 54.5,
+   "score": 54,
    "hot": false
+  },
+  {
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "publishedAt": 1797346800000,
+   "source": "Google AI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 45,
+   "isAI": true,
+   "score": 52.5,
+   "hot": true
   },
   {
    "title": "AI use is accelerating. So is the gap between companies.",
@@ -83,7 +97,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 52.9,
+   "score": 52.3,
    "hot": true
   },
   {
@@ -97,7 +111,7 @@
    "engagement": null,
    "baseWeight": 45,
    "isAI": true,
-   "score": 52.5,
+   "score": 52,
    "hot": true
   },
   {
@@ -107,11 +121,53 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 257,
-   "comments": 377,
+   "engagement": 274,
+   "comments": 428,
    "publishedAt": 1797272733000,
    "isAI": true,
    "score": 49.6,
+   "hot": true
+  },
+  {
+   "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
+   "url": "https://news.hada.io/topic?id=39054&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "15개 Lean 프로젝트를 독립적으로 검증한 결과, Lean 커널이 abc 부등식과 확장 리만 가설 등을 포함해 사전에 공개한 41개 명제 모두 의 증명을 승인함 검증 대상은 Mathlib을 제외하고 100,327개 모듈, 14,577,554줄 의 Lean 코드로 구성됨 각 프로젝트를 샌드박스에서 빌드해 정리를 공개 명제와 대조했으며, 모든 증명이 Lean의 표준 공리 3개 에만 의존함을 확인함 여러 독립 증명 검사기로 재검증한 결과, 일부 검사기가 연산 횟수나 재귀 깊이 등의 한도에 도달했지만 증명을 거부한 사례는 없음 이번 검증",
+   "publishedAt": 1797346033000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.4,
+   "hot": true
+  },
+  {
+   "title": "루프 엔지니어링의 원칙",
+   "url": "https://news.hada.io/topic?id=39053&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "루프 엔지니어링 은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용할 수 있는 회귀 범위를 먼저 정해야 함 각 루프에 하나의 측정 가능한 목적 을 부여하고 산출물마다 담당 루프를 하나로 정하며, 리뷰 대기열이 한도에 도달하면 새 PR 생성을 멈춰야 함 배포 후 실제 사용량과 버그를 확인해 피드백 루프 를 완성해야 하며, 피드백이 늦어질수록 회귀 위에 변경이 쌓여 되돌릴 작업이 늘어남 에이전트의 지침과 도구 등 하네스 (harness)를 제품 코드와 같은 저장소에 두면 …",
+   "publishedAt": 1797345854000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.4,
+   "hot": true
+  },
+  {
+   "title": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
+   "url": "https://news.hada.io/topic?id=39052&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "안녕하세요. 개인 노트북 한 대로 200GB가 넘는 초대형 MoE 모델을 로컬 코딩 에이전트로 실사용하려고 직접 만든 독립 추론 엔진 QALT (MIT)를 공개합니다. GitHub: https://github.com/kea9997/QALT (영문 메인 / 한글 README_KO.md 제공) 테스트 환경 (단일 노트북) ROG Zephyrus G16 (Windows x64) RTX 5090 Laptop 24 GB VRAM ( sm_120 ) · 64 GB DDR5 · Core Ultra 9 285H · Dual NVMe SSD Dee",
+   "publishedAt": 1797341434000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 48.8,
    "hot": true
   },
   {
@@ -125,7 +181,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.8,
+   "score": 48.3,
    "hot": true
   },
   {
@@ -136,10 +192,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 579,
-   "comments": 804,
+   "comments": 808,
    "publishedAt": 1797212248000,
    "isAI": true,
-   "score": 48.1,
+   "score": 47.7,
    "hot": false
   },
   {
@@ -153,7 +209,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.4,
    "hot": false
   },
   {
@@ -167,8 +223,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.8,
+   "score": 47.3,
    "hot": true
+  },
+  {
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50899093",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 137,
+   "comments": 124,
+   "publishedAt": 1797293128000,
+   "isAI": true,
+   "score": 46.8,
+   "hot": false
   },
   {
    "title": "AI 에이전트에게 '망상적(Delusional)' 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
@@ -181,22 +251,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.1,
+   "score": 46.6,
    "hot": true
-  },
-  {
-   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50899093",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 131,
-   "comments": 118,
-   "publishedAt": 1797293128000,
-   "isAI": true,
-   "score": 46.9,
-   "hot": false
   },
   {
    "title": "Is insurance the answer?",
@@ -209,7 +265,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 46.9,
+   "score": 46.5,
    "hot": false
   },
   {
@@ -219,12 +275,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 370,
-   "comments": 156,
+   "engagement": 384,
+   "comments": 170,
    "publishedAt": 1797275690000,
    "isAI": false,
-   "score": 46.3,
+   "score": 46.1,
    "hot": true
+  },
+  {
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50899739",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 107,
+   "comments": 52,
+   "publishedAt": 1797297842000,
+   "isAI": true,
+   "score": 45.4,
+   "hot": false
   },
   {
    "title": "기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다",
@@ -237,22 +307,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.9,
+   "score": 45.4,
    "hot": true
-  },
-  {
-   "title": "Brazil's Nubank will provide an MCP server for AI agents",
-   "url": "https://nu-mcp.nubank.com.br/?lang=en",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50899739",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 103,
-   "comments": 51,
-   "publishedAt": 1797297842000,
-   "isAI": true,
-   "score": 45.6,
-   "hot": false
   },
   {
    "title": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 가능",
@@ -265,7 +321,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.6,
+   "score": 45.1,
    "hot": true
   },
   {
@@ -276,10 +332,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 532,
-   "comments": 224,
+   "comments": 226,
    "publishedAt": 1797244824000,
    "isAI": false,
-   "score": 45.4,
+   "score": 45,
    "hot": false
   },
   {
@@ -293,7 +349,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.4,
+   "score": 45,
    "hot": true
   },
   {
@@ -307,7 +363,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.4,
+   "score": 44.9,
    "hot": true
   },
   {
@@ -317,11 +373,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 182,
-   "comments": 73,
+   "engagement": 184,
+   "comments": 74,
    "publishedAt": 1797256758000,
    "isAI": true,
-   "score": 45.1,
+   "score": 44.7,
    "hot": false
   },
   {
@@ -335,7 +391,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 44.4,
+   "score": 44,
    "hot": false
   },
   {
@@ -349,21 +405,7 @@
    "comments": 294,
    "publishedAt": 1797188766000,
    "isAI": true,
-   "score": 44.1,
-   "hot": false
-  },
-  {
-   "title": "GPT-6.3 Astra의 놀라운 영상 제작과 3D 모델링 능력 - 30초 영상을 위해 C++ 엔진까지 작성",
-   "url": "https://news.hada.io/topic?id=39024&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "OpenAI의 GPT-6.3 Astra 가 정적 이미지 6장을 생성한 뒤, 30초짜리 영상 한 편을 위한 C++ 애니메이션 엔진 을 직접 작성함 고양이의 눈물은 유체 시뮬레이션으로 구현하고, 펠리컨 이미지에서 다리 부분을 추출해 변형하는 방식으로 자전거 페달을 밟는 동작을 만듦 Python 으로 음성 합성과 배경음악 작곡을 처리하고, Node.js 로 자막까지 렌더링해 영상을 완성, 제작 원리를 묻자 각 장면이 만들어지는 과정을 설명하는 영상 까지 제작함 기존 RTS 게임에 새로운 아케이드 모드와 그래픽 효과를 추가했으며, 여러 게",
-   "publishedAt": 1797302257000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 44,
+   "score": 43.7,
    "hot": false
   },
   {
@@ -373,25 +415,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 139,
-   "comments": 25,
+   "engagement": 142,
+   "comments": 27,
    "publishedAt": 1797264078000,
    "isAI": true,
-   "score": 43.9,
-   "hot": false
-  },
-  {
-   "title": "Show GN: 설치 없이 브라우저에서 바로 해보는 단일 HTML5 미니게임 12개 (Orbital Slingshot 포함)",
-   "url": "https://news.hada.io/topic?id=39022&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "별도 빌드나 엔진 설치 없이 단일 HTML5 파일 하나로 돌아가는 브라우저 미니게임 12개를 오픈소스로 정리했습니다. 그중 직접 조작감을 확인하기 좋은 대표 프로젝트는 중력장 퍼즐 Orbital Slingshot 입니다. 저장소: https://github.com/BeatAPI/awesome-ai-games Orbital Slingshot 소스 (103줄 단일 파일): https://github.com/BeatAPI/awesome-ai-games/blob/main/games/orbital-slingshot/index.html 어떻게",
-   "publishedAt": 1797300385000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 43.8,
+   "score": 43.6,
    "hot": false
   },
   {
@@ -401,12 +429,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 314,
-   "comments": 125,
+   "engagement": 317,
+   "comments": 128,
    "publishedAt": 1797261689000,
    "isAI": false,
-   "score": 43.4,
-   "hot": true
+   "score": 43.1,
+   "hot": false
   },
   {
    "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
@@ -419,7 +447,7 @@
    "comments": 101,
    "publishedAt": 1797266703000,
    "isAI": true,
-   "score": 43.1,
+   "score": 42.7,
    "hot": false
   },
   {
@@ -429,11 +457,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 239,
+   "engagement": 244,
    "comments": 31,
    "publishedAt": 1797273956000,
    "isAI": false,
-   "score": 42.7,
+   "score": 42.4,
    "hot": true
   },
   {
@@ -443,11 +471,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 606,
-   "comments": 166,
+   "engagement": 611,
+   "comments": 167,
    "publishedAt": 1797204679000,
    "isAI": false,
-   "score": 42.1,
+   "score": 41.8,
    "hot": false
   },
   {
@@ -457,11 +485,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 658,
-   "comments": 344,
+   "engagement": 659,
+   "comments": 345,
    "publishedAt": 1797190798000,
    "isAI": false,
-   "score": 41.3,
+   "score": 41,
    "hot": false
   },
   {
@@ -471,25 +499,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 211,
-   "comments": 25,
+   "engagement": 214,
+   "comments": 26,
    "publishedAt": 1797269106000,
    "isAI": false,
-   "score": 41.2,
-   "hot": true
-  },
-  {
-   "title": "아끼는 것부터 버려라: 기존 네트워크 경계는 없애야 한다",
-   "url": "https://news.hada.io/topic?id=39050&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "취약점 발견과 공격이 자동화되면서 기업은 기존 네트워크 경계에 의존하는 대신 외부에 노출된 서비스와 VPN 포털 을 최소화해야 함 고객용 공개 서비스는 사내망과 완전히 분리된 인프라 에 구축해 네트워크 프로토콜만으로는 내부 핵심 자산에 도달할 수 없도록 해야 함 VPN이 필요하다면 복잡한 접속 포털 대신 WireGuard 기반 VPN 을 사용해 대부분의 연결을 피어 간에 직접 맺을 수 있음 VLAN이나 서브넷을 보안 경계로 삼지 않고, 검증된 사용자 신원 에 따라 각 자산과 서비스의 네트워크 접근 권한을 결정하는 방식이 더 관리하기",
-   "publishedAt": 1797334397000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 40.6,
+   "score": 40.9,
    "hot": true
   },
   {
@@ -503,8 +517,22 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 40.5,
+   "score": 40.1,
    "hot": false
+  },
+  {
+   "title": "아끼는 것부터 버려라: 기존 네트워크 경계는 없애야 한다",
+   "url": "https://news.hada.io/topic?id=39050&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "취약점 발견과 공격이 자동화되면서 기업은 기존 네트워크 경계에 의존하는 대신 외부에 노출된 서비스와 VPN 포털 을 최소화해야 함 고객용 공개 서비스는 사내망과 완전히 분리된 인프라 에 구축해 네트워크 프로토콜만으로는 내부 핵심 자산에 도달할 수 없도록 해야 함 VPN이 필요하다면 복잡한 접속 포털 대신 WireGuard 기반 VPN 을 사용해 대부분의 연결을 피어 간에 직접 맺을 수 있음 VLAN이나 서브넷을 보안 경계로 삼지 않고, 검증된 사용자 신원 에 따라 각 자산과 서비스의 네트워크 접근 권한을 결정하는 방식이 더 관리하기",
+   "publishedAt": 1797334397000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 40.1,
+   "hot": true
   },
   {
    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
@@ -514,10 +542,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 701,
-   "comments": 260,
+   "comments": 262,
    "publishedAt": 1797110318000,
    "isAI": true,
-   "score": 40.1,
+   "score": 39.9,
    "hot": false
   },
   {
@@ -531,7 +559,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 40,
+   "score": 39.7,
+   "hot": false
+  },
+  {
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+   "publishedAt": 1797347474000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 39.7,
    "hot": false
   },
   {
@@ -545,8 +587,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40,
+   "score": 39.5,
    "hot": true
+  },
+  {
+   "title": "First steps on a new server",
+   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50876802",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 633,
+   "comments": 302,
+   "publishedAt": 1797172094000,
+   "isAI": false,
+   "score": 39.2,
+   "hot": false
   },
   {
    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -559,22 +615,23 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 39.7,
+   "score": 39.2,
    "hot": false
   },
   {
-   "title": "First steps on a new server",
-   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50876802",
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50857431",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 632,
-   "comments": 302,
-   "publishedAt": 1797172094000,
-   "isAI": false,
-   "score": 39.5,
-   "hot": false
+   "engagement": 1776,
+   "comments": 1008,
+   "publishedAt": 1797015468000,
+   "isAI": true,
+   "score": 38.8,
+   "hot": false,
+   "lastWeekRank": 1
   },
   {
    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -587,23 +644,8 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 39.1,
+   "score": 38.7,
    "hot": false
-  },
-  {
-   "title": "GPT-6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50857431",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1775,
-   "comments": 1008,
-   "publishedAt": 1797015468000,
-   "isAI": true,
-   "score": 39,
-   "hot": false,
-   "lastWeekRank": 1
   },
   {
    "title": "Claude now lets you create widgets on iOS and Android",
@@ -616,7 +658,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 39,
+   "score": 38.6,
    "hot": false
   },
   {
@@ -630,7 +672,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 38.8,
+   "score": 38.4,
    "hot": false
   },
   {
@@ -644,7 +686,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.7,
+   "score": 38.3,
    "hot": true
   },
   {
@@ -658,13 +700,13 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.6,
+   "score": 38.2,
    "hot": true
   },
   {
-   "title": "Microsoft, “Windows는 WinUI로 구동된다”며 Apple 앱 선보여",
+   "title": "Apple 앱으로 WinUI를 홍보한 Microsoft, 정작 Outlook과 Teams는 웹 기반",
    "url": "https://news.hada.io/topic?id=39039&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Microsoft가 WinUI 기반 네이티브 앱 의 속도와 디자인을 홍보하는 영상에서 Apple Music, Apple TV, iCloud를 전면에 내세웠지만, 자사 주요 앱은 여전히 웹 기반임 Windows 11의 Outlook, Teams, Weather 는 WebView2로 웹 인터페이스를 구동하며, OneDrive와 Clipchamp도 웹 기술에 의존함 테스트에서 새 Outlook의 유휴 상태 RAM 사용량은 490~636MB 로 기존 Outlook의 117~148MB보다 많았으며, Weather는 1.2GB 넘게 사용함 C",
+   "summary": "Microsoft가 Windows 네이티브 UI 프레임워크 WinUI 의 속도와 디자인을 홍보하는 영상에서 경쟁사인 Apple의 Apple Music, Apple TV, iCloud를 전면에 내세움 정작 자사의 Windows 11용 Outlook, Teams, Weather는 WebView2 기반 이며, OneDrive와 Clipchamp도 웹 기술에 의존함 Windows Latest의 테스트에서 새 Outlook의 유휴 상태 메모리 사용량은 기존 버전의 약 4배였으며, 날씨 앱 하나가 1.2GB 넘는 RAM 을 사용함 Copilo",
    "publishedAt": 1797316914000,
    "source": "GeekNews",
    "sourceType": "community",
@@ -672,7 +714,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.5,
+   "score": 38.1,
    "hot": true
   },
   {
@@ -686,8 +728,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.5,
+   "score": 38.1,
    "hot": true
+  },
+  {
+   "title": "How AI is impacting Math 55 at Harvard",
+   "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50886353",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 102,
+   "comments": 117,
+   "publishedAt": 1797231148000,
+   "isAI": true,
+   "score": 37.9,
+   "hot": false
   },
   {
    "title": "Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크",
@@ -700,8 +756,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.2,
+   "score": 37.8,
    "hot": true
+  },
+  {
+   "title": "The tech industry is discarding fifty years of software engineering wisdom",
+   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50889591",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 168,
+   "comments": 159,
+   "publishedAt": 1797254782000,
+   "isAI": false,
+   "score": 37.7,
+   "hot": false
   },
   {
    "title": "개미 군체 시뮬레이션",
@@ -714,7 +784,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.1,
+   "score": 37.7,
    "hot": true
   },
   {
@@ -728,22 +798,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.9,
+   "score": 37.5,
    "hot": true
-  },
-  {
-   "title": "The tech industry is discarding fifty years of software engineering wisdom",
-   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50889591",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 163,
-   "comments": 156,
-   "publishedAt": 1797254782000,
-   "isAI": false,
-   "score": 37.8,
-   "hot": false
   },
   {
    "title": "미국 NIH 원장 “하바나 증후군 연구 조작됐고 비윤리적으로 진행돼”",
@@ -756,7 +812,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.7,
+   "score": 37.3,
    "hot": true
   },
   {
@@ -766,27 +822,13 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 785,
+   "engagement": 786,
    "comments": 219,
    "publishedAt": 1797055761000,
    "isAI": true,
-   "score": 37.2,
+   "score": 37,
    "hot": false,
    "lastWeekRank": 2
-  },
-  {
-   "title": "프랑스 재무부 정보 시스템에 무단 접근 발생",
-   "url": "https://news.hada.io/topic?id=39023&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "2026년 12월 9일에서 10일로 넘어가는 밤, 프랑스 재무부 산하 국고총국의 정보 시스템 에 무단 접근이 발생함 공격자는 Microsoft 애플리케이션 과 관련된 최근의 치명적인 보안 취약점 을 악용함 국고총국은 방어 조치를 취하고 조사 기간 동안 예방 차원에서 일부 서비스를 오프라인으로 전환 함 IT 담당팀은 사고를 정밀 분석하고 모든 IT 서비스를 최대한 신속히 복구 하는 데 총력을 기울이고 있음 재무부와 범정부 차원의 정보 시스템 보안 담당 조직 이 긴밀히 협력해 대응하고 있음 사이버 공격 경위 프랑스 재무부 국고총국(Di",
-   "publishedAt": 1797302077000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37,
-   "hot": false
   },
   {
    "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
@@ -796,10 +838,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 130,
-   "comments": 76,
+   "comments": 77,
    "publishedAt": 1797262334000,
    "isAI": false,
-   "score": 36.8,
+   "score": 36.5,
    "hot": false
   },
   {
@@ -813,7 +855,7 @@
    "comments": 238,
    "publishedAt": 1797165447000,
    "isAI": false,
-   "score": 36.1,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -827,7 +869,7 @@
    "comments": 200,
    "publishedAt": 1797188183000,
    "isAI": false,
-   "score": 35.6,
+   "score": 35.4,
    "hot": false
   },
   {
@@ -841,8 +883,23 @@
    "comments": 75,
    "publishedAt": 1797187669000,
    "isAI": true,
-   "score": 35,
+   "score": 34.7,
    "hot": false
+  },
+  {
+   "title": "Is your son an open source AI hacker?",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50848787",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1164,
+   "comments": 203,
+   "publishedAt": 1796965221000,
+   "isAI": true,
+   "score": 34.7,
+   "hot": false,
+   "lastWeekRank": 9
   },
   {
    "title": "OpenFace – A permanent archive for open-source AI models",
@@ -855,24 +912,9 @@
    "comments": 185,
    "publishedAt": 1796979421000,
    "isAI": true,
-   "score": 34.8,
+   "score": 34.6,
    "hot": false,
    "lastWeekRank": 7
-  },
-  {
-   "title": "Is your son an open source AI hacker?",
-   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50848787",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1163,
-   "comments": 203,
-   "publishedAt": 1796965221000,
-   "isAI": true,
-   "score": 34.8,
-   "hot": false,
-   "lastWeekRank": 9
   },
   {
    "title": "Native macOS on OnePlus Pad 2 Pro",
@@ -881,25 +923,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 219,
-   "comments": 105,
+   "engagement": 220,
+   "comments": 106,
    "publishedAt": 1797195641000,
    "isAI": false,
-   "score": 34.7,
-   "hot": false
-  },
-  {
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-   "publishedAt": 1797295607000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 34.6,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -913,7 +941,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 34.5,
+   "score": 34.2,
    "hot": false
   },
   {
@@ -927,7 +955,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": false,
-   "score": 34.5,
+   "score": 34.2,
+   "hot": false
+  },
+  {
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "publishedAt": 1797295607000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 34.2,
    "hot": false
   },
   {
@@ -938,10 +980,24 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 261,
-   "comments": 185,
+   "comments": 186,
    "publishedAt": 1797176795000,
    "isAI": false,
-   "score": 34.4,
+   "score": 34.1,
+   "hot": false
+  },
+  {
+   "title": "The Dia browser is going all in on the split screen",
+   "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+   "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it more than anything.\" That might sound like it puts an AI […]",
+   "publishedAt": 1797348600000,
+   "source": "The Verge",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.9,
    "hot": false
   },
   {
@@ -955,24 +1011,9 @@
    "comments": 510,
    "publishedAt": 1796956794000,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.6,
    "hot": false,
    "lastWeekRank": 14
-  },
-  {
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50869544",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 215,
-   "comments": 177,
-   "publishedAt": 1797109202000,
-   "isAI": true,
-   "score": 33.7,
-   "hot": false,
-   "lastWeekRank": 3
   },
   {
    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
@@ -985,9 +1026,24 @@
    "comments": 244,
    "publishedAt": 1797023571000,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.5,
    "hot": false,
    "lastWeekRank": 6
+  },
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50869544",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 215,
+   "comments": 177,
+   "publishedAt": 1797109202000,
+   "isAI": true,
+   "score": 33.4,
+   "hot": false,
+   "lastWeekRank": 3
   },
   {
    "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
@@ -1000,7 +1056,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -1014,7 +1070,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 33.2,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1028,23 +1084,9 @@
    "comments": 364,
    "publishedAt": 1797006982000,
    "isAI": true,
-   "score": 33,
+   "score": 32.8,
    "hot": false,
    "lastWeekRank": 12
-  },
-  {
-   "title": "In 2026, AI entertainment was still too sloppy for its own good",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Th",
-   "publishedAt": 1797336000000,
-   "source": "The Verge",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33,
-   "hot": false
   },
   {
    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
@@ -1057,7 +1099,21 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.6,
+   "hot": false
+  },
+  {
+   "title": "In 2026, AI entertainment was still too sloppy for its own good",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Th",
+   "publishedAt": 1797336000000,
+   "source": "The Verge",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.6,
    "hot": false
   },
   {
@@ -1071,7 +1127,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.9,
+   "score": 32.5,
    "hot": false
   },
   {
@@ -1085,7 +1141,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.8,
+   "score": 32.5,
    "hot": false
   },
   {
@@ -1099,7 +1155,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.3,
+   "score": 31.9,
    "hot": false
   },
   {
@@ -1113,7 +1169,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -1127,7 +1183,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -1141,7 +1197,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32.1,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -1155,7 +1211,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32,
+   "score": 31.7,
    "hot": false
   },
   {
@@ -1169,7 +1225,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 32,
+   "score": 31.6,
    "hot": false
   },
   {
@@ -1183,7 +1239,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.6,
    "hot": false
   },
   {
@@ -1197,7 +1253,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.9,
+   "score": 31.5,
    "hot": false
   },
   {
@@ -1211,7 +1267,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.5,
    "hot": false
   },
   {
@@ -1225,8 +1281,23 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.8,
+   "score": 31.5,
    "hot": false
+  },
+  {
+   "title": "Apple Store subscription trial sign-ups",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50864336",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 493,
+   "comments": 289,
+   "publishedAt": 1797070456000,
+   "isAI": false,
+   "score": 31.3,
+   "hot": false,
+   "lastWeekRank": 11
   },
   {
    "title": "메타, 최대 2000만권 도서 스캔 추진...AI 학습 저작권료 회피 의혹",
@@ -1239,7 +1310,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.7,
+   "score": 31.3,
    "hot": false
   },
   {
@@ -1253,7 +1324,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.6,
+   "score": 31.3,
    "hot": false
   },
   {
@@ -1267,7 +1338,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.6,
+   "score": 31.3,
    "hot": false
   },
   {
@@ -1281,23 +1352,8 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.6,
+   "score": 31.3,
    "hot": false
-  },
-  {
-   "title": "Apple Store subscription trial sign-ups",
-   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50864336",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 492,
-   "comments": 289,
-   "publishedAt": 1797070456000,
-   "isAI": false,
-   "score": 31.5,
-   "hot": false,
-   "lastWeekRank": 11
   },
   {
    "title": "영국, 메타에 '왓츠앱 내 경쟁 AI 에이전트 차단 금지' 임시 명령",
@@ -1310,7 +1366,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.5,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1324,7 +1380,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.5,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1338,35 +1394,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 31.5,
-   "hot": false
-  },
-  {
-   "title": "직장인 AI 공부, \"學에서 習으로\"...휴넷, AI 학습 트렌드 보고서 발간",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218479",
-   "summary": "직장인의 AI 관련 학습이 도구 사용법을 익히는 단계를 넘어 실제 업무에 AI를 적용하는 내용으로 무게 중심이 이동하고 있다.기업교육 전문 휴넷(대표 조영탁)은 이 같은 내용을 담은 '2027 L&D 트렌드' 리포트를 발간했다고 15일 밝혔다. 해당 보고서는 2024~2026년의 3년간 축적된 학습 데이터와 기업교육 담당자 633명의 설문 분석을 통해 작성됐다.보고서에 따르면 휴넷의 AI 관련 분야 수강 건수는 올해 2024년 대비 약 6배로 늘어나 같은 기간 약 1.5배 증가한 전체 수강 건수와 비교해 상대적으로 큰 폭의 증가세를",
-   "publishedAt": 1797319808000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.5,
-   "hot": false
-  },
-  {
-   "title": "제논, 한국가스공사 '에이전틱 AI' 고도화 사업 추가 수주",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218476",
-   "summary": "제논(대표 고석태)은 한국가스공사의 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 추가로 수주했다고 15일 밝혔다. 약 23억원 규모의 이번 사업은 제논이 지난해 수주한 한국가스공사 '사내 전용 생성형 AI 서비스 구축' 사업의 후속 프로젝트이다. 앞서 제논은 자체 플랫폼 '제노스(GenOS)'로 업무용 AI 환경을 구축, 사내 지식 검색과 질의응답 등을 지원했다.이번 사업에서는 검색과 답변 생성 중심의 AI를 실제 업무를 수행하는 에이전트 기반 시스템으로 발전시킨다. 이 회사는 '제노스 2.0'과 업무 수행형 '액셔너",
-   "publishedAt": 1797319032000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.4,
+   "score": 31.2,
    "hot": false
   },
   {
@@ -1377,41 +1405,12 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 372,
-   "comments": 157,
+   "comments": 158,
    "publishedAt": 1797004635000,
-   "isAI": true,
-   "score": 31.2,
-   "hot": false,
-   "lastWeekRank": 18
-  },
-  {
-   "title": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218477",
-   "summary": "인터넷 보안 및 콘텐츠 전송 전문 클라우드플레어가 미국의 주요 AI 기업과 86억달러(약 11조5000억원) 규모의 컴퓨팅 공급 계약을 체결했다. AI 에이전트의 등장으로 CPU 수요가 늘면서 AI 기업들의 컴퓨팅 확보 경쟁도 대형 클라우드 사업자와 AI 특화 클라우드 기업을 넘어 인터넷 인프라 전문기업으로 확대되고 있다.클라우드플레어는 14일(현지시간) 공식 발표를 통해 미국의 주요 AI 기업과 7년간 86억달러 이상의 계약을 체결했다고 밝혔다. 창사 이래 최대 규모의 계약으로, 상대 기업은 공개하지 않았다.계약은 79억달러 규모",
-   "publishedAt": 1797316892000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 31.2,
-   "hot": false
-  },
-  {
-   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50847550",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 544,
-   "comments": 298,
-   "publishedAt": 1796954315000,
    "isAI": true,
    "score": 31.1,
    "hot": false,
-   "lastWeekRank": 24
+   "lastWeekRank": 18
   }
  ]
 }
