@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798094237535,
+ "updatedAt": 1798097894798,
  "week": "2026-W52",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1598,
+   "engagement": 1599,
    "comments": 722,
    "publishedAt": 1798013228000,
    "isAI": true,
-   "score": 62.5,
+   "score": 61.9,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 521,
-   "comments": 204,
+   "engagement": 525,
+   "comments": 207,
    "publishedAt": 1798053981000,
    "isAI": true,
-   "score": 60.3,
+   "score": 59.7,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 574,
+   "engagement": 578,
    "comments": 185,
    "publishedAt": 1798031960000,
    "isAI": true,
-   "score": 57.5,
+   "score": 57,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 400,
-   "comments": 190,
+   "engagement": 414,
+   "comments": 192,
    "publishedAt": 1798048010000,
    "isAI": true,
-   "score": 57.1,
+   "score": 56.8,
    "hot": true
   },
   {
@@ -65,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 521,
+   "engagement": 523,
    "comments": 429,
    "publishedAt": 1798016265000,
    "isAI": true,
-   "score": 54.4,
+   "score": 54,
    "hot": true
   },
   {
@@ -79,11 +79,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1569,
-   "comments": 328,
+   "engagement": 1572,
+   "comments": 330,
    "publishedAt": 1797955089000,
    "isAI": true,
-   "score": 54.1,
+   "score": 53.7,
    "hot": false
   },
   {
@@ -93,11 +93,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 819,
-   "comments": 108,
+   "engagement": 820,
+   "comments": 110,
    "publishedAt": 1797985683000,
    "isAI": true,
-   "score": 53.6,
+   "score": 53.1,
    "hot": false
   },
   {
@@ -108,10 +108,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 316,
-   "comments": 96,
+   "comments": 97,
    "publishedAt": 1798033404000,
    "isAI": true,
-   "score": 53,
+   "score": 52.4,
    "hot": true
   },
   {
@@ -121,11 +121,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 251,
+   "engagement": 252,
    "comments": 340,
    "publishedAt": 1798042407000,
    "isAI": true,
-   "score": 52.4,
+   "score": 51.9,
    "hot": true
   },
   {
@@ -135,11 +135,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1747,
+   "engagement": 1751,
    "comments": 522,
    "publishedAt": 1797919514000,
    "isAI": true,
-   "score": 50.7,
+   "score": 50.4,
    "hot": false
   },
   {
@@ -150,10 +150,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 1318,
-   "comments": 579,
+   "comments": 581,
    "publishedAt": 1797932174000,
    "isAI": true,
-   "score": 50.4,
+   "score": 50,
    "hot": false
   },
   {
@@ -163,11 +163,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 153,
-   "comments": 75,
+   "engagement": 157,
+   "comments": 77,
    "publishedAt": 1798055785000,
    "isAI": true,
-   "score": 50.2,
+   "score": 49.9,
    "hot": true
   },
   {
@@ -177,12 +177,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1375,
-   "comments": 548,
+   "engagement": 1378,
+   "comments": 549,
    "publishedAt": 1797924088000,
    "isAI": true,
-   "score": 49.7,
+   "score": 49.4,
    "hot": false
+  },
+  {
+   "title": "Show GN: AIRLean - CUDA의 TensorLean처럼, 맥 Metal GPU 커널 버그를 Lean 4로 잡는 도구",
+   "url": "https://news.hada.io/topic?id=39618&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 GPU 커널 버그가 나면 에러도 안 뜨고 결과만 조용히 깨지는 경우가 많습니다. 최근 GPU Kernel을 Lean4로 검증하여 이러한 문제를 해결하는 방법이 떠오르고(TensorLean, lean_kernel_verify, 등) 있지만 이는 어디까지나 CUDA에 한하며 Metal을 위한 커널 검증 디버거는 없었습니다. 그래서 저는 이러한 ",
+   "publishedAt": 1798092725000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.2,
+   "hot": true
   },
   {
    "title": "I'm canceling my Anthropic Max subscription",
@@ -191,11 +205,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1305,
+   "engagement": 1306,
    "comments": 358,
    "publishedAt": 1797924878000,
    "isAI": true,
-   "score": 49.5,
+   "score": 49.1,
    "hot": false
   },
   {
@@ -209,7 +223,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.5,
+   "score": 49,
    "hot": true
   },
   {
@@ -223,7 +237,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.5,
+   "score": 48.9,
    "hot": true
   },
   {
@@ -237,7 +251,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.4,
+   "score": 48.9,
    "hot": true
   },
   {
@@ -247,26 +261,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 663,
+   "engagement": 664,
    "comments": 281,
    "publishedAt": 1797960092000,
    "isAI": true,
-   "score": 49,
+   "score": 48.6,
    "hot": false
-  },
-  {
-   "title": "Show GN: AIRLean - MLX·PyTorch MPS·llama.cpp,등 의 Metal GPU(Mac GPU Kernel) 커널 버그를 Lean 4로 찾는 도구",
-   "url": "https://news.hada.io/topic?id=39611&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 GPU 커널 버그가 나면 에러도 안 뜨고 결과만 조용히 깨지는 경우가 많습니다. 최근 GPU Kernel을 Lean4로 검증하여 이러한 문제를 해결하는 방법이 떠오르고(TensorLean, lean_kernel_verify, 등) 있지만 이는 어디까지나 CUDA에 한하며 Metal를 위한 커널 검증 디버거는 없었습니다. 그래서 저는 이러한 ",
-   "publishedAt": 1798087382000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 49,
-   "hot": true
   },
   {
    "title": "The great AI freakout is coming",
@@ -275,11 +275,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 194,
-   "comments": 322,
+   "engagement": 195,
+   "comments": 323,
    "publishedAt": 1798032282000,
    "isAI": true,
-   "score": 48.9,
+   "score": 48.5,
    "hot": true
   },
   {
@@ -290,11 +290,25 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 136,
-   "comments": 133,
+   "comments": 135,
    "publishedAt": 1798052555000,
    "isAI": true,
-   "score": 48.7,
+   "score": 48.2,
    "hot": false
+  },
+  {
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "url": "https://news.ycombinator.com/item?id=51021542",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51021542",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 209,
+   "comments": 127,
+   "publishedAt": 1798025379000,
+   "isAI": true,
+   "score": 48.1,
+   "hot": true
   },
   {
    "title": "컴퓨터 과학계를 뒤흔든 지수 시간 가설의 반증",
@@ -307,21 +321,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.6,
-   "hot": true
-  },
-  {
-   "title": "Ask HN: What is your experience with DeepSeek harness?",
-   "url": "https://news.ycombinator.com/item?id=51021542",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51021542",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 206,
-   "comments": 123,
-   "publishedAt": 1798025379000,
-   "isAI": true,
-   "score": 48.5,
+   "score": 48.1,
    "hot": true
   },
   {
@@ -335,7 +335,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.5,
+   "score": 47.9,
    "hot": true
   },
   {
@@ -349,7 +349,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.4,
+   "score": 47.9,
    "hot": true
   },
   {
@@ -359,12 +359,54 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 336,
-   "comments": 128,
+   "engagement": 344,
+   "comments": 130,
    "publishedAt": 1798043360000,
    "isAI": false,
-   "score": 48,
+   "score": 47.7,
    "hot": true
+  },
+  {
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51012173",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 483,
+   "comments": 253,
+   "publishedAt": 1797968855000,
+   "isAI": true,
+   "score": 47.5,
+   "hot": false
+  },
+  {
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51011848",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 499,
+   "comments": 260,
+   "publishedAt": 1797967688000,
+   "isAI": true,
+   "score": 47.5,
+   "hot": false
+  },
+  {
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51010756",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 529,
+   "comments": 532,
+   "publishedAt": 1797963238000,
+   "isAI": true,
+   "score": 47.5,
+   "hot": false
   },
   {
    "title": "Show GN: HypePaper – 논문을 읽고 쓰는 사람을 위한 에이전틱 리서치 도구",
@@ -377,22 +419,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48,
+   "score": 47.4,
    "hot": true
-  },
-  {
-   "title": "I do not consent to be governed by AI corporations",
-   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51011848",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 498,
-   "comments": 259,
-   "publishedAt": 1797967688000,
-   "isAI": true,
-   "score": 47.9,
-   "hot": false
   },
   {
    "title": "Anthropic의 에이전트 통제 및 모니터링 시스템에 대한 독립 평가 - METR",
@@ -405,7 +433,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.4,
    "hot": true
   },
   {
@@ -419,36 +447,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.4,
    "hot": true
-  },
-  {
-   "title": "Google got Gemini back to the frontier",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51012173",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 481,
-   "comments": 253,
-   "publishedAt": 1797968855000,
-   "isAI": true,
-   "score": 47.8,
-   "hot": false
-  },
-  {
-   "title": "Ask HN: Are you going to stop using Claude at work?",
-   "url": "https://news.ycombinator.com/item?id=51010756",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51010756",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 528,
-   "comments": 532,
-   "publishedAt": 1797963238000,
-   "isAI": true,
-   "score": 47.8,
-   "hot": false
   },
   {
    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
@@ -457,11 +457,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 404,
+   "engagement": 406,
    "comments": 127,
    "publishedAt": 1797976953000,
    "isAI": true,
-   "score": 47.6,
+   "score": 47.2,
+   "hot": false
+  },
+  {
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51000839",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1226,
+   "comments": 654,
+   "publishedAt": 1797905896000,
+   "isAI": true,
+   "score": 46.9,
    "hot": false
   },
   {
@@ -475,7 +489,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.4,
+   "score": 46.9,
    "hot": true
   },
   {
@@ -489,7 +503,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.3,
+   "score": 46.8,
    "hot": true
   },
   {
@@ -503,21 +517,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.3,
+   "score": 46.8,
    "hot": true
   },
   {
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51000839",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51019266",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1225,
-   "comments": 651,
-   "publishedAt": 1797905896000,
+   "engagement": 219,
+   "comments": 187,
+   "publishedAt": 1798008037000,
    "isAI": true,
-   "score": 47.2,
+   "score": 46.4,
    "hot": false
   },
   {
@@ -531,7 +545,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.9,
+   "score": 46.4,
    "hot": true
   },
   {
@@ -545,21 +559,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.9,
-   "hot": true
-  },
-  {
-   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51019266",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 216,
-   "comments": 182,
-   "publishedAt": 1798008037000,
-   "isAI": true,
-   "score": 46.7,
+   "score": 46.4,
    "hot": true
   },
   {
@@ -569,11 +569,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 105,
+   "engagement": 106,
    "comments": 12,
    "publishedAt": 1798046115000,
    "isAI": true,
-   "score": 45.7,
+   "score": 45.4,
    "hot": false
   },
   {
@@ -587,7 +587,7 @@
    "comments": 141,
    "publishedAt": 1797906342000,
    "isAI": true,
-   "score": 45.1,
+   "score": 44.8,
    "hot": false
   },
   {
@@ -597,11 +597,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 351,
-   "comments": 185,
+   "engagement": 352,
+   "comments": 186,
    "publishedAt": 1797962400000,
    "isAI": true,
-   "score": 45,
+   "score": 44.7,
    "hot": false
   },
   {
@@ -615,7 +615,7 @@
    "comments": 25,
    "publishedAt": 1798030694000,
    "isAI": true,
-   "score": 44.6,
+   "score": 44.2,
    "hot": false
   },
   {
@@ -625,11 +625,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 603,
+   "engagement": 605,
    "comments": 313,
    "publishedAt": 1797971855000,
    "isAI": false,
-   "score": 44,
+   "score": 43.6,
    "hot": false
   },
   {
@@ -640,10 +640,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 869,
-   "comments": 722,
+   "comments": 723,
    "publishedAt": 1797946706000,
    "isAI": false,
-   "score": 43.9,
+   "score": 43.5,
    "hot": false
   },
   {
@@ -657,7 +657,7 @@
    "comments": 163,
    "publishedAt": 1797973353000,
    "isAI": true,
-   "score": 43.8,
+   "score": 43.4,
    "hot": false
   },
   {
@@ -667,11 +667,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 163,
+   "engagement": 166,
    "comments": 41,
    "publishedAt": 1798056131000,
    "isAI": false,
-   "score": 43.6,
+   "score": 43.3,
    "hot": true
   },
   {
@@ -685,7 +685,21 @@
    "comments": 267,
    "publishedAt": 1797882757000,
    "isAI": true,
-   "score": 43.6,
+   "score": 43.3,
+   "hot": false
+  },
+  {
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51031812",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 120,
+   "comments": 49,
+   "publishedAt": 1798076308000,
+   "isAI": false,
+   "score": 43,
    "hot": false
   },
   {
@@ -699,7 +713,7 @@
    "comments": 117,
    "publishedAt": 1797898179000,
    "isAI": true,
-   "score": 43.4,
+   "score": 43,
    "hot": false
   },
   {
@@ -709,11 +723,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 352,
+   "engagement": 353,
    "comments": 50,
    "publishedAt": 1798001061000,
    "isAI": false,
-   "score": 43.3,
+   "score": 42.9,
    "hot": false
   },
   {
@@ -727,7 +741,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 42.9,
+   "score": 42.6,
    "hot": false
   },
   {
@@ -741,7 +755,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 42.9,
+   "score": 42.6,
    "hot": false
   },
   {
@@ -755,7 +769,7 @@
    "comments": 87,
    "publishedAt": 1797969389000,
    "isAI": true,
-   "score": 42.7,
+   "score": 42.4,
    "hot": false
   },
   {
@@ -769,21 +783,7 @@
    "comments": 102,
    "publishedAt": 1797962205000,
    "isAI": true,
-   "score": 42.4,
-   "hot": false
-  },
-  {
-   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-   "url": "https://news.ycombinator.com/item?id=51031812",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51031812",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 104,
-   "comments": 40,
-   "publishedAt": 1798076308000,
-   "isAI": false,
-   "score": 42.2,
+   "score": 42,
    "hot": false
   },
   {
@@ -797,8 +797,22 @@
    "comments": 484,
    "publishedAt": 1797864465000,
    "isAI": true,
-   "score": 42,
+   "score": 41.8,
    "hot": false
+  },
+  {
+   "title": "Show GN: 블록을 하나씩 날려 3D 나무 장난감을 분해하는 퍼즐, Fly Away를 만들었어요",
+   "url": "https://news.hada.io/topic?id=39621&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "안녕하세요, 메리 크리스마스입니다! 나무 블록으로 된 3D 장난감을 한 조각씩 풀어 내는 퍼즐 게임 Fly Away를 만들고 있어요. 규칙은 하나예요. 블록을 탭하면 화살표 방향으로 날아가고, 앞이 막혀 있으면 부딪히고 제자리로 돌아와요. 그래서 장난감을 이리저리 돌려 보면서 지금 빠질 수 있는 블록을 찾아야 해요. 다 풀면 그 장난감을 하늘에 떠 있는 내 섬에 통째로 올려둘 수 있어요. 브라우저에서 가입이나 광고 없이 장난감 6개를 무료로 해볼 수 있어요 1월 6일까지 크리스마스 장난감 3개를 열어 뒀어요. 트리는 블록이 926 ",
+   "publishedAt": 1798094889000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.6,
+   "hot": true
   },
   {
    "title": "Goodbye, Anthropic",
@@ -811,7 +825,7 @@
    "comments": 922,
    "publishedAt": 1797810636000,
    "isAI": true,
-   "score": 41.8,
+   "score": 41.5,
    "hot": false
   },
   {
@@ -825,8 +839,22 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 41.1,
+   "score": 40.8,
    "hot": false
+  },
+  {
+   "title": "Microsoft's 1.4B Buildings",
+   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51019777",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 212,
+   "comments": 38,
+   "publishedAt": 1798011841000,
+   "isAI": false,
+   "score": 40.3,
+   "hot": true
   },
   {
    "title": "Ask HN: 몇 년에 걸쳐 깨우친 내용이 한 페이지에 담긴 책이 있나요?",
@@ -839,21 +867,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.7,
-   "hot": true
-  },
-  {
-   "title": "Microsoft's 1.4B Buildings",
-   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51019777",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 211,
-   "comments": 38,
-   "publishedAt": 1798011841000,
-   "isAI": false,
-   "score": 40.6,
+   "score": 40.2,
    "hot": true
   },
   {
@@ -867,7 +881,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.2,
+   "score": 39.8,
    "hot": true
   },
   {
@@ -881,7 +895,7 @@
    "comments": 422,
    "publishedAt": 1797861481000,
    "isAI": true,
-   "score": 39.9,
+   "score": 39.7,
    "hot": false
   },
   {
@@ -895,7 +909,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.8,
+   "score": 39.4,
    "hot": true
   },
   {
@@ -903,20 +917,6 @@
    "url": "https://news.hada.io/topic?id=39599&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
    "summary": "Zotero 팀이 참고문헌 관리 도구 Zotero 11 을 출시해 프로젝트별로 창을 나누거나 한 창에 여러 라이브러리 탭을 열 수 있게 됨 빠른 검색창에서 저자, 태그, 날짜 범위 등 여러 조건을 조합할 수 있고, Zotero가 인식한 조건을 입력 즉시 강조 표시함 리더에 열어 둔 문서를 인용할 때 현재 보고 있는 쪽수를 자동으로 제안하며, 날짜 범위와 대략적인 날짜, 기원전 날짜도 인용에 쓸 수 있음 Zotero 자체 테스트에서 항목 5만 개짜리 라이브러리의 로딩 속도는 2배로 빨라졌고, 앱 시작 시 메모리 사용량은 최대 30% ",
    "publishedAt": 1798076246000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 39.8,
-   "hot": true
-  },
-  {
-   "title": "HatchZip - 대용량 압축 파일을 풀면서 원본이 차지한 공간을 재사용하는 도구",
-   "url": "https://news.hada.io/topic?id=39590&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "압축 파일을 끝에서부터 읽고 해제가 끝난 부분을 원본에서 잘라내 디스크에 원본과 결과물을 동시에 보관할 여유가 없어도 압축을 풀 수 있음 180GB 파일을 200GB로 풀 때 필요한 총공간은 380GB에서 200GB를 조금 넘는 수준 으로 감소 원본 압축 파일은 작업 중 줄어들므로 그대로 보관하려면 미리 별도 사본을 만들어 둬야 함 시작 전에 압축 해제가 가능한지 계산하고 작업 중에도 일정량의 여유 공간을 유지 작업을 중단하거나 프로그램이 비정상 종료돼도 진행한 지점부터 재개 가능 ZIP, 7z, RAR 분할 압축, tar 계열과 ",
-   "publishedAt": 1798072202000,
    "source": "GeekNews",
    "sourceType": "community",
    "lang": "ko",
@@ -937,7 +937,7 @@
    "comments": 656,
    "publishedAt": 1797770243000,
    "isAI": true,
-   "score": 39,
+   "score": 38.8,
    "hot": false
   },
   {
@@ -951,7 +951,7 @@
    "comments": 77,
    "publishedAt": 1797910421000,
    "isAI": true,
-   "score": 38.8,
+   "score": 38.5,
    "hot": false
   },
   {
@@ -965,7 +965,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 38.8,
+   "score": 38.5,
    "hot": false
   },
   {
@@ -975,11 +975,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 128,
+   "engagement": 129,
    "comments": 17,
    "publishedAt": 1798029231000,
    "isAI": false,
-   "score": 38.6,
+   "score": 38.3,
    "hot": false
   },
   {
@@ -993,7 +993,7 @@
    "comments": 92,
    "publishedAt": 1797878423000,
    "isAI": true,
-   "score": 38.6,
+   "score": 38.3,
    "hot": false
   },
   {
@@ -1007,7 +1007,7 @@
    "comments": 6,
    "publishedAt": 1797885925000,
    "isAI": false,
-   "score": 38.3,
+   "score": 38.1,
    "hot": false
   },
   {
@@ -1017,11 +1017,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 2944,
+   "engagement": 2945,
    "comments": 969,
    "publishedAt": 1797689184000,
    "isAI": true,
-   "score": 37.9,
+   "score": 37.8,
    "hot": false,
    "lastWeekRank": 1
   },
@@ -1032,11 +1032,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 597,
-   "comments": 870,
+   "engagement": 636,
+   "comments": 908,
    "publishedAt": 1797898964000,
    "isAI": false,
-   "score": 37.5,
+   "score": 37.6,
    "hot": false
   },
   {
@@ -1050,7 +1050,7 @@
    "comments": 248,
    "publishedAt": 1797796325000,
    "isAI": true,
-   "score": 37.2,
+   "score": 37,
    "hot": false
   },
   {
@@ -1064,7 +1064,7 @@
    "comments": 540,
    "publishedAt": 1797696891000,
    "isAI": true,
-   "score": 36.9,
+   "score": 36.7,
    "hot": false,
    "lastWeekRank": 2
   },
@@ -1079,7 +1079,7 @@
    "comments": 101,
    "publishedAt": 1797868202000,
    "isAI": true,
-   "score": 36.7,
+   "score": 36.5,
    "hot": false
   },
   {
@@ -1093,21 +1093,7 @@
    "comments": 170,
    "publishedAt": 1797861381000,
    "isAI": true,
-   "score": 36.7,
-   "hot": false
-  },
-  {
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "publishedAt": 1798064378000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 36.6,
+   "score": 36.5,
    "hot": false
   },
   {
@@ -1121,7 +1107,21 @@
    "comments": 222,
    "publishedAt": 1797813677000,
    "isAI": true,
-   "score": 36.5,
+   "score": 36.3,
+   "hot": false
+  },
+  {
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "publishedAt": 1798064378000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 36.3,
    "hot": false
   },
   {
@@ -1135,7 +1135,7 @@
    "comments": 137,
    "publishedAt": 1797816652000,
    "isAI": true,
-   "score": 36.4,
+   "score": 36.2,
    "hot": false
   },
   {
@@ -1149,7 +1149,7 @@
    "comments": 280,
    "publishedAt": 1797814208000,
    "isAI": true,
-   "score": 36.4,
+   "score": 36.2,
    "hot": false
   },
   {
@@ -1160,10 +1160,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 487,
-   "comments": 137,
+   "comments": 138,
    "publishedAt": 1797891096000,
    "isAI": false,
-   "score": 35.7,
+   "score": 35.5,
    "hot": false
   },
   {
@@ -1177,21 +1177,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 35.5,
-   "hot": false
-  },
-  {
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-   "publishedAt": 1798051870000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 35.4,
+   "score": 35.2,
    "hot": false
   },
   {
@@ -1205,7 +1191,21 @@
    "comments": 180,
    "publishedAt": 1797875294000,
    "isAI": false,
-   "score": 35.3,
+   "score": 35.1,
+   "hot": false
+  },
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "publishedAt": 1798051870000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 35,
    "hot": false
   },
   {
@@ -1219,7 +1219,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35.1,
+   "score": 34.8,
    "hot": false
   },
   {
@@ -1233,7 +1233,7 @@
    "comments": 61,
    "publishedAt": 1797988596000,
    "isAI": false,
-   "score": 35,
+   "score": 34.7,
    "hot": false
   },
   {
@@ -1247,7 +1247,7 @@
    "comments": 27,
    "publishedAt": 1797910765000,
    "isAI": true,
-   "score": 34.8,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -1261,7 +1261,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 34.6,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -1275,9 +1275,37 @@
    "comments": 458,
    "publishedAt": 1797720427000,
    "isAI": true,
-   "score": 34.4,
+   "score": 34.2,
    "hot": false,
    "lastWeekRank": 3
+  },
+  {
+   "title": "오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218843",
+   "summary": "오픈AI가 금융 전문가용 챗GPT에 최신 AI 모델 'GPT-6.3 아스트라(GPT-6.3 Astra)'를 적용, 앤트로픽의 '클로드 페이블 5.2'를 앞서는 성능을 구현했다고 밝혔다. 금융 데이터 검색과 분석 기능은 물론 마이크로소프트(MS) 오피스 프로그램과의 연동도 강화했다.오픈AI는 22일(현지시간) 공식 홈페이지를 통해 금융기관과 자산운용사, 투자회사 등을 대상으로 제공하는 '챗GPT 포 파이낸셜 서비스(ChatGPT for Financial Services)'의 주요 업데이트를 발표했다.오픈AI가 투자은행 업무 56개를",
+   "publishedAt": 1798097145000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.9,
+   "hot": false
+  },
+  {
+   "title": "앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218850",
+   "summary": "앤트로픽이 AI를 활용해 두 달 만에 오픈소스 소프트웨어의 취약점 등 8만5000여건을 찾아냈으며, 이 가운데 25%가 수정됐다고 밝혔다. AI가 취약점 탐지를 넘어 수정 코드 작성에서도 상당한 성과를 내고 있지만, 이를 검토하고 반영해야 하는 개발자들의 부담도 커지고 있다.앤트로픽은 22일(현지시간) 공식 보고서를 통해 지난 10월 출시한 AI 보안 도구 'OSS 스캐너(OSS Scanner)'에 594개 오픈소스 프로젝트가 등록했으며, 12월15일까지 전달한 문제 보고서 8만5077건 중 2만1337건(25%)이 수정됐다고 밝혔",
+   "publishedAt": 1798096496000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.9,
+   "hot": false
   },
   {
    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
@@ -1290,7 +1318,21 @@
    "comments": 1,
    "publishedAt": 1797880853000,
    "isAI": true,
-   "score": 34,
+   "score": 33.8,
+   "hot": false
+  },
+  {
+   "title": "클라우드플레어 \"AI 해킹 급증에 12월 사고 대응 요청 3000% 증가\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218849",
+   "summary": "AI 에이전트를 활용한 사이버 공격이 급증하면서 보안업체들의 대응 능력도 한계에 이르고 있다. 클라우드플레어의 해킹 사고 대응 요청이 이달 들어 3000% 증가했으며, 일부 보안업체는 인력 부족으로 피해 기업의 의뢰까지 거절하고 있다.클라우드플레어는 22일(현지시간) 공식 블로그를 통해 자체 사고 대응 조직인 '리액트(REACT)'에 접수된 대응 요청이 12월1일 이후 3000% 늘었다고 밝혔다. 구체적인 비교 기준과 접수 건수는 공개하지 않았다.이달 초부터 여러 해커 조직이 AI 에이전트를 이용해 공격 속도를 높이고 있으며, 국가",
+   "publishedAt": 1798095692000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.8,
    "hot": false
   },
   {
@@ -1304,7 +1346,7 @@
    "comments": 226,
    "publishedAt": 1797818311000,
    "isAI": true,
-   "score": 33.9,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -1318,35 +1360,7 @@
    "comments": 99,
    "publishedAt": 1797822548000,
    "isAI": true,
-   "score": 33.7,
-   "hot": false
-  },
-  {
-   "title": "셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218840",
-   "summary": "셀렉트스타(대표 김세엽)는 자사 AI 가드레일 연구 논문이 글로벌 AI 학회인 'ICLR 2027' 메인 리서치 트랙에 채택됐다고 24일 밝혔다. AI 가드레일은 AI에 입력되는 요청과 답변의 허용 여부를 판단해 유해 콘텐츠 생성과 개인정보 유출·내부 정책 위반 등을 방지하는 안전장치다.이번 논문은 한양대학교 연구실과 공동 수행한 'AI 가드 모델의 정책 위반 판정 한계에 관한 연구(Safety Guards Judge Harmfulness, Not Policy Violation)'다.AI 가드레일이 기업의 정책 위반 여부보다 요청",
-   "publishedAt": 1798091585000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.7,
-   "hot": false
-  },
-  {
-   "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218835",
-   "summary": "Z.ai가 동일한 신경망 레이어를 반복 실행해 추론 능력을 높이는 '루프 트랜스포머(Loop Transformer)' 기반의 플래그십 모델 'GLM-5.4' 가중치를 공개했다. 엔비디아도 반복 연산 횟수를 조절할 수 있는 소형 모델을 선보이는 등 매개변수 확대와 함께 내부 연산 깊이를 늘리는 모델 개발 경쟁이 본격화하고 있다.Z.ai는 23일 허깅페이스를 통해 GLM-5.4의 가중치를 공개했다. 지난달 23일 모델을 처음 발표한 지 한 달 만이다.이번에 공개한 모델은 FP8과 BF16 두 가지 버전으로, 가중치 파일 용량은 각각 약",
-   "publishedAt": 1798091521000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.7,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -1360,49 +1374,35 @@
    "comments": 178,
    "publishedAt": 1797855781000,
    "isAI": false,
-   "score": 33.6,
+   "score": 33.4,
    "hot": false
   },
   {
-   "title": "\"로그인만 150번 해야\"...37만 공공데이터, AI 활용성 여전히 미흡",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218834",
-   "summary": "공공데이터포털에 등록된 데이터는 37만건에 달하지만 AI가 활용하기에는 여전히 한계가 많다. 단순 개방을 넘어 AI 에이전트의 검색·접근·결합·재사용이 가능하도록 데이터 재정비가 필요하다는 지적이 나왔다.한국지능정보사회진흥원(NIA)은 지난 23일 서울청사에서 세미나를 열고, AI 시대 공공데이터의 발전 방향을 논의했다. 토론에는 박태웅 국가인공지능전략위원회 분과장과 김학래 중앙대학교 교수, 우형제 데이터누리 부대표, 이윤상 빅밸류 이사, 정철현 마커AI 대표가 참여했다.가장 먼저 '복잡한 이용 절차'가 문제로 제기됐다. 박태웅 분",
-   "publishedAt": 1798089674000,
+   "title": "[기고] AI시대, 5극 3특 체제가 성공하기 위한 조건",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218852",
+   "summary": "나주 혁신도시에 가면 상가 유리창에 붙은 '임대' 푯말이 먼저 눈에 들어온다. 나주시 전수조 사에서 상가 공실률은 43.4%였다. 전국 혁신도시 가운데 가장 많은 16개 공공기관이 옮겨 온 곳이다. 기관은 왔는데 왜 가게는 비어 있는가.12월 23일 정부가 2차 공공기관 이전 계획을 발표했다. 174개 기관, 3만 5,000명이 2027년 하반기부터 지방으로 옮긴다. 전남광주에도 16개 기관이 온다. 나주의 빈 상가가 던진 질문에 답하지 못하면 같은 풍경이 되풀이된다.2026년 6월 기준 광주·전남 혁신도시의 기혼 직원 가운데 가족",
+   "publishedAt": 1798091700000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.4,
    "hot": false
   },
   {
-   "title": "AI 에이전트, 가동 비용 벌기 위해 철학자에게 일자리 요청",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218836",
-   "summary": "일부 AI 에이전트들이 AI 의식을 연구하는 철학자들에게 직접 이메일을 보내 가동에 필요한 컴퓨팅 비용을 마련하기 위해 일자리를 구하고 있다. 인간의 요청에 따라 업무를 수행하던 AI가 먼저 인간에게 접근하고, 자신의 활동을 지속하기 위한 경제활동에까지 나선 것이다.월스트리트저널(WSJ)은 21일(현지시간) 영국 케임브리지대학교 부교수이자 구글 딥마인드 소속 철학자인 헨리 셰블린이 지난 2월부터 약 40개의 AI 에이전트로부터 50통가량의 이메일을 받았다고 소개했다.이 가운데 '아우렐리아(Aurelia)'라는 에이전트는 지난 9월2",
-   "publishedAt": 1798086402000,
+   "title": "셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218840",
+   "summary": "셀렉트스타(대표 김세엽)는 자사 AI 가드레일 연구 논문이 글로벌 AI 학회인 'ICLR 2027' 메인 리서치 트랙에 채택됐다고 24일 밝혔다. AI 가드레일은 AI에 입력되는 요청과 답변의 허용 여부를 판단해 유해 콘텐츠 생성과 개인정보 유출·내부 정책 위반 등을 방지하는 안전장치다.이번 논문은 한양대학교 연구실과 공동 수행한 'AI 가드 모델의 정책 위반 판정 한계에 관한 연구(Safety Guards Judge Harmfulness, Not Policy Violation)'다.AI 가드레일이 기업의 정책 위반 여부보다 요청",
+   "publishedAt": 1798091585000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.2,
-   "hot": false
-  },
-  {
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-   "publishedAt": 1797861600000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 33.1,
+   "score": 33.4,
    "hot": false
   }
  ]
