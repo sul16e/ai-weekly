@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798086921284,
+ "updatedAt": 1798090580499,
  "week": "2026-W52",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1593,
-   "comments": 712,
+   "engagement": 1594,
+   "comments": 717,
    "publishedAt": 1798013228000,
    "isAI": true,
-   "score": 63.7,
+   "score": 63.1,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 507,
-   "comments": 200,
+   "engagement": 514,
+   "comments": 201,
    "publishedAt": 1798053981000,
    "isAI": true,
-   "score": 61.3,
+   "score": 60.8,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 571,
+   "engagement": 573,
    "comments": 185,
    "publishedAt": 1798031960000,
    "isAI": true,
-   "score": 58.6,
+   "score": 58.1,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 376,
-   "comments": 176,
+   "engagement": 393,
+   "comments": 179,
    "publishedAt": 1798048010000,
    "isAI": true,
-   "score": 57.7,
+   "score": 57.5,
    "hot": true
   },
   {
@@ -65,11 +65,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 518,
-   "comments": 424,
+   "engagement": 520,
+   "comments": 425,
    "publishedAt": 1798016265000,
    "isAI": true,
-   "score": 55.5,
+   "score": 54.9,
    "hot": true
   },
   {
@@ -83,7 +83,7 @@
    "comments": 328,
    "publishedAt": 1797955089000,
    "isAI": true,
-   "score": 55,
+   "score": 54.6,
    "hot": false
   },
   {
@@ -93,11 +93,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 816,
+   "engagement": 818,
    "comments": 107,
    "publishedAt": 1797985683000,
    "isAI": true,
-   "score": 54.5,
+   "score": 54.1,
    "hot": false
   },
   {
@@ -111,7 +111,7 @@
    "comments": 96,
    "publishedAt": 1798033404000,
    "isAI": true,
-   "score": 54,
+   "score": 53.5,
    "hot": true
   },
   {
@@ -122,10 +122,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 249,
-   "comments": 337,
+   "comments": 339,
    "publishedAt": 1798042407000,
    "isAI": true,
-   "score": 53.4,
+   "score": 52.9,
    "hot": true
   },
   {
@@ -139,7 +139,7 @@
    "comments": 522,
    "publishedAt": 1797919514000,
    "isAI": true,
-   "score": 51.5,
+   "score": 51.1,
    "hot": false
   },
   {
@@ -149,11 +149,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1316,
+   "engagement": 1317,
    "comments": 579,
    "publishedAt": 1797932174000,
    "isAI": true,
-   "score": 51.2,
+   "score": 50.7,
+   "hot": false
+  },
+  {
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51028083",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 143,
+   "comments": 75,
+   "publishedAt": 1798055785000,
+   "isAI": true,
+   "score": 50.1,
    "hot": false
   },
   {
@@ -163,11 +177,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1372,
+   "engagement": 1373,
    "comments": 546,
    "publishedAt": 1797924088000,
    "isAI": true,
-   "score": 50.5,
+   "score": 50.1,
    "hot": false
   },
   {
@@ -181,22 +195,22 @@
    "comments": 358,
    "publishedAt": 1797924878000,
    "isAI": true,
-   "score": 50.3,
+   "score": 49.9,
    "hot": false
   },
   {
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51028083",
-   "source": "Hacker News",
+   "title": "Show GN: AIRLean - MLX·PyTorch MPS·llama.cpp,등 의 Metal GPU(Mac GPU Kernel) 커널 버그를 Lean 4로 찾는 도구",
+   "url": "https://news.hada.io/topic?id=39611&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 GPU 커널 버그가 나면 에러도 안 뜨고 결과만 조용히 깨지는 경우가 많습니다. 최근 GPU Kernel을 Lean4로 검증하여 이러한 문제를 해결하는 방법이 떠오르고(TensorLean, lean_kernel_verify, 등) 있지만 이는 어디까지나 CUDA에 한하며 Metal를 위한 커널 검증 디버거는 없었습니다. 그래서 저는 이러한 ",
+   "publishedAt": 1798087382000,
+   "source": "GeekNews",
    "sourceType": "community",
-   "lang": "en",
-   "engagement": 133,
-   "comments": 73,
-   "publishedAt": 1798055785000,
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
    "isAI": true,
-   "score": 50,
-   "hot": false
+   "score": 49.5,
+   "hot": true
   },
   {
    "title": "Claude Opus 5.6 requires data retention by default",
@@ -206,10 +220,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 663,
-   "comments": 279,
+   "comments": 281,
    "publishedAt": 1797960092000,
    "isAI": true,
-   "score": 49.9,
+   "score": 49.4,
    "hot": false
   },
   {
@@ -219,12 +233,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 190,
-   "comments": 319,
+   "engagement": 192,
+   "comments": 322,
    "publishedAt": 1798032282000,
    "isAI": true,
-   "score": 49.7,
+   "score": 49.3,
    "hot": true
+  },
+  {
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51027369",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 135,
+   "comments": 133,
+   "publishedAt": 1798052555000,
+   "isAI": true,
+   "score": 49.2,
+   "hot": false
   },
   {
    "title": "컴퓨터 과학계를 뒤흔든 지수 시간 가설의 반증",
@@ -237,22 +265,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.7,
+   "score": 49.2,
    "hot": true
   },
   {
-   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51027369",
-   "source": "Hacker News",
+   "title": "정답 데이터 500개로 나만의 의사결정 모델을 학습시키는 방법",
+   "url": "https://news.hada.io/topic?id=39609&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "콘텐츠 검토, 보안 점검, 고객 문의 분류처럼 같은 판단을 대량으로 반복하는 업무에서는 범용 LLM 대신 업무에 특화된 의사결정 모델(Decision Model) 을 직접 학습시키는 것이 유리할 수 있음 의사결정 모델은 자유 형식의 텍스트를 생성하는 대신 주어진 선택지별로 정답일 확률을 반환하는 일종의 범용 분류기로, OpenRouter 전체 요청의 21% 를 차지할 정도로 빠르게 성장 같은 객관식 질문에 Gemma 4 31B는 171개 토큰을 생성했지만, 이를 기반으로 만든 의사결정 모델 linden-1은 출력 토큰 0개 로 각 ",
+   "publishedAt": 1798083709000,
+   "source": "GeekNews",
    "sourceType": "community",
-   "lang": "en",
-   "engagement": 133,
-   "comments": 133,
-   "publishedAt": 1798052555000,
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
    "isAI": true,
-   "score": 49.6,
-   "hot": false
+   "score": 49,
+   "hot": true
   },
   {
    "title": "Ask HN: DeepSeek 하네스를 써보니 어떠셨나요?",
@@ -265,7 +293,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.5,
+   "score": 49,
    "hot": true
   },
   {
@@ -275,11 +303,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 204,
+   "engagement": 205,
    "comments": 123,
    "publishedAt": 1798025379000,
    "isAI": true,
-   "score": 49.4,
+   "score": 48.9,
    "hot": true
   },
   {
@@ -293,7 +321,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49,
+   "score": 48.5,
    "hot": true
   },
   {
@@ -307,21 +335,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49,
-   "hot": true
-  },
-  {
-   "title": "Opus 5.6, Opus 5.5를 제치고 ‘가르치려 드는 말투’ 1위",
-   "url": "https://news.hada.io/topic?id=39604&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Jev 1.14가 두 모델의 답변 중 어느 쪽이 더 가르치려 드는 말투 인지 비교한 Elo 순위에서 Opus 5.6이 1위를 차지함 비교 71건을 바탕으로 추정한 Opus 5.6과 5.5의 Elo 점수 차이의 95% 부트스트랩 신뢰구간은 −0.3~+66.1점으로, 0을 근소하게 포함함 전반적인 성능이 좋은 모델 중 OpenAI와 Gemini는 가르치려 드는 경향이 약하고 Anthropic은 강한 편 다만 Jev가 답변 700개를 개별 평가 했을 때는 ‘가벼운 훈계조’ 항목에서조차 0.5점을 넘긴 답변이 하나도 없었음 Astra 6.",
-   "publishedAt": 1798079881000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 49,
+   "score": 48.5,
    "hot": true
   },
   {
@@ -335,8 +349,36 @@
    "comments": 259,
    "publishedAt": 1797967688000,
    "isAI": true,
-   "score": 48.8,
+   "score": 48.4,
    "hot": false
+  },
+  {
+   "title": "Opus 5.6, Opus 5.5를 제치고 ‘가르치려 드는 말투’ 1위",
+   "url": "https://news.hada.io/topic?id=39604&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Jev 1.14가 두 모델의 답변 중 어느 쪽이 더 가르치려 드는 말투 인지 비교한 Elo 순위에서 Opus 5.6이 1위를 차지함 비교 71건을 바탕으로 추정한 Opus 5.6과 5.5의 Elo 점수 차이의 95% 부트스트랩 신뢰구간은 −0.3~+66.1점으로, 0을 근소하게 포함함 전반적인 성능이 좋은 모델 중 OpenAI와 Gemini는 가르치려 드는 경향이 약하고 Anthropic은 강한 편 다만 Jev가 답변 700개를 개별 평가 했을 때는 ‘가벼운 훈계조’ 항목에서조차 0.5점을 넘긴 답변이 하나도 없었음 Astra 6.",
+   "publishedAt": 1798079881000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 48.4,
+   "hot": true
+  },
+  {
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51025260",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 329,
+   "comments": 128,
+   "publishedAt": 1798043360000,
+   "isAI": false,
+   "score": 48.3,
+   "hot": true
   },
   {
    "title": "Google got Gemini back to the frontier",
@@ -345,11 +387,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 480,
+   "engagement": 481,
    "comments": 253,
    "publishedAt": 1797968855000,
    "isAI": true,
-   "score": 48.7,
+   "score": 48.3,
    "hot": false
   },
   {
@@ -363,22 +405,8 @@
    "comments": 532,
    "publishedAt": 1797963238000,
    "isAI": true,
-   "score": 48.7,
+   "score": 48.3,
    "hot": false
-  },
-  {
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51025260",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 321,
-   "comments": 130,
-   "publishedAt": 1798043360000,
-   "isAI": false,
-   "score": 48.6,
-   "hot": true
   },
   {
    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
@@ -391,7 +419,7 @@
    "comments": 127,
    "publishedAt": 1797976953000,
    "isAI": true,
-   "score": 48.4,
+   "score": 48,
    "hot": false
   },
   {
@@ -405,7 +433,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.4,
+   "score": 47.9,
    "hot": true
   },
   {
@@ -419,7 +447,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.3,
+   "score": 47.8,
    "hot": true
   },
   {
@@ -433,7 +461,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.3,
+   "score": 47.8,
    "hot": true
   },
   {
@@ -447,7 +475,7 @@
    "comments": 651,
    "publishedAt": 1797905896000,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.6,
    "hot": false
   },
   {
@@ -461,7 +489,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.4,
    "hot": true
   },
   {
@@ -475,7 +503,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.4,
+   "hot": true
+  },
+  {
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51019266",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 215,
+   "comments": 181,
+   "publishedAt": 1798008037000,
+   "isAI": true,
+   "score": 47.1,
    "hot": true
   },
   {
@@ -489,35 +531,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.5,
-   "hot": true
-  },
-  {
-   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51019266",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 212,
-   "comments": 179,
-   "publishedAt": 1798008037000,
-   "isAI": true,
-   "score": 47.4,
-   "hot": true
-  },
-  {
-   "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
-   "url": "https://news.hada.io/topic?id=39584&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Anthropic에서 겪은 품질 저하가 OpenAI에도 옮았는지 확인하려고 Daybreak Blue로 크리스마스 테마 미니 CTF 를 테스트해 봄 Daybreak 를 켰는데도 6.1-Sol은 2번 문제의 XOR ‘암호화’를 풀어 달라는 요청을 거절함 3번 문제의 Go 바이너리에서는 sbox 와 rkeys 라는 심벌 이름만 보고 플래그를 얻는 데 암호 분석이 필요한지 확인조차 하지 않은 채 분석을 중단함 이런 상황에 지칠 대로 지쳤으며, 억만장자들이 불법으로 만들기 전에 응답 거부 성향을 제거한 모델 을 미리 내려받으라고 권함",
-   "publishedAt": 1798069172000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 47.4,
+   "score": 47,
    "hot": true
   },
   {
@@ -531,21 +545,7 @@
    "comments": 12,
    "publishedAt": 1798046115000,
    "isAI": true,
-   "score": 46.6,
-   "hot": false
-  },
-  {
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "url": "https://news.ycombinator.com/item?id=51010557",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51010557",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 349,
-   "comments": 185,
-   "publishedAt": 1797962400000,
-   "isAI": true,
-   "score": 45.8,
+   "score": 46.1,
    "hot": false
   },
   {
@@ -559,7 +559,21 @@
    "comments": 141,
    "publishedAt": 1797906342000,
    "isAI": true,
-   "score": 45.8,
+   "score": 45.5,
+   "hot": false
+  },
+  {
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51010557",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 350,
+   "comments": 185,
+   "publishedAt": 1797962400000,
+   "isAI": true,
+   "score": 45.4,
    "hot": false
   },
   {
@@ -569,11 +583,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 114,
+   "engagement": 115,
    "comments": 25,
    "publishedAt": 1798030694000,
    "isAI": true,
-   "score": 45.4,
+   "score": 45,
    "hot": false
   },
   {
@@ -583,11 +597,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 601,
-   "comments": 312,
+   "engagement": 603,
+   "comments": 313,
    "publishedAt": 1797971855000,
    "isAI": false,
-   "score": 44.7,
+   "score": 44.4,
    "hot": false
   },
   {
@@ -598,10 +612,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 868,
-   "comments": 720,
+   "comments": 721,
    "publishedAt": 1797946706000,
    "isAI": false,
-   "score": 44.6,
+   "score": 44.2,
    "hot": false
   },
   {
@@ -615,7 +629,7 @@
    "comments": 163,
    "publishedAt": 1797973353000,
    "isAI": true,
-   "score": 44.5,
+   "score": 44.1,
    "hot": false
   },
   {
@@ -629,8 +643,22 @@
    "comments": 267,
    "publishedAt": 1797882757000,
    "isAI": true,
-   "score": 44.3,
+   "score": 43.9,
    "hot": false
+  },
+  {
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51028154",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 157,
+   "comments": 39,
+   "publishedAt": 1798056131000,
+   "isAI": false,
+   "score": 43.7,
+   "hot": true
   },
   {
    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
@@ -643,8 +671,8 @@
    "comments": 50,
    "publishedAt": 1798001061000,
    "isAI": false,
-   "score": 44.1,
-   "hot": true
+   "score": 43.7,
+   "hot": false
   },
   {
    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -657,22 +685,8 @@
    "comments": 116,
    "publishedAt": 1797898179000,
    "isAI": true,
-   "score": 44,
+   "score": 43.7,
    "hot": false
-  },
-  {
-   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51028154",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 151,
-   "comments": 38,
-   "publishedAt": 1798056131000,
-   "isAI": false,
-   "score": 43.9,
-   "hot": true
   },
   {
    "title": "Animating worlds",
@@ -685,7 +699,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 43.7,
+   "score": 43.3,
    "hot": false
   },
   {
@@ -699,7 +713,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 43.7,
+   "score": 43.3,
    "hot": false
   },
   {
@@ -710,10 +724,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 225,
-   "comments": 85,
+   "comments": 86,
    "publishedAt": 1797969389000,
    "isAI": true,
-   "score": 43.5,
+   "score": 43.1,
    "hot": false
   },
   {
@@ -727,7 +741,7 @@
    "comments": 101,
    "publishedAt": 1797962205000,
    "isAI": true,
-   "score": 43.1,
+   "score": 42.7,
    "hot": false
   },
   {
@@ -741,7 +755,7 @@
    "comments": 484,
    "publishedAt": 1797864465000,
    "isAI": true,
-   "score": 42.6,
+   "score": 42.3,
    "hot": false
   },
   {
@@ -755,7 +769,7 @@
    "comments": 922,
    "publishedAt": 1797810636000,
    "isAI": true,
-   "score": 42.3,
+   "score": 42,
    "hot": false
   },
   {
@@ -769,22 +783,8 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 41.8,
+   "score": 41.5,
    "hot": false
-  },
-  {
-   "title": "의사결정 모델은 직접 학습시키는 편이 나을 것이다",
-   "url": "https://news.hada.io/topic?id=39609&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "콘텐츠 검토나 보안 점검처럼 같은 판단을 대량으로 반복하는 업무라면, 기존 의사결정 모델의 가중치는 고정하고 답을 보정하는 작은 층 만 직접 학습시킬 수 있음 의사결정 모델은 전통적인 분류기의 연장선에 있는 모델로, 자유 형식의 텍스트 대신 선택지별로 정답일 확률을 반환함 Gradiated의 linden-1은 입력 처리 직후 다음 토큰의 확률 분포에서 선택지를 가리키는 문자의 확률만 추려 합이 1이 되도록 조정하므로 답변을 한 토큰씩 생성할 필요가 없음 Gradiated가 선택한 벤치마크에서 기반 모델인 KnowLine-31B는 이",
-   "publishedAt": 1798083709000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 41.6,
-   "hot": true
   },
   {
    "title": "Ask HN: 몇 년에 걸쳐 깨우친 내용이 한 페이지에 담긴 책이 있나요?",
@@ -797,7 +797,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.6,
+   "score": 41.1,
    "hot": true
   },
   {
@@ -811,7 +811,7 @@
    "comments": 38,
    "publishedAt": 1798011841000,
    "isAI": false,
-   "score": 41.3,
+   "score": 40.9,
    "hot": true
   },
   {
@@ -825,7 +825,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.6,
    "hot": true
   },
   {
@@ -839,21 +839,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.7,
-   "hot": true
-  },
-  {
-   "title": "Zotero 11 - 여러 창과 라이브러리 탭 지원, 복합 검색과 인용 쪽수 자동 제안",
-   "url": "https://news.hada.io/topic?id=39599&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Zotero 팀이 참고문헌 관리 도구 Zotero 11 을 출시해 프로젝트별로 창을 나누거나 한 창에 여러 라이브러리 탭을 열 수 있게 됨 빠른 검색창에서 저자, 태그, 날짜 범위 등 여러 조건을 조합할 수 있고, Zotero가 인식한 조건을 입력 즉시 강조 표시함 리더에 열어 둔 문서를 인용할 때 현재 보고 있는 쪽수를 자동으로 제안하며, 날짜 범위와 대략적인 날짜, 기원전 날짜도 인용에 쓸 수 있음 Zotero 자체 테스트에서 항목 5만 개짜리 라이브러리의 로딩 속도는 2배로 빨라졌고, 앱 시작 시 메모리 사용량은 최대 30% ",
-   "publishedAt": 1798076246000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 40.7,
+   "score": 40.3,
    "hot": true
   },
   {
@@ -867,8 +853,22 @@
    "comments": 422,
    "publishedAt": 1797861481000,
    "isAI": true,
-   "score": 40.4,
+   "score": 40.2,
    "hot": false
+  },
+  {
+   "title": "Zotero 11 - 여러 창과 라이브러리 탭 지원, 복합 검색과 인용 쪽수 자동 제안",
+   "url": "https://news.hada.io/topic?id=39599&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Zotero 팀이 참고문헌 관리 도구 Zotero 11 을 출시해 프로젝트별로 창을 나누거나 한 창에 여러 라이브러리 탭을 열 수 있게 됨 빠른 검색창에서 저자, 태그, 날짜 범위 등 여러 조건을 조합할 수 있고, Zotero가 인식한 조건을 입력 즉시 강조 표시함 리더에 열어 둔 문서를 인용할 때 현재 보고 있는 쪽수를 자동으로 제안하며, 날짜 범위와 대략적인 날짜, 기원전 날짜도 인용에 쓸 수 있음 Zotero 자체 테스트에서 항목 5만 개짜리 라이브러리의 로딩 속도는 2배로 빨라졌고, 앱 시작 시 메모리 사용량은 최대 30% ",
+   "publishedAt": 1798076246000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 40.2,
+   "hot": true
   },
   {
    "title": "HatchZip - 대용량 압축 파일을 풀면서 원본이 차지한 공간을 재사용하는 도구",
@@ -881,7 +881,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.2,
+   "score": 39.8,
    "hot": true
   },
   {
@@ -895,7 +895,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.1,
+   "score": 39.7,
    "hot": true
   },
   {
@@ -909,21 +909,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40,
+   "score": 39.6,
    "hot": true
   },
   {
-   "title": "An update on OpenAI’s approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-   "publishedAt": 1797940800000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50976255",
+   "source": "Hacker News",
+   "sourceType": "community",
    "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
+   "engagement": 1659,
+   "comments": 656,
+   "publishedAt": 1797770243000,
    "isAI": true,
-   "score": 39.5,
+   "score": 39.2,
    "hot": false
   },
   {
@@ -937,21 +937,21 @@
    "comments": 77,
    "publishedAt": 1797910421000,
    "isAI": true,
-   "score": 39.4,
+   "score": 39.1,
    "hot": false
   },
   {
-   "title": "Block Anthropic traffic from your websites",
-   "url": "https://github.com/LEXUGE/robotic",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50976255",
-   "source": "Hacker News",
-   "sourceType": "community",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "publishedAt": 1797940800000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
    "lang": "en",
-   "engagement": 1659,
-   "comments": 656,
-   "publishedAt": 1797770243000,
+   "engagement": null,
+   "baseWeight": 50,
    "isAI": true,
-   "score": 39.4,
+   "score": 39.1,
    "hot": false
   },
   {
@@ -961,11 +961,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 127,
+   "engagement": 128,
    "comments": 17,
    "publishedAt": 1798029231000,
    "isAI": false,
-   "score": 39.3,
+   "score": 39,
    "hot": false
   },
   {
@@ -979,7 +979,7 @@
    "comments": 92,
    "publishedAt": 1797878423000,
    "isAI": true,
-   "score": 39.1,
+   "score": 38.9,
    "hot": false
   },
   {
@@ -993,7 +993,7 @@
    "comments": 6,
    "publishedAt": 1797885925000,
    "isAI": false,
-   "score": 38.9,
+   "score": 38.6,
    "hot": false
   },
   {
@@ -1003,13 +1003,27 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 2942,
+   "engagement": 2943,
    "comments": 969,
    "publishedAt": 1797689184000,
    "isAI": true,
-   "score": 38.2,
+   "score": 38.1,
    "hot": false,
    "lastWeekRank": 1
+  },
+  {
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50999769",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 561,
+   "comments": 829,
+   "publishedAt": 1797898964000,
+   "isAI": false,
+   "score": 37.4,
+   "hot": false
   },
   {
    "title": "I got a live feed of everyone's Gemini chat titles",
@@ -1021,20 +1035,6 @@
    "engagement": 853,
    "comments": 248,
    "publishedAt": 1797796325000,
-   "isAI": true,
-   "score": 37.6,
-   "hot": false
-  },
-  {
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "publishedAt": 1798064378000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
    "isAI": true,
    "score": 37.4,
    "hot": false
@@ -1050,7 +1050,7 @@
    "comments": 101,
    "publishedAt": 1797868202000,
    "isAI": true,
-   "score": 37.2,
+   "score": 37,
    "hot": false
   },
   {
@@ -1064,7 +1064,7 @@
    "comments": 170,
    "publishedAt": 1797861381000,
    "isAI": true,
-   "score": 37.2,
+   "score": 37,
    "hot": false
   },
   {
@@ -1078,22 +1078,22 @@
    "comments": 540,
    "publishedAt": 1797696891000,
    "isAI": true,
-   "score": 37.2,
+   "score": 37,
    "hot": false,
    "lastWeekRank": 2
   },
   {
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50999769",
-   "source": "Hacker News",
-   "sourceType": "community",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "publishedAt": 1798064378000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
    "lang": "en",
-   "engagement": 514,
-   "comments": 787,
-   "publishedAt": 1797898964000,
-   "isAI": false,
-   "score": 37.1,
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 37,
    "hot": false
   },
   {
@@ -1107,7 +1107,7 @@
    "comments": 222,
    "publishedAt": 1797813677000,
    "isAI": true,
-   "score": 36.9,
+   "score": 36.7,
    "hot": false
   },
   {
@@ -1121,7 +1121,7 @@
    "comments": 136,
    "publishedAt": 1797816652000,
    "isAI": true,
-   "score": 36.8,
+   "score": 36.6,
    "hot": false
   },
   {
@@ -1135,7 +1135,7 @@
    "comments": 280,
    "publishedAt": 1797814208000,
    "isAI": true,
-   "score": 36.8,
+   "score": 36.6,
    "hot": false
   },
   {
@@ -1146,24 +1146,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 487,
-   "comments": 134,
+   "comments": 135,
    "publishedAt": 1797891096000,
    "isAI": false,
-   "score": 36.2,
-   "hot": false
-  },
-  {
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-   "publishedAt": 1798051870000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 36.1,
+   "score": 36,
    "hot": false
   },
   {
@@ -1177,21 +1163,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 36,
+   "score": 35.7,
    "hot": false
   },
   {
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "publishedAt": 1798049530000,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "publishedAt": 1798051870000,
    "source": "TechCrunch AI",
    "sourceType": "media",
    "lang": "en",
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35.9,
+   "score": 35.7,
    "hot": false
   },
   {
@@ -1205,7 +1191,21 @@
    "comments": 180,
    "publishedAt": 1797875294000,
    "isAI": false,
-   "score": 35.8,
+   "score": 35.6,
+   "hot": false
+  },
+  {
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "publishedAt": 1798049530000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 35.5,
    "hot": false
   },
   {
@@ -1219,7 +1219,7 @@
    "comments": 61,
    "publishedAt": 1797988596000,
    "isAI": false,
-   "score": 35.6,
+   "score": 35.2,
    "hot": false
   },
   {
@@ -1233,7 +1233,7 @@
    "comments": 27,
    "publishedAt": 1797910765000,
    "isAI": true,
-   "score": 35.3,
+   "score": 35,
    "hot": false
   },
   {
@@ -1247,7 +1247,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 35.3,
+   "score": 35,
    "hot": false
   },
   {
@@ -1258,10 +1258,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 991,
-   "comments": 457,
+   "comments": 458,
    "publishedAt": 1797720427000,
    "isAI": true,
-   "score": 34.7,
+   "score": 34.5,
    "hot": false,
    "lastWeekRank": 3
   },
@@ -1276,7 +1276,7 @@
    "comments": 1,
    "publishedAt": 1797880853000,
    "isAI": true,
-   "score": 34.5,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -1290,20 +1290,6 @@
    "comments": 226,
    "publishedAt": 1797818311000,
    "isAI": true,
-   "score": 34.3,
-   "hot": false
-  },
-  {
-   "title": "Meta Spies on Muse Conversations",
-   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50989599",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 502,
-   "comments": 178,
-   "publishedAt": 1797855781000,
-   "isAI": false,
    "score": 34.1,
    "hot": false
   },
@@ -1318,7 +1304,35 @@
    "comments": 99,
    "publishedAt": 1797822548000,
    "isAI": true,
-   "score": 34.1,
+   "score": 33.9,
+   "hot": false
+  },
+  {
+   "title": "\"로그인만 150번 해야\"...37만 공공데이터, AI 활용성 여전히 미흡",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218834",
+   "summary": "공공데이터포털에 등록된 데이터는 37만건에 달하지만 AI가 활용하기에는 여전히 한계가 많다. 단순 개방을 넘어 AI 에이전트의 검색·접근·결합·재사용이 가능하도록 데이터 재정비가 필요하다는 지적이 나왔다.한국지능정보사회진흥원(NIA)은 지난 23일 서울청사에서 세미나를 열고, AI 시대 공공데이터의 발전 방향을 논의했다. 토론에는 박태웅 국가인공지능전략위원회 분과장과 김학래 중앙대학교 교수, 우형제 데이터누리 부대표, 이윤상 빅밸류 이사, 정철현 마커AI 대표가 참여했다.가장 먼저 '복잡한 이용 절차'가 문제로 제기됐다. 박태웅 분",
+   "publishedAt": 1798089674000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.9,
+   "hot": false
+  },
+  {
+   "title": "Meta Spies on Muse Conversations",
+   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50989599",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 502,
+   "comments": 178,
+   "publishedAt": 1797855781000,
+   "isAI": false,
+   "score": 33.8,
    "hot": false
   },
   {
@@ -1332,35 +1346,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.9,
-   "hot": false
-  },
-  {
-   "title": "엔비디아, 올해 AI 생태계에 최소 93조 투자...내년 투자 속도 주목",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218827",
-   "summary": "엔비디아가 올해 AI 생태계를 중심으로 최소 700억달러(약 93조원)를 투자한 것으로 나타났다. 주요 AI 기업들이 칩뿐 아니라 자금 조달까지 엔비디아에 의존하게 된 가운데, 내년에는 엔비디아가 투자 대상을 선별하고 직접적인 자금 지원을 줄일 수 있다는 전망이 나온다.CNBC는 23일(현지시간) 엔비디아가 대규모 지분 투자와 각종 금융 지원을 통해 'AI의 중앙은행(central bank of AI)'이라는 별명까지 얻었다고 소개했다.시장조사업체 딜룸에 따르면 올해 엔비디아가 참여한 기업 투자 라운드는 148건으로, 지난해 97건",
-   "publishedAt": 1798084775000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.8,
-   "hot": false
-  },
-  {
-   "title": "중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218824",
-   "summary": "중국 기업들이 최근 3년간 미국의 수출 규제 대상인 엔비디아 AI 칩과 서버를 5억달러(약 6800억원) 이상 구매하기로 계약한 사실이 기업 공시를 통해 드러났다. 미국이 중국 수출을 승인한 적이 없는 최신 AI 칩의 거래도 공개된 자료에서 확인되는 등 수출 통제의 실효성에 대한 의문이 커지고 있다.CBS는 23일(현지시간) AI를 활용해 중국과 대만 증권거래소의 공시 자료 약 900만페이지를 분석한 결과, 2023년부터 올해 8월까지 엔비디아의 수출 규제 대상 칩과 서버 구매 계약 23건을 확인했다고 전했다.전체 계약액은 5억12",
-   "publishedAt": 1798084019000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.7,
+   "score": 33.6,
    "hot": false
   },
   {
@@ -1374,7 +1360,35 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 33.6,
+   "score": 33.4,
+   "hot": false
+  },
+  {
+   "title": "엔비디아, 올해 AI 생태계에 최소 93조 투자...내년 투자 속도 주목",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218827",
+   "summary": "엔비디아가 올해 AI 생태계를 중심으로 최소 700억달러(약 93조원)를 투자한 것으로 나타났다. 주요 AI 기업들이 칩뿐 아니라 자금 조달까지 엔비디아에 의존하게 된 가운데, 내년에는 엔비디아가 투자 대상을 선별하고 직접적인 자금 지원을 줄일 수 있다는 전망이 나온다.CNBC는 23일(현지시간) 엔비디아가 대규모 지분 투자와 각종 금융 지원을 통해 'AI의 중앙은행(central bank of AI)'이라는 별명까지 얻었다고 소개했다.시장조사업체 딜룸에 따르면 올해 엔비디아가 참여한 기업 투자 라운드는 148건으로, 지난해 97건",
+   "publishedAt": 1798084775000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.4,
+   "hot": false
+  },
+  {
+   "title": "중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218824",
+   "summary": "중국 기업들이 최근 3년간 미국의 수출 규제 대상인 엔비디아 AI 칩과 서버를 5억달러(약 6800억원) 이상 구매하기로 계약한 사실이 기업 공시를 통해 드러났다. 미국이 중국 수출을 승인한 적이 없는 최신 AI 칩의 거래도 공개된 자료에서 확인되는 등 수출 통제의 실효성에 대한 의문이 커지고 있다.CBS는 23일(현지시간) AI를 활용해 중국과 대만 증권거래소의 공시 자료 약 900만페이지를 분석한 결과, 2023년부터 올해 8월까지 엔비디아의 수출 규제 대상 칩과 서버 구매 계약 23건을 확인했다고 전했다.전체 계약액은 5억12",
+   "publishedAt": 1798084019000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -1388,21 +1402,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.5,
-   "hot": false
-  },
-  {
-   "title": "첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218830",
-   "summary": "과학기술정보통신부가 '리더급 국가과학기술자' 17명을 최종 선정했다. AI·로봇 분야 연구자들이 다수 이름을 올렸다.과기정통부는 24일 대한민국 과학기술을 대표하고 세계적 연구·기술혁신을 이끌 리더급 국가과학기술자를 최종 선정했다고 밝혔다.만 55세 이하 산·학·연 연구자를 대상으로 차세대 주력 석학 지원을 위해 올해 처음 도입된 이 제도는 개별 R&D 과제가 아닌 연구자 개인을 지원하는 사람 중심 인재 정책이다. 총 67개 기관에서 158명이 신청했으며 학계 12명, 산업계 3명, 연구계 2명이 최종 선정됐다. 평균 연령은 만 5",
-   "publishedAt": 1798081200000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33.4,
+   "score": 33.1,
    "hot": false
   }
  ]
