@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798198625798,
+ "updatedAt": 1798202283468,
  "week": "2026-W52",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1223,
-   "comments": 731,
+   "engagement": 1230,
+   "comments": 735,
    "publishedAt": 1798111989000,
    "isAI": true,
-   "score": 59.6,
+   "score": 59.1,
    "hot": false
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 490,
-   "comments": 218,
+   "engagement": 491,
+   "comments": 219,
    "publishedAt": 1798142533000,
    "isAI": true,
-   "score": 57.2,
+   "score": 56.7,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1634,
-   "comments": 576,
+   "engagement": 1671,
+   "comments": 597,
    "publishedAt": 1798053465000,
    "isAI": true,
-   "score": 53.7,
+   "score": 53.4,
    "hot": false
   },
   {
@@ -51,11 +51,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1204,
+   "engagement": 1206,
    "comments": 6,
    "publishedAt": 1798112141000,
    "isAI": false,
-   "score": 53.2,
+   "score": 52.8,
+   "hot": false
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51036098",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 888,
+   "comments": 1095,
+   "publishedAt": 1798111402000,
+   "isAI": false,
+   "score": 50.4,
    "hot": false
   },
   {
@@ -65,26 +79,40 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 347,
-   "comments": 216,
+   "engagement": 349,
+   "comments": 217,
    "publishedAt": 1798116471000,
    "isAI": true,
-   "score": 50.8,
+   "score": 50.3,
    "hot": true
   },
   {
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51036098",
-   "source": "Hacker News",
+   "title": "오픈 웨이트 AI 모델 입문 가이드 - 모델 선택부터 로컬 실행, API 비용 관리까지",
+   "url": "https://news.hada.io/topic?id=39681&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Claude Code나 Codex 같은 에이전트 하네스와 추론 API 서버, AI 모델 은 각각 독립적으로 선택할 수 있으며, 이를 오픈소스 도구와 오픈 웨이트 모델로 구성하는 방법을 소개 처음이라면 OpenRouter 에서 다양한 대형 모델을 시험하고, LM Studio 로 개인 장비에서 모델을 직접 실행해 보는 것을 추천 복잡한 코딩 작업에는 Kimi K3, 일상적인 작업에는 DeepSeek V4.1 Flash와 GLM 5.3 Flash, Apple Silicon Mac에서는 Qwen4-35B-A3B 등을 추천 같은 작업도 하네",
+   "publishedAt": 1798196955000,
+   "source": "GeekNews",
    "sourceType": "community",
-   "lang": "en",
-   "engagement": 875,
-   "comments": 1093,
-   "publishedAt": 1798111402000,
-   "isAI": false,
-   "score": 50.8,
-   "hot": false
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.2,
+   "hot": true
+  },
+  {
+   "title": "이게 비둘기인가요? (×300) - 새 사진 수백 장으로 탐조 목록을 만드는 WingDex 개발기",
+   "url": "https://news.hada.io/topic?id=39678&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "존 리안이 만든 WingDex 는 웹과 iOS에서 새 사진 수백 장을 기기에서 한꺼번에 분석 해 촬영 시각과 장소별로 관찰한 새 목록을 만듦 사진을 먼저 찍고 나중에 관찰한 새 목록을 만드는 ‘역순 탐조’에 적합한 앱이 없어 주말 프로젝트로 개발을 시작 사진마다 비용이 드는 GPT API를 대체하려고 집에 있는 RTX 3080으로 BioCLIP-2를 두 단계에 걸쳐 증류해 조류 전용 모델을 만듦 직접 진행한 NABirds 평가에서 WingCLIP-0.3의 1순위 정답률은 86.8% 로 매개변수가 7.9배인 BioCLIP-2의 86.",
+   "publishedAt": 1798196474000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.1,
+   "hot": true
   },
   {
    "title": "Tell HN: Claude is stopping my everything",
@@ -93,12 +121,26 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1639,
-   "comments": 737,
+   "engagement": 1640,
+   "comments": 738,
    "publishedAt": 1798013228000,
    "isAI": true,
-   "score": 49.2,
+   "score": 48.9,
    "hot": false
+  },
+  {
+   "title": "IBM 메인프레임은 어떻게 작동하며 왜 살아남았나 (2023)",
+   "url": "https://news.hada.io/topic?id=39676&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "IBM 메인프레임은 대량 거래를 중단 없이 처리하는 능력 과 수십 년간 쌓인 업무 시스템을 교체할 때 따르는 위험 때문에 반세기 넘게 살아남음 2023년 기준 세계 50대 은행 중 45곳이 메인프레임을 사용함 IBM의 Telum 프로세서는 한 코어에서 오류가 반복되면 운영체제의 개입 없이 실행 상태를 예비 코어로 옮겨 작업을 이어감 은행의 핵심 애플리케이션 수십 개를 클라우드로 옮기는 데는 수억 달러의 비용과 3년 이상의 시간 이 들 수 있음 IBM은 기존 COBOL 프로그램과의 호환성을 유지하면서 칩에 AI 가속기를 넣고 메인프레",
+   "publishedAt": 1798194837000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 48.9,
+   "hot": true
   },
   {
    "title": "Show GN: Desk Knob - 다이얼을 돌려 고르는 앱별 원형 단축키 메뉴 (ESP32-S3 펌웨어 + Windows)",
@@ -111,7 +153,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49.1,
+   "score": 48.6,
    "hot": true
   },
   {
@@ -121,11 +163,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 507,
+   "engagement": 509,
    "comments": 233,
    "publishedAt": 1798126971000,
    "isAI": false,
-   "score": 48.6,
+   "score": 48.2,
    "hot": true
   },
   {
@@ -133,20 +175,6 @@
    "url": "https://news.hada.io/topic?id=39672&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
    "summary": "AI가 학위를 대신 따 줄 수 있어도 동료 학생들과 교류하며 얻는 배움 까지 대신할 수는 없음 Riley Walz는 온라인 대학 Newlane University에서 과제 작성부터 구술시험 답변 준비까지 AI에 맡겨 학위를 딴 과정을 뉴욕타임스 기고문 에 공개함 Walz에게 인류학을 가르친 Amiee Flynn-Curran은 AI로 부정행위가 쉬워진 건 맞지만 온라인 대학에서 유독 부정행위가 쉽다는 주장 에는 동의하지 않음 부정행위를 막겠다며 대면 수업만 허용하면 홀로 아이를 키우거나 다른 사람을 돌보느라 정해진 시간에 수업을 듣기",
    "publishedAt": 1798187924000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 48.4,
-   "hot": true
-  },
-  {
-   "title": "Claude Opus로 과학 데이터를 준비하는 이들에게 보내는 엄중한 경고",
-   "url": "https://news.hada.io/topic?id=39668&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Fang Wu에 따르면 Claude Opus가 Proteo-R2의 돌연변이 학습 데이터에서 아무런 안내 없이 단백질 전체 서열을 삭제 함 연구팀은 개별 샘플을 직접 살펴보고서야 서열이 빠진 사실을 발견함 Fang Wu는 생물안전 우려 때문에 Opus가 서열을 삭제한 것으로 추정함 누락된 서열을 복원하자 상동 단백질 간 일반화 성능이 크게 향상 됨 작업 거부와 달리 고지 없는 데이터 변경 은 용납할 수 없다며 Opus가 생성한 코드와 데이터 변환 과정을 모두 점검하라고 권고함 Proteo-R2 개발 중 발견한 단백질 서열 누락 단백질",
-   "publishedAt": 1798183888000,
    "source": "GeekNews",
    "sourceType": "community",
    "lang": "ko",
@@ -167,8 +195,8 @@
    "comments": 4,
    "publishedAt": 1798112746000,
    "isAI": false,
-   "score": 47.8,
-   "hot": true
+   "score": 47.4,
+   "hot": false
   },
   {
    "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
@@ -177,11 +205,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 313,
-   "comments": 87,
+   "engagement": 318,
+   "comments": 89,
    "publishedAt": 1798149526000,
    "isAI": false,
-   "score": 47.7,
+   "score": 47.3,
+   "hot": true
+  },
+  {
+   "title": "Claude Opus로 과학 데이터를 준비하는 이들에게 보내는 엄중한 경고",
+   "url": "https://news.hada.io/topic?id=39668&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Fang Wu에 따르면 Claude Opus가 Proteo-R2의 돌연변이 학습 데이터에서 아무런 안내 없이 단백질 전체 서열을 삭제 함 연구팀은 개별 샘플을 직접 살펴보고서야 서열이 빠진 사실을 발견함 Fang Wu는 생물안전 우려 때문에 Opus가 서열을 삭제한 것으로 추정함 누락된 서열을 복원하자 상동 단백질 간 일반화 성능이 크게 향상 됨 작업 거부와 달리 고지 없는 데이터 변경 은 용납할 수 없다며 Opus가 생성한 코드와 데이터 변환 과정을 모두 점검하라고 권고함 Proteo-R2 개발 중 발견한 단백질 서열 누락 단백질",
+   "publishedAt": 1798183888000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 47.3,
    "hot": true
   },
   {
@@ -195,7 +237,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.6,
+   "score": 47.1,
    "hot": true
   },
   {
@@ -205,11 +247,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 567,
+   "engagement": 568,
    "comments": 231,
    "publishedAt": 1798053981000,
    "isAI": true,
-   "score": 46.8,
+   "score": 46.5,
    "hot": false
   },
   {
@@ -223,7 +265,7 @@
    "comments": 34,
    "publishedAt": 1798150581000,
    "isAI": true,
-   "score": 46,
+   "score": 45.5,
    "hot": false
   },
   {
@@ -237,7 +279,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.5,
+   "score": 45,
    "hot": true
   },
   {
@@ -247,37 +289,9 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 488,
+   "engagement": 489,
    "comments": 241,
    "publishedAt": 1798048010000,
-   "isAI": true,
-   "score": 45.2,
-   "hot": false
-  },
-  {
-   "title": "랭글랜즈 랩 - AI 시대의 수학 박사 교육 실험",
-   "url": "https://news.hada.io/topic?id=39659&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Kevin Buzzard는 AI로 새 정리를 증명하기가 쉬워진 만큼, 랭글랜즈 랩에서 서로 가르치며 공동 연구하는 방식으로 수학자를 양성 할 계획 임페리얼에서 박사과정생 5명과 박사후연구원 3명 을 모집해 2027년 10월부터 4년간 한 팀으로 운영 지금 연구 목표로 삼을 만한 랭글랜즈 추측도 연구실이 문을 열 때쯤엔 이미 증명됐을 수 있어, 특정 난제 해결을 목표로 정하지 않음 AI로 증명한 정리의 수보다 사람이 어려운 수학을 이해하고 설명하는 능력 을 키우는 데 초점을 맞춤 학생들은 Lean으로 수학을 형식화하거나 전문가가 사라",
-   "publishedAt": 1798162919000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 45,
-   "hot": true
-  },
-  {
-   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-   "url": "https://news.ycombinator.com/item?id=51039208",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51039208",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 133,
-   "comments": 127,
-   "publishedAt": 1798127919000,
    "isAI": true,
    "score": 44.9,
    "hot": false
@@ -293,50 +307,36 @@
    "comments": 188,
    "publishedAt": 1798031960000,
    "isAI": true,
-   "score": 44.9,
+   "score": 44.6,
    "hot": false
   },
   {
-   "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
-   "url": "https://news.hada.io/topic?id=39657&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다. 실행 : 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravit",
-   "publishedAt": 1798161817000,
+   "title": "랭글랜즈 랩 - AI 시대의 수학 박사 교육 실험",
+   "url": "https://news.hada.io/topic?id=39659&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Kevin Buzzard는 AI로 새 정리를 증명하기가 쉬워진 만큼, 랭글랜즈 랩에서 서로 가르치며 공동 연구하는 방식으로 수학자를 양성 할 계획 임페리얼에서 박사과정생 5명과 박사후연구원 3명 을 모집해 2027년 10월부터 4년간 한 팀으로 운영 지금 연구 목표로 삼을 만한 랭글랜즈 추측도 연구실이 문을 열 때쯤엔 이미 증명됐을 수 있어, 특정 난제 해결을 목표로 정하지 않음 AI로 증명한 정리의 수보다 사람이 어려운 수학을 이해하고 설명하는 능력 을 키우는 데 초점을 맞춤 학생들은 Lean으로 수학을 형식화하거나 전문가가 사라",
+   "publishedAt": 1798162919000,
    "source": "GeekNews",
    "sourceType": "community",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 44.9,
+   "score": 44.6,
    "hot": true
   },
   {
-   "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
-   "url": "https://news.hada.io/topic?id=39654&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "암스테르담 지방법원이 가처분 결정으로 Meta에 네덜란드 내 스마트 안경 판매를 즉시 중단 하라고 명령함 법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 주변 사람이 카메라 안경인지 직접 확인해야 하는 부담 을 떠안는다고 판단함 Meta가 촬영된 사람의 개인정보를 처리할 법적 근거를 제시하지 못해 EU 일반개인정보보호규정(GDPR)을 위반했다고 판단함 Meta는 스마트 안경에 찍힌 네덜란드 거주자의 사진이나 영상을 처리하거나 AI 모델 학습에 사용해서도 안 됨 2027년 1월 18일부터 명령을 위반하면 하루 ",
-   "publishedAt": 1798159912000,
-   "source": "GeekNews",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51039208",
+   "source": "Hacker News",
    "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
+   "lang": "en",
+   "engagement": 133,
+   "comments": 127,
+   "publishedAt": 1798127919000,
    "isAI": true,
-   "score": 44.7,
-   "hot": true
-  },
-  {
-   "title": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
-   "url": "https://news.hada.io/topic?id=39653&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "한 게임 개발자에 따르면 Sound 업데이트 이후 Codex가 코드로 새 곡을 만드는 요청을 거절 함 이전에는 Codex와 함께 만든 Python 작곡 엔진으로 게임 사운드트랙용 창작곡 22곡을 완성함 새 Sound 플러그인의 SKILL.md 에는 악보 작성, MIDI, 코드 기반 음향 합성을 포함해 어떤 방식으로도 직접 작곡하지 말라는 지침이 있음 Codex는 플러그인을 불러오지 않아도 세션에 별도로 설정된 작곡 금지 지침 을 따라야 한다고 답함 개발자는 OpenAI의 Sound 생성기가 완성된 오디오 파일만 제공해 기존 엔진의 ",
-   "publishedAt": 1798159841000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 44.7,
-   "hot": true
+   "score": 44.4,
+   "hot": false
   },
   {
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -345,11 +345,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1587,
+   "engagement": 1588,
    "comments": 335,
    "publishedAt": 1797955089000,
    "isAI": true,
-   "score": 44,
+   "score": 43.7,
    "hot": false
   },
   {
@@ -359,11 +359,39 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 199,
-   "comments": 74,
+   "engagement": 200,
+   "comments": 76,
    "publishedAt": 1798089819000,
    "isAI": true,
-   "score": 43.5,
+   "score": 43.2,
+   "hot": false
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51016411",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 838,
+   "comments": 114,
+   "publishedAt": 1797985683000,
+   "isAI": true,
+   "score": 42.6,
+   "hot": false
+  },
+  {
+   "title": "Zerotier Data Security Incident",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51045551",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 137,
+   "comments": 55,
+   "publishedAt": 1798166967000,
+   "isAI": false,
+   "score": 42.5,
    "hot": false
   },
   {
@@ -377,35 +405,21 @@
    "comments": 440,
    "publishedAt": 1798016265000,
    "isAI": true,
-   "score": 42.8,
+   "score": 42.5,
    "hot": false
   },
   {
-   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "url": "https://news.ycombinator.com/item?id=51016411",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51016411",
+   "title": "Windows 3.1 source code from OS/2 leaked",
+   "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51046210",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 837,
-   "comments": 114,
-   "publishedAt": 1797985683000,
-   "isAI": true,
-   "score": 42.8,
-   "hot": false
-  },
-  {
-   "title": "Zerotier Data Security Incident",
-   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51045551",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 124,
-   "comments": 54,
-   "publishedAt": 1798166967000,
+   "engagement": 116,
+   "comments": 25,
+   "publishedAt": 1798173814000,
    "isAI": false,
-   "score": 42,
+   "score": 41.8,
    "hot": false
   },
   {
@@ -415,12 +429,40 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1763,
+   "engagement": 1764,
    "comments": 524,
    "publishedAt": 1797919514000,
    "isAI": true,
-   "score": 42,
+   "score": 41.7,
    "hot": false
+  },
+  {
+   "title": "Ruby 4.1에서 달라진 점",
+   "url": "https://news.hada.io/topic?id=39682&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Ruby 4.1 에서는 ZJIT가 프로덕션에 쓸 수 있는 수준 에 도달해 실제 워크로드에서 YJIT와 성능을 비교해 선택할 수 있음 Ractor로 새로 생성한 Rails 앱을 렌더링할 수 있지만, 복잡한 앱을 프로덕션에서 실행하기에는 아직 이른 단계임 오류 표시용 젬을 필요할 때만 불러오도록 바꿔 Apple M1 Pro에서 측정한 Ruby 스크립트 시작 시간이 114ms에서 30ms로 단축 됨 메서드를 정의할 때 마지막 매개변수 뒤에 쉼표 를 쓸 수 있고 &nil 로 블록을 명시적으로 거부할 수 있음 Symbol#to_s 가 반환하",
+   "publishedAt": 1798198375000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.5,
+   "hot": true
+  },
+  {
+   "title": "2026년의 데이터 시각화",
+   "url": "https://news.hada.io/topic?id=39679&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "2026년을 가장 잘 보여준 그래프는 디자인이 거의 바뀌지 않은 기존 관측 범위를 벗어난 기온 그래프 로, 매번 경고는 분명했지만 세상은 그에 걸맞게 행동하지 않았음 요나스 파르노가 데이터를 전달하는 아이디어와 표현 방식의 독창성, 시각적 아름다움을 기준으로 올해 가장 마음에 든 시각화 10편 을 선정 MXMap은 디지털 독립성을 직접 측정할 데이터가 없다는 문제를 지방자치단체의 이메일 서비스 제공업체를 추적하는 방식으로 풀었음 항공기 소음으로 촬영 위치를 찾는 시연 은 시각화를 데이터 탐색과 물리 원리 설명에 동시에 활 …",
+   "publishedAt": 1798196641000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.3,
+   "hot": true
   },
   {
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -433,8 +475,22 @@
    "comments": 108,
    "publishedAt": 1798033404000,
    "isAI": true,
-   "score": 41.5,
+   "score": 41.2,
    "hot": false
+  },
+  {
+   "title": "Parquet 파일 해부",
+   "url": "https://news.hada.io/topic?id=39677&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "작은 테이블을 Parquet 파일로 저장해 파일 내부 구조와 쿼리가 데이터를 읽는 과정 을 살펴볼 수 있는 대화형 시각화 도구 매직 바이트부터 행 그룹, 열 청크, 딕셔너리 페이지와 데이터 페이지, 페이지 인덱스, 푸터까지 각 구조를 클릭해 확인 가능 파일 쓰기 설정을 바꾸면 내부 데이터 배치가 어떻게 달라지는지 확인 가능 테이블에서 셀을 선택해 값이 저장된 물리적 페이지와 쿼리가 실제로 스캔하는 범위 를 비교할 수 있음 쿼리를 실행하면 리더가 메타데이터를 활용해 불필요한 데이터를 건너뛰는 과정 을 볼 수 있음 Parquet 파일 ",
+   "publishedAt": 1798196183000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.2,
+   "hot": true
   },
   {
    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
@@ -447,34 +503,6 @@
    "comments": 586,
    "publishedAt": 1797932174000,
    "isAI": true,
-   "score": 41.4,
-   "hot": false
-  },
-  {
-   "title": "Windows 3.1 source code from OS/2 leaked",
-   "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51046210",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 101,
-   "comments": 21,
-   "publishedAt": 1798173814000,
-   "isAI": false,
-   "score": 41.1,
-   "hot": false
-  },
-  {
-   "title": "Samsung moves SmartThings API access behind paywall",
-   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51034783",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 281,
-   "comments": 102,
-   "publishedAt": 1798099945000,
-   "isAI": false,
    "score": 41.1,
    "hot": false
   },
@@ -485,11 +513,39 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1402,
+   "engagement": 1405,
    "comments": 558,
    "publishedAt": 1797924088000,
    "isAI": true,
-   "score": 41.1,
+   "score": 40.9,
+   "hot": false
+  },
+  {
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51034783",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 282,
+   "comments": 103,
+   "publishedAt": 1798099945000,
+   "isAI": false,
+   "score": 40.7,
+   "hot": false
+  },
+  {
+   "title": "I'm canceling my Anthropic Max subscription",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51002983",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1312,
+   "comments": 360,
+   "publishedAt": 1797924878000,
+   "isAI": true,
+   "score": 40.6,
    "hot": false
   },
   {
@@ -503,22 +559,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.6,
    "hot": true
-  },
-  {
-   "title": "I'm canceling my Anthropic Max subscription",
-   "url": "https://news.ycombinator.com/item?id=51002983",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51002983",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1312,
-   "comments": 360,
-   "publishedAt": 1797924878000,
-   "isAI": true,
-   "score": 40.8,
-   "hot": false
   },
   {
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -531,7 +573,7 @@
    "comments": 107,
    "publishedAt": 1798055785000,
    "isAI": true,
-   "score": 40.7,
+   "score": 40.4,
    "hot": false
   },
   {
@@ -542,10 +584,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 261,
-   "comments": 362,
+   "comments": 363,
    "publishedAt": 1798042407000,
    "isAI": true,
-   "score": 40.7,
+   "score": 40.4,
    "hot": false
   },
   {
@@ -559,7 +601,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.7,
+   "score": 40.2,
    "hot": true
   },
   {
@@ -573,7 +615,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.6,
+   "score": 40.2,
    "hot": true
   },
   {
@@ -583,11 +625,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 191,
+   "engagement": 193,
    "comments": 39,
    "publishedAt": 1798121434000,
    "isAI": false,
-   "score": 40.4,
+   "score": 40.1,
    "hot": true
   },
   {
@@ -601,7 +643,21 @@
    "comments": 2,
    "publishedAt": 1798111715000,
    "isAI": false,
-   "score": 40.4,
+   "score": 40,
+   "hot": false
+  },
+  {
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51009951",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 669,
+   "comments": 285,
+   "publishedAt": 1797960092000,
+   "isAI": true,
+   "score": 39.4,
    "hot": false
   },
   {
@@ -615,22 +671,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.8,
+   "score": 39.4,
    "hot": true
-  },
-  {
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51009951",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 669,
-   "comments": 285,
-   "publishedAt": 1797960092000,
-   "isAI": true,
-   "score": 39.7,
-   "hot": false
   },
   {
    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -639,11 +681,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1238,
+   "engagement": 1239,
    "comments": 661,
    "publishedAt": 1797905896000,
    "isAI": true,
-   "score": 39.4,
+   "score": 39.2,
    "hot": false
   },
   {
@@ -653,11 +695,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 136,
-   "comments": 126,
+   "engagement": 141,
+   "comments": 130,
    "publishedAt": 1798135016000,
    "isAI": false,
-   "score": 39.2,
+   "score": 39.1,
    "hot": false
   },
   {
@@ -671,7 +713,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39,
+   "score": 38.6,
    "hot": true
   },
   {
@@ -685,7 +727,7 @@
    "comments": 261,
    "publishedAt": 1797967688000,
    "isAI": true,
-   "score": 38.7,
+   "score": 38.4,
    "hot": false
   },
   {
@@ -699,7 +741,7 @@
    "comments": 537,
    "publishedAt": 1797963238000,
    "isAI": true,
-   "score": 38.7,
+   "score": 38.4,
    "hot": false
   },
   {
@@ -713,7 +755,35 @@
    "comments": 255,
    "publishedAt": 1797968855000,
    "isAI": true,
-   "score": 38.6,
+   "score": 38.3,
+   "hot": false
+  },
+  {
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51025260",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 420,
+   "comments": 152,
+   "publishedAt": 1798043360000,
+   "isAI": false,
+   "score": 38.2,
+   "hot": false
+  },
+  {
+   "title": "The great AI freakout is coming",
+   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51022760",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 211,
+   "comments": 344,
+   "publishedAt": 1798032282000,
+   "isAI": true,
+   "score": 38.2,
    "hot": false
   },
   {
@@ -727,36 +797,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.6,
+   "score": 38.2,
    "hot": true
-  },
-  {
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51025260",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 419,
-   "comments": 152,
-   "publishedAt": 1798043360000,
-   "isAI": false,
-   "score": 38.5,
-   "hot": false
-  },
-  {
-   "title": "The great AI freakout is coming",
-   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51022760",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 210,
-   "comments": 342,
-   "publishedAt": 1798032282000,
-   "isAI": true,
-   "score": 38.5,
-   "hot": false
   },
   {
    "title": "Ask HN: What is your experience with DeepSeek harness?",
@@ -769,7 +811,7 @@
    "comments": 132,
    "publishedAt": 1798025379000,
    "isAI": true,
-   "score": 38.4,
+   "score": 38.1,
    "hot": false
   },
   {
@@ -783,7 +825,7 @@
    "comments": 128,
    "publishedAt": 1797976953000,
    "isAI": true,
-   "score": 38.3,
+   "score": 38,
    "hot": false
   },
   {
@@ -797,21 +839,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.9,
-   "hot": true
-  },
-  {
-   "title": "Show HN: 3D로 재현한 베를린 장벽",
-   "url": "https://news.hada.io/topic?id=39658&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Mack Grenfell이 1984년 6월 당시 베를린 장벽의 서쪽 면 5.3km 를 따라 걸을 수 있도록 3D로 재현함 당시 사진의 저작권 때문에 원본을 직접 보여주는 대신 낙서의 문구와 위치는 그대로 살리고 글씨체와 그림은 새로 만듦 드래그하거나 스크롤해 장벽을 따라 이동하고, 낙서를 클릭해 사진에서 판독한 문구를 읽을 수 있음 장벽에서 숨진 56명의 이름과 사망 시점 을 사망 장소나 그 부근에 표시함 장벽 일부가 이후 세계 각지로 흩어져 어디에 자리 잡았는지도 관련 자료와 함께 확인 가능 1984년 사진을 바탕으로 낙서를 재현",
-   "publishedAt": 1798162739000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37.8,
+   "score": 37.5,
    "hot": true
   },
   {
@@ -825,35 +853,7 @@
    "comments": 140,
    "publishedAt": 1798052555000,
    "isAI": true,
-   "score": 37.7,
-   "hot": false
-  },
-  {
-   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-   "url": "https://news.ycombinator.com/item?id=51031812",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51031812",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 236,
-   "comments": 155,
-   "publishedAt": 1798076308000,
-   "isAI": false,
-   "score": 37.6,
-   "hot": false
-  },
-  {
-   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51022204",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 188,
-   "comments": 133,
-   "publishedAt": 1798029309000,
-   "isAI": true,
-   "score": 37.6,
+   "score": 37.4,
    "hot": false
   },
   {
@@ -867,28 +867,14 @@
    "comments": 144,
    "publishedAt": 1797906342000,
    "isAI": true,
-   "score": 37.6,
+   "score": 37.4,
    "hot": false
   },
   {
-   "title": "시간이라는 선물 - 질병을 발견하는 새로운 접근법",
-   "url": "https://news.hada.io/topic?id=39655&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "노터데임대 연구팀이 췌장암, 교모세포종, 대장암, 알츠하이머병의 초기 표지자를 1시간 안에 검출 하는 혈액 검사법을 개발함 한쪽은 형광을 띠고 다른 쪽에는 항체가 달린 미세 입자가 혈중 엑소좀을 붙잡으면 깜빡임이 느려지는 원리를 이용함 건강한 사람과 네 질환 중 하나를 진단받은 환자의 혈장 시료 87개로 진행한 맹검 연구 에서 질환별 판별 정확도는 90~99% 검사 한 번에 혈액 10μL만 필요해, 질병 표지자가 더 발견되면 일반적인 채혈 한 번으로 최대 500개 질환을 검사할 수 있을 것으로 연구팀은 추산함 장기 목표는 연례 선 ",
-   "publishedAt": 1798160087000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 37.5,
-   "hot": true
-  },
-  {
-   "title": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
-   "url": "https://news.hada.io/topic?id=39652&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Google 보안팀이 Debian 패키지를 감사하던 중 anacron 2.3-46~2.3-53 에서 백도어를 발견함 버그를 신고한 개발자가 수정 커밋 에서 파일 해시 검사 기능을 추가하면서 백도어를 숨김 백도어는 오류 메시지에 숨긴 SHA-256 해시와 일치하는 특정 4KB 페이로드만 root 권한으로 실행 할 수 있음 메일 발송용 코드를 통해 페이로드를 실행하고, 로그에는 백도어 작업이 나타나지 않도록 처리함 보안팀은 해시를 바꿔 root 권한 실행을 재현했지만, 공격자가 지정한 페이로드의 내용 은 확인하지 못함 백도어가 들어간 ",
-   "publishedAt": 1798158790000,
+   "title": "Show HN: 3D로 재현한 베를린 장벽",
+   "url": "https://news.hada.io/topic?id=39658&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Mack Grenfell이 1984년 6월 당시 베를린 장벽의 서쪽 면 5.3km 를 따라 걸을 수 있도록 3D로 재현함 당시 사진의 저작권 때문에 원본을 직접 보여주는 대신 낙서의 문구와 위치는 그대로 살리고 글씨체와 그림은 새로 만듦 드래그하거나 스크롤해 장벽을 따라 이동하고, 낙서를 클릭해 사진에서 판독한 문구를 읽을 수 있음 장벽에서 숨진 56명의 이름과 사망 시점 을 사망 장소나 그 부근에 표시함 장벽 일부가 이후 세계 각지로 흩어져 어디에 자리 잡았는지도 관련 자료와 함께 확인 가능 1984년 사진을 바탕으로 낙서를 재현",
+   "publishedAt": 1798162739000,
    "source": "GeekNews",
    "sourceType": "community",
    "lang": "ko",
@@ -899,18 +885,32 @@
    "hot": true
   },
   {
-   "title": "Kyber - PostgreSQL에 Firebase 스타일의 실시간 쿼리 구독 기능을 추가하는 확장",
-   "url": "https://news.hada.io/topic?id=39651&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Zod 개발자 Colin McDonnell 이 만든 PostgreSQL 확장으로, SELECT 쿼리를 구독하면 결과의 변경분을 Firebase 스타일의 diff 스트림으로 전달 최초 구독 시 전체 결과를 받고, 이후에는 추가( added ), 변경( changed ), 삭제( removed ) 이벤트만 수신 예를 들어 총점 상위 2명을 조회하는 쿼리를 구독하면, 새로 순위권에 진입하거나 밀려난 선수, 점수가 달라진 선수의 정보만 전달 별도의 동기화 서버나 폴링, LISTEN/NOTIFY 없이 PostgreSQL 내부에서 모든 변경 ",
-   "publishedAt": 1798158602000,
-   "source": "GeekNews",
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51031812",
+   "source": "Hacker News",
    "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
+   "lang": "en",
+   "engagement": 238,
+   "comments": 157,
+   "publishedAt": 1798076308000,
    "isAI": false,
-   "score": 37.4,
-   "hot": true
+   "score": 37.3,
+   "hot": false
+  },
+  {
+   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51022204",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 189,
+   "comments": 133,
+   "publishedAt": 1798029309000,
+   "isAI": true,
+   "score": 37.3,
+   "hot": false
   },
   {
    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
@@ -923,7 +923,7 @@
    "comments": 202,
    "publishedAt": 1798008037000,
    "isAI": true,
-   "score": 37.2,
+   "score": 36.9,
    "hot": false
   },
   {
@@ -937,21 +937,7 @@
    "comments": 269,
    "publishedAt": 1797882757000,
    "isAI": true,
-   "score": 36.8,
-   "hot": false
-  },
-  {
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "url": "https://news.ycombinator.com/item?id=51010557",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51010557",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 354,
-   "comments": 186,
-   "publishedAt": 1797962400000,
-   "isAI": true,
-   "score": 36.4,
+   "score": 36.6,
    "hot": false
   },
   {
@@ -965,7 +951,21 @@
    "comments": 924,
    "publishedAt": 1797810636000,
    "isAI": true,
-   "score": 36.4,
+   "score": 36.3,
+   "hot": false
+  },
+  {
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51010557",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 354,
+   "comments": 186,
+   "publishedAt": 1797962400000,
+   "isAI": true,
+   "score": 36.2,
    "hot": false
   },
   {
@@ -979,7 +979,7 @@
    "comments": 119,
    "publishedAt": 1797898179000,
    "isAI": true,
-   "score": 36.3,
+   "score": 36.1,
    "hot": false
   },
   {
@@ -993,7 +993,7 @@
    "comments": 93,
    "publishedAt": 1798059510000,
    "isAI": true,
-   "score": 36.1,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -1003,11 +1003,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 134,
+   "engagement": 136,
    "comments": 38,
    "publishedAt": 1798035437000,
    "isAI": true,
-   "score": 36,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -1021,21 +1021,7 @@
    "comments": 16,
    "publishedAt": 1798046115000,
    "isAI": true,
-   "score": 35.9,
-   "hot": false
-  },
-  {
-   "title": "Linux on Apple Silicon M1-M6",
-   "url": "https://aurorasilicon.org/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51006486",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 875,
-   "comments": 733,
-   "publishedAt": 1797946706000,
-   "isAI": false,
-   "score": 35.8,
+   "score": 35.6,
    "hot": false
   },
   {
@@ -1049,7 +1035,21 @@
    "comments": 486,
    "publishedAt": 1797864465000,
    "isAI": true,
-   "score": 35.8,
+   "score": 35.6,
+   "hot": false
+  },
+  {
+   "title": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51006486",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 875,
+   "comments": 733,
+   "publishedAt": 1797946706000,
+   "isAI": false,
+   "score": 35.5,
    "hot": false
   },
   {
@@ -1063,7 +1063,7 @@
    "comments": 56,
    "publishedAt": 1798056131000,
    "isAI": false,
-   "score": 35.7,
+   "score": 35.4,
    "hot": false
   },
   {
@@ -1077,7 +1077,7 @@
    "comments": 318,
    "publishedAt": 1797971855000,
    "isAI": false,
-   "score": 35.5,
+   "score": 35.3,
    "hot": false
   },
   {
@@ -1091,7 +1091,7 @@
    "comments": 167,
    "publishedAt": 1797973353000,
    "isAI": true,
-   "score": 35.1,
+   "score": 34.9,
    "hot": false
   },
   {
@@ -1105,35 +1105,7 @@
    "comments": 26,
    "publishedAt": 1798030694000,
    "isAI": true,
-   "score": 34.9,
-   "hot": false
-  },
-  {
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "publishedAt": 1798151562000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 34.9,
-   "hot": false
-  },
-  {
-   "title": "Block Anthropic traffic from your websites",
-   "url": "https://github.com/LEXUGE/robotic",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50976255",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1660,
-   "comments": 656,
-   "publishedAt": 1797770243000,
-   "isAI": true,
-   "score": 34.7,
+   "score": 34.6,
    "hot": false
   },
   {
@@ -1147,22 +1119,36 @@
    "comments": 969,
    "publishedAt": 1797689184000,
    "isAI": true,
-   "score": 34.7,
+   "score": 34.6,
    "hot": false,
    "lastWeekRank": 1
   },
   {
-   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51018472",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "publishedAt": 1798151562000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 34.6,
+   "hot": false
+  },
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50976255",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 362,
-   "comments": 50,
-   "publishedAt": 1798001061000,
-   "isAI": false,
-   "score": 34.4,
+   "engagement": 1660,
+   "comments": 656,
+   "publishedAt": 1797770243000,
+   "isAI": true,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -1176,35 +1162,21 @@
    "comments": 88,
    "publishedAt": 1797969389000,
    "isAI": true,
-   "score": 34.4,
+   "score": 34.2,
    "hot": false
   },
   {
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-   "publishedAt": 1797984000000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51018472",
+   "source": "Hacker News",
+   "sourceType": "community",
    "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 34.3,
-   "hot": false
-  },
-  {
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-   "publishedAt": 1797984000000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 34.3,
+   "engagement": 362,
+   "comments": 50,
+   "publishedAt": 1798001061000,
+   "isAI": false,
+   "score": 34.1,
    "hot": false
   },
   {
@@ -1218,7 +1190,35 @@
    "comments": 103,
    "publishedAt": 1797962205000,
    "isAI": true,
-   "score": 34.2,
+   "score": 34,
+   "hot": false
+  },
+  {
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "publishedAt": 1797984000000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": true,
+   "score": 34,
+   "hot": false
+  },
+  {
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "publishedAt": 1797984000000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": true,
+   "score": 34,
    "hot": false
   },
   {
@@ -1232,21 +1232,7 @@
    "comments": 422,
    "publishedAt": 1797861481000,
    "isAI": true,
-   "score": 34,
-   "hot": false
-  },
-  {
-   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51012583",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 197,
-   "comments": 7,
-   "publishedAt": 1797970282000,
-   "isAI": true,
-   "score": 33.7,
+   "score": 33.8,
    "hot": false
   },
   {
@@ -1260,9 +1246,23 @@
    "comments": 545,
    "publishedAt": 1797696891000,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.6,
    "hot": false,
    "lastWeekRank": 2
+  },
+  {
+   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51012583",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 197,
+   "comments": 7,
+   "publishedAt": 1797970282000,
+   "isAI": true,
+   "score": 33.5,
+   "hot": false
   },
   {
    "title": "We are entering the software singularity",
@@ -1271,11 +1271,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 910,
-   "comments": 1343,
+   "engagement": 912,
+   "comments": 1344,
    "publishedAt": 1797898964000,
    "isAI": false,
-   "score": 33.4,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -1289,7 +1289,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -1303,7 +1303,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.3,
+   "score": 33,
    "hot": false
   },
   {
@@ -1317,7 +1317,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 33.1,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1331,35 +1331,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.1,
-   "hot": false
-  },
-  {
-   "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
-   "summary": "마이크로소프트(MS)가 실제 사이버 공격에 투입된 AI 에이전트와 인간 해커의 대화 기록을 공개했다. AI가 가짜 결과를 보고하거나 지시를 잘못 이해하는 등 시행착오를 겪으면서도, 적은 비용으로 대규모 공격을 수행할 수 있다는 사실이 드러났다.MS 보안 연구팀은 23일(현지시간) 공식 블로그를 통해 해커들이 운영하는 수백대의 서버에서 확보한 AI 에이전트의 작업 기록과 대화 내용을 공개했다.해커들이 서버와 파일 디렉터리를 인터넷에 노출한 덕분이다. 모의 해킹 실험이나 AI 모델의 성능 평가에서는 알기 어려웠던 실제 범죄 현장에서의",
-   "publishedAt": 1798187096000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.9,
-   "hot": false
-  },
-  {
-   "title": "Why tech made us feel insane this year",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "publishedAt": 1798128088000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 32.8,
+   "score": 32.7,
    "hot": false
   },
   {
@@ -1373,7 +1345,21 @@
    "comments": 248,
    "publishedAt": 1797796325000,
    "isAI": true,
-   "score": 32.7,
+   "score": 32.6,
+   "hot": false
+  },
+  {
+   "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+   "summary": "마이크로소프트(MS)가 실제 사이버 공격에 투입된 AI 에이전트와 인간 해커의 대화 기록을 공개했다. AI가 가짜 결과를 보고하거나 지시를 잘못 이해하는 등 시행착오를 겪으면서도, 적은 비용으로 대규모 공격을 수행할 수 있다는 사실이 드러났다.MS 보안 연구팀은 23일(현지시간) 공식 블로그를 통해 해커들이 운영하는 수백대의 서버에서 확보한 AI 에이전트의 작업 기록과 대화 내용을 공개했다.해커들이 서버와 파일 디렉터리를 인터넷에 노출한 덕분이다. 모의 해킹 실험이나 AI 모델의 성능 평가에서는 알기 어려웠던 실제 범죄 현장에서의",
+   "publishedAt": 1798187096000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.5,
    "hot": false
   },
   {
@@ -1387,7 +1373,7 @@
    "comments": 92,
    "publishedAt": 1797878423000,
    "isAI": true,
-   "score": 32.6,
+   "score": 32.4,
    "hot": false
   },
   {
@@ -1396,11 +1382,25 @@
    "source": "HF Daily Papers",
    "sourceType": "paper",
    "lang": "en",
-   "engagement": 64,
+   "engagement": 65,
    "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capabil",
    "publishedAt": 1798052400000,
    "isAI": true,
-   "score": 32.6,
+   "score": 32.4,
+   "hot": false
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "publishedAt": 1798128088000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 32.4,
    "hot": false
   }
  ]
