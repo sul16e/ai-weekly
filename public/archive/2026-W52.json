@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798194967562,
+ "updatedAt": 1798198625798,
  "week": "2026-W52",
  "items": [
   {
@@ -9,12 +9,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1217,
-   "comments": 725,
+   "engagement": 1223,
+   "comments": 731,
    "publishedAt": 1798111989000,
    "isAI": true,
-   "score": 60.2,
-   "hot": true
+   "score": 59.6,
+   "hot": false
   },
   {
    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 487,
-   "comments": 216,
+   "engagement": 490,
+   "comments": 218,
    "publishedAt": 1798142533000,
    "isAI": true,
-   "score": 57.7,
+   "score": 57.2,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1591,
-   "comments": 552,
+   "engagement": 1634,
+   "comments": 576,
    "publishedAt": 1798053465000,
    "isAI": true,
-   "score": 53.9,
+   "score": 53.7,
    "hot": false
   },
   {
@@ -55,8 +55,8 @@
    "comments": 6,
    "publishedAt": 1798112141000,
    "isAI": false,
-   "score": 53.7,
-   "hot": true
+   "score": 53.2,
+   "hot": false
   },
   {
    "title": "OpenAI has banned composing music in Codex",
@@ -69,7 +69,7 @@
    "comments": 216,
    "publishedAt": 1798116471000,
    "isAI": true,
-   "score": 51.3,
+   "score": 50.8,
    "hot": true
   },
   {
@@ -79,26 +79,12 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 854,
-   "comments": 1089,
+   "engagement": 875,
+   "comments": 1093,
    "publishedAt": 1798111402000,
    "isAI": false,
-   "score": 51.1,
-   "hot": true
-  },
-  {
-   "title": "Show GN: Desk Knob - 다이얼을 돌려 고르는 앱별 원형 단축키 메뉴 (ESP32-S3 펌웨어 + Windows)",
-   "url": "https://news.hada.io/topic?id=39674&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "개발 취지: 처음 접근은 엑셀의 좌/우 스크롤을 해야 하는 경우가 꽤 있는데, 마우스로 하기에는 좀 불편했습니다. 그래서 이리저리 찾아보다가, 노브베이스 입력도구를 찾아볼까? 해서 알리에서 찾았고, 마침 적당한 기기가 있길래 구매 후 펌웨어를 지우고 커스텀 펌웨어를 개발, 적용하였습니다. 진행: 처음에는 PC 볼륨, 마우스 상하, 좌우 스크롤만 써야지 라고 생각했고, 해당 기능만 구현하였습니다. 그러다가 점점 기능이 덧붙여져서 PC agent 기반으로 마치 \"서피스 다이얼\" ui 를 적용하여 스크롤, 복잡한 단축키(파워포인트의 …",
-   "publishedAt": 1798192875000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 49.7,
-   "hot": true
+   "score": 50.8,
+   "hot": false
   },
   {
    "title": "Tell HN: Claude is stopping my everything",
@@ -111,8 +97,22 @@
    "comments": 737,
    "publishedAt": 1798013228000,
    "isAI": true,
-   "score": 49.6,
+   "score": 49.2,
    "hot": false
+  },
+  {
+   "title": "Show GN: Desk Knob - 다이얼을 돌려 고르는 앱별 원형 단축키 메뉴 (ESP32-S3 펌웨어 + Windows)",
+   "url": "https://news.hada.io/topic?id=39674&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "개발 취지: 처음 접근은 엑셀의 좌/우 스크롤을 해야 하는 경우가 꽤 있는데, 마우스로 하기에는 좀 불편했습니다. 그래서 이리저리 찾아보다가, 노브베이스 입력도구를 찾아볼까? 해서 알리에서 찾았고, 마침 적당한 기기가 있길래 구매 후 펌웨어를 지우고 커스텀 펌웨어를 개발, 적용하였습니다. 진행: 처음에는 PC 볼륨, 마우스 상하, 좌우 스크롤만 써야지 라고 생각했고, 해당 기능만 구현하였습니다. 그러다가 점점 기능이 덧붙여져서 PC agent 기반으로 마치 \"서피스 다이얼\" ui 를 적용하여 스크롤, 복잡한 단축키(파워포인트의 …",
+   "publishedAt": 1798192875000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.1,
+   "hot": true
   },
   {
    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
@@ -121,11 +121,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 501,
-   "comments": 230,
+   "engagement": 507,
+   "comments": 233,
    "publishedAt": 1798126971000,
    "isAI": false,
-   "score": 49,
+   "score": 48.6,
    "hot": true
   },
   {
@@ -139,7 +139,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 49,
+   "score": 48.4,
    "hot": true
   },
   {
@@ -153,7 +153,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.4,
+   "score": 47.9,
    "hot": true
   },
   {
@@ -167,7 +167,21 @@
    "comments": 4,
    "publishedAt": 1798112746000,
    "isAI": false,
-   "score": 48.3,
+   "score": 47.8,
+   "hot": true
+  },
+  {
+   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+   "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51043296",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 313,
+   "comments": 87,
+   "publishedAt": 1798149526000,
+   "isAI": false,
+   "score": 47.7,
    "hot": true
   },
   {
@@ -181,21 +195,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 48.1,
-   "hot": true
-  },
-  {
-   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-   "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51043296",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 308,
-   "comments": 87,
-   "publishedAt": 1798149526000,
-   "isAI": false,
-   "score": 48,
+   "score": 47.6,
    "hot": true
   },
   {
@@ -209,7 +209,7 @@
    "comments": 231,
    "publishedAt": 1798053981000,
    "isAI": true,
-   "score": 47.2,
+   "score": 46.8,
    "hot": false
   },
   {
@@ -223,7 +223,7 @@
    "comments": 34,
    "publishedAt": 1798150581000,
    "isAI": true,
-   "score": 46.4,
+   "score": 46,
    "hot": false
   },
   {
@@ -237,7 +237,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.9,
+   "score": 45.5,
    "hot": true
   },
   {
@@ -247,11 +247,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 487,
+   "engagement": 488,
    "comments": 241,
    "publishedAt": 1798048010000,
    "isAI": true,
-   "score": 45.6,
+   "score": 45.2,
    "hot": false
   },
   {
@@ -265,22 +265,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.5,
+   "score": 45,
    "hot": true
   },
   {
-   "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
-   "url": "https://news.hada.io/topic?id=39657&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다. 실행 : 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravit",
-   "publishedAt": 1798161817000,
-   "source": "GeekNews",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51039208",
+   "source": "Hacker News",
    "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
+   "lang": "en",
+   "engagement": 133,
+   "comments": 127,
+   "publishedAt": 1798127919000,
    "isAI": true,
-   "score": 45.4,
-   "hot": true
+   "score": 44.9,
+   "hot": false
   },
   {
    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
@@ -293,22 +293,22 @@
    "comments": 188,
    "publishedAt": 1798031960000,
    "isAI": true,
-   "score": 45.3,
+   "score": 44.9,
    "hot": false
   },
   {
-   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-   "url": "https://news.ycombinator.com/item?id=51039208",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51039208",
-   "source": "Hacker News",
+   "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+   "url": "https://news.hada.io/topic?id=39657&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다. 실행 : 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravit",
+   "publishedAt": 1798161817000,
+   "source": "GeekNews",
    "sourceType": "community",
-   "lang": "en",
-   "engagement": 132,
-   "comments": 126,
-   "publishedAt": 1798127919000,
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
    "isAI": true,
-   "score": 45.2,
-   "hot": false
+   "score": 44.9,
+   "hot": true
   },
   {
    "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
@@ -321,7 +321,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.1,
+   "score": 44.7,
    "hot": true
   },
   {
@@ -335,7 +335,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 45.1,
+   "score": 44.7,
    "hot": true
   },
   {
@@ -349,7 +349,7 @@
    "comments": 335,
    "publishedAt": 1797955089000,
    "isAI": true,
-   "score": 44.2,
+   "score": 44,
    "hot": false
   },
   {
@@ -363,7 +363,7 @@
    "comments": 74,
    "publishedAt": 1798089819000,
    "isAI": true,
-   "score": 43.9,
+   "score": 43.5,
    "hot": false
   },
   {
@@ -373,11 +373,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 536,
+   "engagement": 537,
    "comments": 440,
    "publishedAt": 1798016265000,
    "isAI": true,
-   "score": 43.2,
+   "score": 42.8,
    "hot": false
   },
   {
@@ -391,7 +391,7 @@
    "comments": 114,
    "publishedAt": 1797985683000,
    "isAI": true,
-   "score": 43.1,
+   "score": 42.8,
    "hot": false
   },
   {
@@ -401,11 +401,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 121,
-   "comments": 51,
+   "engagement": 124,
+   "comments": 54,
    "publishedAt": 1798166967000,
    "isAI": false,
-   "score": 42.3,
+   "score": 42,
    "hot": false
   },
   {
@@ -419,7 +419,7 @@
    "comments": 524,
    "publishedAt": 1797919514000,
    "isAI": true,
-   "score": 42.2,
+   "score": 42,
    "hot": false
   },
   {
@@ -433,7 +433,7 @@
    "comments": 108,
    "publishedAt": 1798033404000,
    "isAI": true,
-   "score": 41.8,
+   "score": 41.5,
    "hot": false
   },
   {
@@ -447,7 +447,49 @@
    "comments": 586,
    "publishedAt": 1797932174000,
    "isAI": true,
-   "score": 41.6,
+   "score": 41.4,
+   "hot": false
+  },
+  {
+   "title": "Windows 3.1 source code from OS/2 leaked",
+   "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51046210",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 101,
+   "comments": 21,
+   "publishedAt": 1798173814000,
+   "isAI": false,
+   "score": 41.1,
+   "hot": false
+  },
+  {
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51034783",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 281,
+   "comments": 102,
+   "publishedAt": 1798099945000,
+   "isAI": false,
+   "score": 41.1,
+   "hot": false
+  },
+  {
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51002896",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1402,
+   "comments": 558,
+   "publishedAt": 1797924088000,
+   "isAI": true,
+   "score": 41.1,
    "hot": false
   },
   {
@@ -461,35 +503,35 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.5,
+   "score": 41.1,
    "hot": true
   },
   {
-   "title": "Samsung moves SmartThings API access behind paywall",
-   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51034783",
+   "title": "I'm canceling my Anthropic Max subscription",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51002983",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 280,
-   "comments": 102,
-   "publishedAt": 1798099945000,
-   "isAI": false,
-   "score": 41.4,
+   "engagement": 1312,
+   "comments": 360,
+   "publishedAt": 1797924878000,
+   "isAI": true,
+   "score": 40.8,
    "hot": false
   },
   {
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "url": "https://news.ycombinator.com/item?id=51002896",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51002896",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51028083",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1401,
-   "comments": 558,
-   "publishedAt": 1797924088000,
+   "engagement": 215,
+   "comments": 107,
+   "publishedAt": 1798055785000,
    "isAI": true,
-   "score": 41.4,
+   "score": 40.7,
    "hot": false
   },
   {
@@ -503,21 +545,7 @@
    "comments": 362,
    "publishedAt": 1798042407000,
    "isAI": true,
-   "score": 41.1,
-   "hot": false
-  },
-  {
-   "title": "I'm canceling my Anthropic Max subscription",
-   "url": "https://news.ycombinator.com/item?id=51002983",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51002983",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1312,
-   "comments": 360,
-   "publishedAt": 1797924878000,
-   "isAI": true,
-   "score": 41.1,
+   "score": 40.7,
    "hot": false
   },
   {
@@ -531,22 +559,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
+   "score": 40.7,
    "hot": true
-  },
-  {
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51028083",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 214,
-   "comments": 107,
-   "publishedAt": 1798055785000,
-   "isAI": true,
-   "score": 41,
-   "hot": false
   },
   {
    "title": "Show GN: Rorotify: Rust + GPUI Spotify 데스크톱 클라이언트",
@@ -559,7 +573,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41,
+   "score": 40.6,
    "hot": true
   },
   {
@@ -573,7 +587,7 @@
    "comments": 39,
    "publishedAt": 1798121434000,
    "isAI": false,
-   "score": 40.8,
+   "score": 40.4,
    "hot": true
   },
   {
@@ -587,8 +601,8 @@
    "comments": 2,
    "publishedAt": 1798111715000,
    "isAI": false,
-   "score": 40.8,
-   "hot": true
+   "score": 40.4,
+   "hot": false
   },
   {
    "title": "Show HN: Say Sans - 영어 발음을 눈으로 보여주는 글꼴",
@@ -601,7 +615,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.2,
+   "score": 39.8,
    "hot": true
   },
   {
@@ -615,7 +629,7 @@
    "comments": 285,
    "publishedAt": 1797960092000,
    "isAI": true,
-   "score": 39.9,
+   "score": 39.7,
    "hot": false
   },
   {
@@ -629,7 +643,7 @@
    "comments": 661,
    "publishedAt": 1797905896000,
    "isAI": true,
-   "score": 39.6,
+   "score": 39.4,
    "hot": false
   },
   {
@@ -639,11 +653,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 133,
-   "comments": 117,
+   "engagement": 136,
+   "comments": 126,
    "publishedAt": 1798135016000,
    "isAI": false,
-   "score": 39.4,
+   "score": 39.2,
    "hot": false
   },
   {
@@ -651,20 +665,6 @@
    "url": "https://news.hada.io/topic?id=39665&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
    "summary": "보안 연구팀 Calif가 iOS 27.3에서 AirDrop을 ‘연락처만’으로 설정해도 사용자 조작 없이 아이폰을 장악할 수 있는 공격 을 시연함 TLS 인증서 처리 오류로 아이폰이 발신자를 같은 Apple 계정의 기기로 오인해 파일을 자동으로 수락하고 열었음 PDF 뷰어 취약점과 샌드박스 탈출, 커널 익스플로잇을 결합해 기기를 장악했으며 이 세 단계의 기술 세부 사항은 공개하지 않음 Apple은 iOS 27.3.1에서 CVE-2026-114015 를 수정했지만, 같은 계정의 다른 기기에서 개인 키까지 탈취당하면 패치된 기기도 위험 ",
    "publishedAt": 1798173173000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": false,
-   "score": 39.4,
-   "hot": true
-  },
-  {
-   "title": "아마존 임신 차별 소송, 노동자들이 들려준 이야기",
-   "url": "https://news.hada.io/topic?id=39663&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "아마존 물류센터에서 일했던 노동자들이 임신 중 필요한 업무 조정을 받지 못하거나 조정을 요청했다가 보복을 당했다며 미국에서 최소 3건의 소송 을 제기함 아마존은 2026년 미국 내 임신 관련 업무 조정 요청의 99.9%를 승인 했다고 밝혔지만, 노동자들은 승인을 기다리는 동안은 물론 승인 후에도 위험한 작업을 지시받았다고 주장함 텍사스의 한 노동자는 사다리 작업을 피하라는 의사 소견서를 냈지만, 임신 31주 무렵 조기 진통을 겪은 뒤에야 업무 조정을 승인받았다고 함 미국 평등고용기회위원회(EEOC)는 아마존이 미국 전역의 물 …",
-   "publishedAt": 1798169648000,
    "source": "GeekNews",
    "sourceType": "community",
    "lang": "ko",
@@ -685,7 +685,7 @@
    "comments": 261,
    "publishedAt": 1797967688000,
    "isAI": true,
-   "score": 38.9,
+   "score": 38.7,
    "hot": false
   },
   {
@@ -699,35 +699,7 @@
    "comments": 537,
    "publishedAt": 1797963238000,
    "isAI": true,
-   "score": 38.9,
-   "hot": false
-  },
-  {
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51025260",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 419,
-   "comments": 152,
-   "publishedAt": 1798043360000,
-   "isAI": false,
-   "score": 38.8,
-   "hot": false
-  },
-  {
-   "title": "The great AI freakout is coming",
-   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51022760",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 210,
-   "comments": 342,
-   "publishedAt": 1798032282000,
-   "isAI": true,
-   "score": 38.8,
+   "score": 38.7,
    "hot": false
   },
   {
@@ -741,7 +713,49 @@
    "comments": 255,
    "publishedAt": 1797968855000,
    "isAI": true,
-   "score": 38.8,
+   "score": 38.6,
+   "hot": false
+  },
+  {
+   "title": "아마존 임신 차별 소송, 노동자들이 들려준 이야기",
+   "url": "https://news.hada.io/topic?id=39663&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "아마존 물류센터에서 일했던 노동자들이 임신 중 필요한 업무 조정을 받지 못하거나 조정을 요청했다가 보복을 당했다며 미국에서 최소 3건의 소송 을 제기함 아마존은 2026년 미국 내 임신 관련 업무 조정 요청의 99.9%를 승인 했다고 밝혔지만, 노동자들은 승인을 기다리는 동안은 물론 승인 후에도 위험한 작업을 지시받았다고 주장함 텍사스의 한 노동자는 사다리 작업을 피하라는 의사 소견서를 냈지만, 임신 31주 무렵 조기 진통을 겪은 뒤에야 업무 조정을 승인받았다고 함 미국 평등고용기회위원회(EEOC)는 아마존이 미국 전역의 물 …",
+   "publishedAt": 1798169648000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 38.6,
+   "hot": true
+  },
+  {
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51025260",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 419,
+   "comments": 152,
+   "publishedAt": 1798043360000,
+   "isAI": false,
+   "score": 38.5,
+   "hot": false
+  },
+  {
+   "title": "The great AI freakout is coming",
+   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51022760",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 210,
+   "comments": 342,
+   "publishedAt": 1798032282000,
+   "isAI": true,
+   "score": 38.5,
    "hot": false
   },
   {
@@ -755,7 +769,7 @@
    "comments": 132,
    "publishedAt": 1798025379000,
    "isAI": true,
-   "score": 38.7,
+   "score": 38.4,
    "hot": false
   },
   {
@@ -769,7 +783,7 @@
    "comments": 128,
    "publishedAt": 1797976953000,
    "isAI": true,
-   "score": 38.5,
+   "score": 38.3,
    "hot": false
   },
   {
@@ -783,7 +797,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.3,
+   "score": 37.9,
    "hot": true
   },
   {
@@ -797,22 +811,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.2,
+   "score": 37.8,
    "hot": true
-  },
-  {
-   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-   "url": "https://news.ycombinator.com/item?id=51031812",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51031812",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 235,
-   "comments": 155,
-   "publishedAt": 1798076308000,
-   "isAI": false,
-   "score": 37.9,
-   "hot": false
   },
   {
    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
@@ -821,11 +821,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 140,
+   "engagement": 141,
    "comments": 140,
    "publishedAt": 1798052555000,
    "isAI": true,
-   "score": 37.9,
+   "score": 37.7,
+   "hot": false
+  },
+  {
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51031812",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 236,
+   "comments": 155,
+   "publishedAt": 1798076308000,
+   "isAI": false,
+   "score": 37.6,
    "hot": false
   },
   {
@@ -839,7 +853,21 @@
    "comments": 133,
    "publishedAt": 1798029309000,
    "isAI": true,
-   "score": 37.9,
+   "score": 37.6,
+   "hot": false
+  },
+  {
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51000903",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 857,
+   "comments": 144,
+   "publishedAt": 1797906342000,
+   "isAI": true,
+   "score": 37.6,
    "hot": false
   },
   {
@@ -853,22 +881,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.9,
+   "score": 37.5,
    "hot": true
-  },
-  {
-   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-   "url": "https://news.ycombinator.com/item?id=51000903",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51000903",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 857,
-   "comments": 144,
-   "publishedAt": 1797906342000,
-   "isAI": true,
-   "score": 37.8,
-   "hot": false
   },
   {
    "title": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
@@ -881,7 +895,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.8,
+   "score": 37.4,
    "hot": true
   },
   {
@@ -895,7 +909,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 37.8,
+   "score": 37.4,
    "hot": true
   },
   {
@@ -905,11 +919,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 230,
-   "comments": 201,
+   "engagement": 231,
+   "comments": 202,
    "publishedAt": 1798008037000,
    "isAI": true,
-   "score": 37.4,
+   "score": 37.2,
    "hot": false
   },
   {
@@ -923,7 +937,7 @@
    "comments": 269,
    "publishedAt": 1797882757000,
    "isAI": true,
-   "score": 37,
+   "score": 36.8,
    "hot": false
   },
   {
@@ -937,7 +951,7 @@
    "comments": 186,
    "publishedAt": 1797962400000,
    "isAI": true,
-   "score": 36.6,
+   "score": 36.4,
    "hot": false
   },
   {
@@ -951,21 +965,7 @@
    "comments": 924,
    "publishedAt": 1797810636000,
    "isAI": true,
-   "score": 36.6,
-   "hot": false
-  },
-  {
-   "title": "Anthropic's \"shadow company\" of AI agents",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51028795",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 102,
-   "comments": 93,
-   "publishedAt": 1798059510000,
-   "isAI": true,
-   "score": 36.5,
+   "score": 36.4,
    "hot": false
   },
   {
@@ -979,7 +979,35 @@
    "comments": 119,
    "publishedAt": 1797898179000,
    "isAI": true,
-   "score": 36.5,
+   "score": 36.3,
+   "hot": false
+  },
+  {
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51028795",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 102,
+   "comments": 93,
+   "publishedAt": 1798059510000,
+   "isAI": true,
+   "score": 36.1,
+   "hot": false
+  },
+  {
+   "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51023360",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 134,
+   "comments": 38,
+   "publishedAt": 1798035437000,
+   "isAI": true,
+   "score": 36,
    "hot": false
   },
   {
@@ -993,35 +1021,7 @@
    "comments": 16,
    "publishedAt": 1798046115000,
    "isAI": true,
-   "score": 36.2,
-   "hot": false
-  },
-  {
-   "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51023360",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 133,
-   "comments": 38,
-   "publishedAt": 1798035437000,
-   "isAI": true,
-   "score": 36.2,
-   "hot": false
-  },
-  {
-   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51028154",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 231,
-   "comments": 56,
-   "publishedAt": 1798056131000,
-   "isAI": false,
-   "score": 36,
+   "score": 35.9,
    "hot": false
   },
   {
@@ -1035,7 +1035,7 @@
    "comments": 733,
    "publishedAt": 1797946706000,
    "isAI": false,
-   "score": 36,
+   "score": 35.8,
    "hot": false
   },
   {
@@ -1049,7 +1049,21 @@
    "comments": 486,
    "publishedAt": 1797864465000,
    "isAI": true,
-   "score": 35.9,
+   "score": 35.8,
+   "hot": false
+  },
+  {
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51028154",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 231,
+   "comments": 56,
+   "publishedAt": 1798056131000,
+   "isAI": false,
+   "score": 35.7,
    "hot": false
   },
   {
@@ -1063,7 +1077,7 @@
    "comments": 318,
    "publishedAt": 1797971855000,
    "isAI": false,
-   "score": 35.8,
+   "score": 35.5,
    "hot": false
   },
   {
@@ -1077,21 +1091,7 @@
    "comments": 167,
    "publishedAt": 1797973353000,
    "isAI": true,
-   "score": 35.4,
-   "hot": false
-  },
-  {
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "publishedAt": 1798151562000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 35.3,
+   "score": 35.1,
    "hot": false
   },
   {
@@ -1105,7 +1105,21 @@
    "comments": 26,
    "publishedAt": 1798030694000,
    "isAI": true,
-   "score": 35.2,
+   "score": 34.9,
+   "hot": false
+  },
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "publishedAt": 1798151562000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 34.9,
    "hot": false
   },
   {
@@ -1119,7 +1133,7 @@
    "comments": 656,
    "publishedAt": 1797770243000,
    "isAI": true,
-   "score": 34.8,
+   "score": 34.7,
    "hot": false
   },
   {
@@ -1133,7 +1147,7 @@
    "comments": 969,
    "publishedAt": 1797689184000,
    "isAI": true,
-   "score": 34.8,
+   "score": 34.7,
    "hot": false,
    "lastWeekRank": 1
   },
@@ -1148,7 +1162,7 @@
    "comments": 50,
    "publishedAt": 1798001061000,
    "isAI": false,
-   "score": 34.6,
+   "score": 34.4,
    "hot": false
   },
   {
@@ -1162,21 +1176,7 @@
    "comments": 88,
    "publishedAt": 1797969389000,
    "isAI": true,
-   "score": 34.6,
-   "hot": false
-  },
-  {
-   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51010508",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 238,
-   "comments": 103,
-   "publishedAt": 1797962205000,
-   "isAI": true,
-   "score": 34.5,
+   "score": 34.4,
    "hot": false
   },
   {
@@ -1190,7 +1190,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 34.5,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -1204,7 +1204,21 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 34.5,
+   "score": 34.3,
+   "hot": false
+  },
+  {
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51010508",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 238,
+   "comments": 103,
+   "publishedAt": 1797962205000,
+   "isAI": true,
+   "score": 34.2,
    "hot": false
   },
   {
@@ -1218,20 +1232,7 @@
    "comments": 422,
    "publishedAt": 1797861481000,
    "isAI": true,
-   "score": 34.2,
-   "hot": false
-  },
-  {
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-   "url": "https://huggingface.co/papers/2612.39766",
-   "source": "HF Daily Papers",
-   "sourceType": "paper",
-   "lang": "en",
-   "engagement": 215,
-   "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance",
-   "publishedAt": 1797966000000,
-   "isAI": true,
-   "score": 34.1,
+   "score": 34,
    "hot": false
   },
   {
@@ -1245,7 +1246,7 @@
    "comments": 7,
    "publishedAt": 1797970282000,
    "isAI": true,
-   "score": 33.9,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -1259,9 +1260,23 @@
    "comments": 545,
    "publishedAt": 1797696891000,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.7,
    "hot": false,
    "lastWeekRank": 2
+  },
+  {
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50999769",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 910,
+   "comments": 1343,
+   "publishedAt": 1797898964000,
+   "isAI": false,
+   "score": 33.4,
+   "hot": false
   },
   {
    "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
@@ -1274,7 +1289,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.8,
+   "score": 33.4,
    "hot": false
   },
   {
@@ -1288,21 +1303,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.7,
-   "hot": false
-  },
-  {
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50999769",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 908,
-   "comments": 1340,
-   "publishedAt": 1797898964000,
-   "isAI": false,
-   "score": 33.5,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -1316,7 +1317,7 @@
    "engagement": null,
    "baseWeight": 50,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -1330,7 +1331,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -1344,7 +1345,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.2,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1357,20 +1358,6 @@
    "lang": "en",
    "engagement": null,
    "baseWeight": 32,
-   "isAI": true,
-   "score": 33.1,
-   "hot": false
-  },
-  {
-   "title": "Claude sabotaged latest Strata release?",
-   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50994725",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 410,
-   "comments": 92,
-   "publishedAt": 1797878423000,
    "isAI": true,
    "score": 32.8,
    "hot": false
@@ -1386,21 +1373,34 @@
    "comments": 248,
    "publishedAt": 1797796325000,
    "isAI": true,
-   "score": 32.8,
+   "score": 32.7,
    "hot": false
   },
   {
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "publishedAt": 1798124400000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
+   "title": "Claude sabotaged latest Strata release?",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50994725",
+   "source": "Hacker News",
+   "sourceType": "community",
    "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
+   "engagement": 410,
+   "comments": 92,
+   "publishedAt": 1797878423000,
    "isAI": true,
-   "score": 32.8,
+   "score": 32.6,
+   "hot": false
+  },
+  {
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://huggingface.co/papers/2612.31967",
+   "source": "HF Daily Papers",
+   "sourceType": "paper",
+   "lang": "en",
+   "engagement": 64,
+   "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capabil",
+   "publishedAt": 1798052400000,
+   "isAI": true,
+   "score": 32.6,
    "hot": false
   }
  ]
