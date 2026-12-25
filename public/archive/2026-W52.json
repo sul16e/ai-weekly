@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798180338895,
+ "updatedAt": 1798183996591,
  "week": "2026-W52",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1161,
-   "comments": 713,
+   "engagement": 1173,
+   "comments": 717,
    "publishedAt": 1798111989000,
    "isAI": true,
-   "score": 62.1,
+   "score": 61.6,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 474,
-   "comments": 208,
+   "engagement": 478,
+   "comments": 209,
    "publishedAt": 1798142533000,
    "isAI": true,
-   "score": 59.9,
+   "score": 59.4,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1200,
+   "engagement": 1203,
    "comments": 6,
    "publishedAt": 1798112141000,
    "isAI": false,
-   "score": 55.8,
+   "score": 55.3,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1355,
-   "comments": 475,
+   "engagement": 1420,
+   "comments": 494,
    "publishedAt": 1798053465000,
    "isAI": true,
-   "score": 54.7,
+   "score": 54.6,
    "hot": false
   },
   {
@@ -66,10 +66,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 345,
-   "comments": 214,
+   "comments": 215,
    "publishedAt": 1798116471000,
    "isAI": true,
-   "score": 53.2,
+   "score": 52.7,
    "hot": true
   },
   {
@@ -79,11 +79,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 765,
-   "comments": 1059,
+   "engagement": 782,
+   "comments": 1064,
    "publishedAt": 1798111402000,
    "isAI": false,
-   "score": 52.2,
+   "score": 51.9,
    "hot": true
   },
   {
@@ -93,11 +93,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1634,
+   "engagement": 1635,
    "comments": 737,
    "publishedAt": 1798013228000,
    "isAI": true,
-   "score": 51.1,
+   "score": 50.7,
    "hot": false
   },
   {
@@ -107,11 +107,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 473,
-   "comments": 214,
+   "engagement": 481,
+   "comments": 217,
    "publishedAt": 1798126971000,
    "isAI": false,
-   "score": 50.5,
+   "score": 50.1,
    "hot": true
   },
   {
@@ -121,11 +121,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 577,
+   "engagement": 578,
    "comments": 4,
    "publishedAt": 1798112746000,
    "isAI": false,
-   "score": 50.1,
+   "score": 49.7,
+   "hot": true
+  },
+  {
+   "title": "TPM으로 SSH 키를 내 노트북에 묶어 두기",
+   "url": "https://news.hada.io/topic?id=39667&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "ssh-tpm-agent 로 노트북의 신뢰 플랫폼 모듈(TPM)에서 SSH 키를 만들면 키를 생성한 노트북에서만 사용 가능 키의 일부가 TPM에 남아 있어 ~/.ssh 가 통째로 유출돼도 암호를 걸지 않은 개인 키 파일 만으로는 다른 기기에서 인증할 수 없음 노트북 자체를 도난당하면 저장 장치를 복호화한 사람이 키를 쓸 위험이 있어, 이 설정에서는 키에 암호도 추가함 리눅스에서는 사용자에게 TPM 접근 권한을 부여하고 systemd로 에이전트를 활성화한 뒤 SSH 설정에서 공개 키와 에이전트 소켓을 지정함 이 구성은 SSH 인증을 ",
+   "publishedAt": 1798182101000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 49.7,
    "hot": true
   },
   {
@@ -135,11 +149,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 275,
-   "comments": 73,
+   "engagement": 291,
+   "comments": 80,
    "publishedAt": 1798149526000,
    "isAI": false,
-   "score": 49.1,
+   "score": 49,
    "hot": true
   },
   {
@@ -153,7 +167,7 @@
    "comments": 231,
    "publishedAt": 1798053981000,
    "isAI": true,
-   "score": 48.8,
+   "score": 48.4,
    "hot": false
   },
   {
@@ -163,11 +177,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 102,
+   "engagement": 103,
    "comments": 34,
    "publishedAt": 1798150581000,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.5,
    "hot": false
   },
   {
@@ -181,7 +195,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.4,
    "hot": true
   },
   {
@@ -195,21 +209,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.5,
-   "hot": true
-  },
-  {
-   "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
-   "url": "https://news.hada.io/topic?id=39657&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다. 실행 : 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravit",
-   "publishedAt": 1798161817000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 47.3,
+   "score": 47,
    "hot": true
   },
   {
@@ -223,8 +223,22 @@
    "comments": 241,
    "publishedAt": 1798048010000,
    "isAI": true,
-   "score": 47.2,
+   "score": 46.8,
    "hot": false
+  },
+  {
+   "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+   "url": "https://news.hada.io/topic?id=39657&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다. 실행 : 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravit",
+   "publishedAt": 1798161817000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": true,
+   "score": 46.8,
+   "hot": true
   },
   {
    "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
@@ -237,7 +251,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.1,
+   "score": 46.6,
    "hot": true
   },
   {
@@ -251,7 +265,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.1,
+   "score": 46.6,
    "hot": true
   },
   {
@@ -265,7 +279,7 @@
    "comments": 188,
    "publishedAt": 1798031960000,
    "isAI": true,
-   "score": 46.8,
+   "score": 46.4,
    "hot": false
   },
   {
@@ -275,11 +289,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 125,
+   "engagement": 128,
    "comments": 124,
    "publishedAt": 1798127919000,
    "isAI": true,
-   "score": 46.6,
+   "score": 46.3,
    "hot": false
   },
   {
@@ -293,7 +307,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.6,
+   "score": 46.2,
    "hot": true
   },
   {
@@ -307,21 +321,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 46.4,
-   "hot": true
-  },
-  {
-   "title": "OpenAI Codex와 ChatGPT, Sound 도입 후 MIDI·악보·코드로 작곡해 달라는 요청 거부",
-   "url": "https://news.hada.io/topic?id=39644&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "OpenAI가 12월 23일 사운드 생성 기능 Sound 를 도입한 뒤, Codex와 ChatGPT가 MIDI·악보·코드로 새 곡을 만드는 요청 을 거부한다는 보고가 잇따름 기존 곡을 재현해 달라는 요청이 아니어도 거부하며, Codex에서 Sound를 꺼도 플러그인을 다시 설치하라고 안내하는 사례가 나옴 Sound로 만든 오디오만으로는 작업 중인 곡에서 특정 악기의 음표 하나를 고치거나 게임 속 상황에 따라 악기별로 연주를 바꾸기 어려움 외부 MIDI 플러그인을 직접 지정해도 사용자가 음을 정해 주면 MIDI를 만들지만, 분위기만 ",
-   "publishedAt": 1798151592000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 46,
+   "score": 45.9,
    "hot": true
   },
   {
@@ -335,7 +335,7 @@
    "comments": 74,
    "publishedAt": 1798089819000,
    "isAI": true,
-   "score": 45.5,
+   "score": 45.1,
    "hot": false
   },
   {
@@ -349,22 +349,8 @@
    "comments": 335,
    "publishedAt": 1797955089000,
    "isAI": true,
-   "score": 45.4,
+   "score": 45.1,
    "hot": false
-  },
-  {
-   "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
-   "url": "https://news.hada.io/topic?id=39643&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "AI 에이전트가 생성한 코드를 안전하게 실행하기 위한 샌드박스 기술로, Firecracker는 샌드박스마다 독립된 Linux 커널을 실행 하고 gVisor는 사용자 공간에서 Linux 시스템 호출을 처리 작업마다 패키지를 설치하고 데이터베이스나 Docker Compose 환경을 띄워야 하는 에이전트에는 Linux 호환성이 높은 Firecracker 가 적합 사용하는 도구가 정해져 있고 호환성 검증을 마쳤거나, KVM 없는 클라우드 VM이나 Kubernetes, NVIDIA GPU를 사용해야 한다면 gVisor 가 유리 E2B, AW",
-   "publishedAt": 1798144504000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 45,
-   "hot": true
   },
   {
    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
@@ -377,7 +363,7 @@
    "comments": 440,
    "publishedAt": 1798016265000,
    "isAI": true,
-   "score": 44.5,
+   "score": 44.1,
    "hot": false
   },
   {
@@ -391,7 +377,21 @@
    "comments": 114,
    "publishedAt": 1797985683000,
    "isAI": true,
-   "score": 44.4,
+   "score": 44.1,
+   "hot": false
+  },
+  {
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51002442",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1762,
+   "comments": 524,
+   "publishedAt": 1797919514000,
+   "isAI": true,
+   "score": 43,
    "hot": false
   },
   {
@@ -405,21 +405,7 @@
    "comments": 108,
    "publishedAt": 1798033404000,
    "isAI": true,
-   "score": 43.2,
-   "hot": false
-  },
-  {
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51002442",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1761,
-   "comments": 524,
-   "publishedAt": 1797919514000,
-   "isAI": true,
-   "score": 43.2,
+   "score": 42.8,
    "hot": false
   },
   {
@@ -429,11 +415,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 276,
-   "comments": 101,
+   "engagement": 279,
+   "comments": 102,
    "publishedAt": 1798099945000,
    "isAI": false,
-   "score": 42.9,
+   "score": 42.6,
    "hot": true
   },
   {
@@ -446,48 +432,6 @@
    "engagement": 1325,
    "comments": 586,
    "publishedAt": 1797932174000,
-   "isAI": true,
-   "score": 42.6,
-   "hot": false
-  },
-  {
-   "title": "Sale of Meta glasses banned in the Netherlands",
-   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51036136",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 218,
-   "comments": 2,
-   "publishedAt": 1798111715000,
-   "isAI": false,
-   "score": 42.4,
-   "hot": true
-  },
-  {
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51028083",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 213,
-   "comments": 107,
-   "publishedAt": 1798055785000,
-   "isAI": true,
-   "score": 42.4,
-   "hot": false
-  },
-  {
-   "title": "Tell HN: Anthropic doesn't need you forever",
-   "url": "https://news.ycombinator.com/item?id=51025030",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51025030",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 260,
-   "comments": 362,
-   "publishedAt": 1798042407000,
    "isAI": true,
    "score": 42.4,
    "hot": false
@@ -503,7 +447,49 @@
    "comments": 557,
    "publishedAt": 1797924088000,
    "isAI": true,
-   "score": 42.3,
+   "score": 42.1,
+   "hot": false
+  },
+  {
+   "title": "Sale of Meta glasses banned in the Netherlands",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51036136",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 218,
+   "comments": 2,
+   "publishedAt": 1798111715000,
+   "isAI": false,
+   "score": 42,
+   "hot": true
+  },
+  {
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51028083",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 213,
+   "comments": 107,
+   "publishedAt": 1798055785000,
+   "isAI": true,
+   "score": 42,
+   "hot": false
+  },
+  {
+   "title": "Tell HN: Anthropic doesn't need you forever",
+   "url": "https://news.ycombinator.com/item?id=51025030",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51025030",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 260,
+   "comments": 362,
+   "publishedAt": 1798042407000,
+   "isAI": true,
+   "score": 42,
    "hot": false
   },
   {
@@ -517,7 +503,7 @@
    "comments": 38,
    "publishedAt": 1798121434000,
    "isAI": false,
-   "score": 42.2,
+   "score": 41.8,
    "hot": true
   },
   {
@@ -531,21 +517,21 @@
    "comments": 360,
    "publishedAt": 1797924878000,
    "isAI": true,
-   "score": 42.1,
+   "score": 41.8,
    "hot": false
   },
   {
-   "title": "어디 한번 내게 AirDrop으로 보내 봐 - TLS 버그에서 시작한 제로클릭 공격의 전 과정과 탈취한 기기 인...",
-   "url": "https://news.hada.io/topic?id=39665&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "보안 연구팀 Calif가 iOS 27.3에서 AirDrop을 ‘연락처만’으로 설정해도 사용자 조작 없이 아이폰을 장악할 수 있는 공격 을 시연함 TLS 인증서 처리 오류로 아이폰이 발신자를 같은 Apple 계정의 기기로 오인해 파일을 자동으로 수락하고 열었음 PDF 뷰어 취약점과 샌드박스 탈출, 커널 익스플로잇을 결합해 기기를 장악했으며 이 세 단계의 기술 세부 사항은 공개하지 않음 Apple은 iOS 27.3.1에서 CVE-2026-114015 를 수정했지만, 같은 계정의 다른 기기에서 개인 키까지 탈취당하면 패치된 기기도 위험 ",
-   "publishedAt": 1798173173000,
+   "title": "Show HN: Say Sans - 영어 발음을 눈으로 보여주는 글꼴",
+   "url": "https://news.hada.io/topic?id=39666&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Say Sans는 영어 단어를 입력하면 본문에 발음 힌트를 직접 표시하는 글꼴 임 같은 철자라도 소리에 따라 sit 의 i는 i 로, night 의 i는 eye 로 구분함 시연 페이지 에서 슬라이더로 힌트를 줄여도 글자 위치는 그대로 유지됨 가입할 필요가 없고 입력한 내용은 컴퓨터 밖으로 전송되지 않음 웹용 글꼴도 제공하며 개인 작업과 유료 작업 모두 무료 로 사용 가능 발음 힌트를 읽는 법 Say Sans 시연 페이지 에서 영어 문장을 입력하면 글꼴 자체가 본문에 발음 힌트를 표시 함 읽기에 익숙해질수록 슬라이더로 힌트를 줄일 수",
+   "publishedAt": 1798180306000,
    "source": "GeekNews",
    "sourceType": "community",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.1,
+   "score": 41.5,
    "hot": true
   },
   {
@@ -559,7 +545,49 @@
    "comments": 285,
    "publishedAt": 1797960092000,
    "isAI": true,
-   "score": 41,
+   "score": 40.7,
+   "hot": false
+  },
+  {
+   "title": "어디 한번 내게 AirDrop으로 보내 봐 - TLS 버그에서 시작한 제로클릭 공격의 전 과정과 탈취한 기기 인...",
+   "url": "https://news.hada.io/topic?id=39665&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "보안 연구팀 Calif가 iOS 27.3에서 AirDrop을 ‘연락처만’으로 설정해도 사용자 조작 없이 아이폰을 장악할 수 있는 공격 을 시연함 TLS 인증서 처리 오류로 아이폰이 발신자를 같은 Apple 계정의 기기로 오인해 파일을 자동으로 수락하고 열었음 PDF 뷰어 취약점과 샌드박스 탈출, 커널 익스플로잇을 결합해 기기를 장악했으며 이 세 단계의 기술 세부 사항은 공개하지 않음 Apple은 iOS 27.3.1에서 CVE-2026-114015 를 수정했지만, 같은 계정의 다른 기기에서 개인 키까지 탈취당하면 패치된 기기도 위험 ",
+   "publishedAt": 1798173173000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 40.7,
+   "hot": true
+  },
+  {
+   "title": "The App Store and the end of software scarcity",
+   "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51040683",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 126,
+   "comments": 108,
+   "publishedAt": 1798135016000,
+   "isAI": false,
+   "score": 40.2,
+   "hot": false
+  },
+  {
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51000839",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1236,
+   "comments": 660,
+   "publishedAt": 1797905896000,
+   "isAI": true,
+   "score": 40.2,
    "hot": false
   },
   {
@@ -573,22 +601,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.7,
+   "score": 40.2,
    "hot": true
-  },
-  {
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51000839",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1236,
-   "comments": 659,
-   "publishedAt": 1797905896000,
-   "isAI": true,
-   "score": 40.5,
-   "hot": false
   },
   {
    "title": "Beating optimized CUDA with ordinary Rust",
@@ -601,21 +615,7 @@
    "comments": 152,
    "publishedAt": 1798043360000,
    "isAI": false,
-   "score": 40.1,
-   "hot": false
-  },
-  {
-   "title": "The App Store and the end of software scarcity",
-   "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51040683",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 117,
-   "comments": 104,
-   "publishedAt": 1798135016000,
-   "isAI": false,
-   "score": 40,
+   "score": 39.7,
    "hot": false
   },
   {
@@ -625,11 +625,25 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 209,
+   "engagement": 210,
    "comments": 341,
    "publishedAt": 1798032282000,
    "isAI": true,
-   "score": 40,
+   "score": 39.7,
+   "hot": false
+  },
+  {
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "url": "https://news.ycombinator.com/item?id=51021542",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51021542",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 228,
+   "comments": 131,
+   "publishedAt": 1798025379000,
+   "isAI": true,
+   "score": 39.7,
    "hot": false
   },
   {
@@ -643,7 +657,7 @@
    "comments": 261,
    "publishedAt": 1797967688000,
    "isAI": true,
-   "score": 40,
+   "score": 39.7,
    "hot": false
   },
   {
@@ -657,21 +671,7 @@
    "comments": 537,
    "publishedAt": 1797963238000,
    "isAI": true,
-   "score": 40,
-   "hot": false
-  },
-  {
-   "title": "Ask HN: What is your experience with DeepSeek harness?",
-   "url": "https://news.ycombinator.com/item?id=51021542",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51021542",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 227,
-   "comments": 131,
-   "publishedAt": 1798025379000,
-   "isAI": true,
-   "score": 39.9,
+   "score": 39.7,
    "hot": false
   },
   {
@@ -685,7 +685,7 @@
    "comments": 255,
    "publishedAt": 1797968855000,
    "isAI": true,
-   "score": 39.9,
+   "score": 39.6,
    "hot": false
   },
   {
@@ -699,7 +699,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.9,
+   "score": 39.5,
    "hot": true
   },
   {
@@ -713,7 +713,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.9,
+   "score": 39.4,
    "hot": true
   },
   {
@@ -727,7 +727,7 @@
    "comments": 128,
    "publishedAt": 1797976953000,
    "isAI": true,
-   "score": 39.6,
+   "score": 39.3,
    "hot": false
   },
   {
@@ -741,7 +741,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.6,
+   "score": 39.1,
    "hot": true
   },
   {
@@ -755,7 +755,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.4,
+   "score": 39,
    "hot": true
   },
   {
@@ -769,7 +769,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.4,
+   "score": 39,
    "hot": true
   },
   {
@@ -783,7 +783,35 @@
    "comments": 140,
    "publishedAt": 1798052555000,
    "isAI": true,
-   "score": 39.2,
+   "score": 38.9,
+   "hot": false
+  },
+  {
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51031812",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 232,
+   "comments": 155,
+   "publishedAt": 1798076308000,
+   "isAI": false,
+   "score": 38.8,
+   "hot": false
+  },
+  {
+   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51022204",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 188,
+   "comments": 133,
+   "publishedAt": 1798029309000,
+   "isAI": true,
+   "score": 38.8,
    "hot": false
   },
   {
@@ -797,7 +825,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.2,
+   "score": 38.8,
    "hot": true
   },
   {
@@ -811,7 +839,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.2,
+   "score": 38.8,
    "hot": true
   },
   {
@@ -825,22 +853,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.2,
+   "score": 38.8,
    "hot": true
-  },
-  {
-   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51022204",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 187,
-   "comments": 133,
-   "publishedAt": 1798029309000,
-   "isAI": true,
-   "score": 39.1,
-   "hot": false
   },
   {
    "title": "Show GN: jhu.icon - 한글로 검색되는 무료 SVG 아이콘 10,000종 (API·MCP 지원)",
@@ -853,22 +867,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.1,
+   "score": 38.7,
    "hot": true
-  },
-  {
-   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-   "url": "https://news.ycombinator.com/item?id=51031812",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51031812",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 229,
-   "comments": 153,
-   "publishedAt": 1798076308000,
-   "isAI": false,
-   "score": 39,
-   "hot": false
   },
   {
    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
@@ -881,7 +881,7 @@
    "comments": 144,
    "publishedAt": 1797906342000,
    "isAI": true,
-   "score": 38.6,
+   "score": 38.4,
    "hot": false
   },
   {
@@ -891,11 +891,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 229,
+   "engagement": 230,
    "comments": 201,
    "publishedAt": 1798008037000,
    "isAI": true,
-   "score": 38.5,
+   "score": 38.3,
    "hot": false
   },
   {
@@ -909,7 +909,7 @@
    "comments": 269,
    "publishedAt": 1797882757000,
    "isAI": true,
-   "score": 37.8,
+   "score": 37.5,
    "hot": false
   },
   {
@@ -923,7 +923,7 @@
    "comments": 93,
    "publishedAt": 1798059510000,
    "isAI": true,
-   "score": 37.7,
+   "score": 37.4,
    "hot": false
   },
   {
@@ -937,7 +937,7 @@
    "comments": 186,
    "publishedAt": 1797962400000,
    "isAI": true,
-   "score": 37.6,
+   "score": 37.4,
    "hot": false
   },
   {
@@ -951,7 +951,7 @@
    "comments": 16,
    "publishedAt": 1798046115000,
    "isAI": true,
-   "score": 37.4,
+   "score": 37.1,
    "hot": false
   },
   {
@@ -965,21 +965,7 @@
    "comments": 119,
    "publishedAt": 1797898179000,
    "isAI": true,
-   "score": 37.3,
-   "hot": false
-  },
-  {
-   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51028154",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 229,
-   "comments": 55,
-   "publishedAt": 1798056131000,
-   "isAI": false,
-   "score": 37.2,
+   "score": 37.1,
    "hot": false
   },
   {
@@ -989,11 +975,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 130,
+   "engagement": 132,
    "comments": 38,
    "publishedAt": 1798035437000,
    "isAI": true,
-   "score": 37.2,
+   "score": 37,
    "hot": false
   },
   {
@@ -1007,7 +993,21 @@
    "comments": 924,
    "publishedAt": 1797810636000,
    "isAI": true,
-   "score": 37.2,
+   "score": 37,
+   "hot": false
+  },
+  {
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51028154",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 229,
+   "comments": 55,
+   "publishedAt": 1798056131000,
+   "isAI": false,
+   "score": 36.9,
    "hot": false
   },
   {
@@ -1018,24 +1018,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 875,
-   "comments": 731,
+   "comments": 732,
    "publishedAt": 1797946706000,
    "isAI": false,
-   "score": 36.9,
-   "hot": false
-  },
-  {
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "publishedAt": 1798151562000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 36.8,
+   "score": 36.7,
    "hot": false
   },
   {
@@ -1049,7 +1035,7 @@
    "comments": 318,
    "publishedAt": 1797971855000,
    "isAI": false,
-   "score": 36.7,
+   "score": 36.5,
    "hot": false
   },
   {
@@ -1063,7 +1049,21 @@
    "comments": 486,
    "publishedAt": 1797864465000,
    "isAI": true,
-   "score": 36.7,
+   "score": 36.5,
+   "hot": false
+  },
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "publishedAt": 1798151562000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 36.4,
    "hot": false
   },
   {
@@ -1077,7 +1077,7 @@
    "comments": 166,
    "publishedAt": 1797973353000,
    "isAI": true,
-   "score": 36.4,
+   "score": 36.1,
    "hot": false
   },
   {
@@ -1091,7 +1091,7 @@
    "comments": 26,
    "publishedAt": 1798030694000,
    "isAI": true,
-   "score": 36.3,
+   "score": 36,
    "hot": false
   },
   {
@@ -1105,7 +1105,7 @@
    "comments": 50,
    "publishedAt": 1798001061000,
    "isAI": false,
-   "score": 35.7,
+   "score": 35.4,
    "hot": false
   },
   {
@@ -1119,35 +1119,7 @@
    "comments": 88,
    "publishedAt": 1797969389000,
    "isAI": true,
-   "score": 35.6,
-   "hot": false
-  },
-  {
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-   "publishedAt": 1797984000000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 35.5,
-   "hot": false
-  },
-  {
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-   "publishedAt": 1797984000000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 35.5,
+   "score": 35.3,
    "hot": false
   },
   {
@@ -1161,7 +1133,35 @@
    "comments": 103,
    "publishedAt": 1797962205000,
    "isAI": true,
-   "score": 35.4,
+   "score": 35.2,
+   "hot": false
+  },
+  {
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "publishedAt": 1797984000000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": true,
+   "score": 35.2,
+   "hot": false
+  },
+  {
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "publishedAt": 1797984000000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": true,
+   "score": 35.2,
    "hot": false
   },
   {
@@ -1175,7 +1175,7 @@
    "comments": 656,
    "publishedAt": 1797770243000,
    "isAI": true,
-   "score": 35.3,
+   "score": 35.1,
    "hot": false
   },
   {
@@ -1189,23 +1189,9 @@
    "comments": 969,
    "publishedAt": 1797689184000,
    "isAI": true,
-   "score": 35.2,
+   "score": 35.1,
    "hot": false,
    "lastWeekRank": 1
-  },
-  {
-   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51012583",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 197,
-   "comments": 7,
-   "publishedAt": 1797970282000,
-   "isAI": true,
-   "score": 34.9,
-   "hot": false
   },
   {
    "title": "OpenAI Voyager",
@@ -1218,7 +1204,7 @@
    "comments": 422,
    "publishedAt": 1797861481000,
    "isAI": true,
-   "score": 34.8,
+   "score": 34.7,
    "hot": false
   },
   {
@@ -1227,11 +1213,39 @@
    "source": "HF Daily Papers",
    "sourceType": "paper",
    "lang": "en",
-   "engagement": 205,
+   "engagement": 208,
    "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance",
    "publishedAt": 1797966000000,
    "isAI": true,
-   "score": 34.8,
+   "score": 34.7,
+   "hot": false
+  },
+  {
+   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51012583",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 197,
+   "comments": 7,
+   "publishedAt": 1797970282000,
+   "isAI": true,
+   "score": 34.6,
+   "hot": false
+  },
+  {
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50999769",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 902,
+   "comments": 1330,
+   "publishedAt": 1797898964000,
+   "isAI": false,
+   "score": 34.1,
    "hot": false
   },
   {
@@ -1245,35 +1259,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 34.4,
-   "hot": false
-  },
-  {
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates",
-   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-   "publishedAt": 1797966000000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 34.3,
-   "hot": false
-  },
-  {
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50999769",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 899,
-   "comments": 1327,
-   "publishedAt": 1797898964000,
-   "isAI": false,
-   "score": 34.2,
+   "score": 34.1,
    "hot": false
   },
   {
@@ -1287,9 +1273,37 @@
    "comments": 543,
    "publishedAt": 1797696891000,
    "isAI": true,
-   "score": 34.1,
+   "score": 34,
    "hot": false,
    "lastWeekRank": 2
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "publishedAt": 1797966000000,
+   "source": "OpenAI Blog",
+   "sourceType": "official",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 50,
+   "isAI": true,
+   "score": 34,
+   "hot": false
+  },
+  {
+   "title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218854",
+   "summary": "AI타임스와 이스트에이드의 12월 마지막 주(12월18~24일) 이슈 분석 결과, 조희대 대법원장 탄핵을 둘러싼 대학가 반발과 제2차 공공기관 지방 이전, 에일리 이혼 등이 관심을 모았다.이번 주 검색량 1위와 2위는 '조희대 탄핵(7.71%)'과 '대학가 탄핵 규탄 공동행동(6.68%)'이 나란히 차지했다.전국 대학 곳곳에서 탄핵소추 규탄 결의안이 채택됐으며, 크리스마스 이후에도 30여곳에서 학생총회가 이어질 예정이다. 조 대법원장 측은 헌법재판관 기피 신청은 당분간 보류하기로 했으며, 직무정지 해제 가처분 신청은 향후 진행 상황",
+   "publishedAt": 1798182900000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.9,
+   "hot": false
   },
   {
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -1302,21 +1316,21 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 34.1,
+   "score": 33.7,
    "hot": false
   },
   {
-   "title": "Microsoft's 1.4B Buildings",
-   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51019777",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 221,
-   "comments": 41,
-   "publishedAt": 1798011841000,
-   "isAI": false,
-   "score": 33.4,
+   "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218868",
+   "summary": "애플이 사진 한 장으로 고품질 3D 객체를 생성하는 AI 모델을 공개했다. 맥북에서도 약 3초 만에 객체를 생성할 수 있으며, 앤트로픽의 '클로드'와 연동해 개별 사물을 조작할 수 있는 가상 공간까지 제작했다.애플은 19일(현지시간) 연구 페이지를 통해 3D 생성 모델 '플리토(FLiTo)'를 공개했다. M5 맥스(M5 Max)를 탑재한 맥북 프로에서 3D 가우시안 형태의 객체를 생성하는 데 3.2초가 걸린다.기존 모델인 '리토(LiTo)'의 188초와 비교하면 약 59배 빨라졌다. 배경 제거와 파일 저장 시간은 제외한 수치다.여러",
+   "publishedAt": 1798181153000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.7,
    "hot": false
   },
   {
@@ -1330,7 +1344,21 @@
    "comments": 92,
    "publishedAt": 1797878423000,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.3,
+   "hot": false
+  },
+  {
+   "title": "Microsoft's 1.4B Buildings",
+   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51019777",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 222,
+   "comments": 42,
+   "publishedAt": 1798011841000,
+   "isAI": false,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -1344,7 +1372,7 @@
    "comments": 248,
    "publishedAt": 1797796325000,
    "isAI": true,
-   "score": 33.3,
+   "score": 33.2,
    "hot": false
   },
   {
@@ -1358,7 +1386,7 @@
    "comments": 77,
    "publishedAt": 1797910421000,
    "isAI": true,
-   "score": 33.1,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -1372,35 +1400,7 @@
    "comments": 6,
    "publishedAt": 1797885925000,
    "isAI": false,
-   "score": 33.1,
-   "hot": false
-  },
-  {
-   "title": "An update on OpenAI’s approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-   "publishedAt": 1797940800000,
-   "source": "OpenAI Blog",
-   "sourceType": "official",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 50,
-   "isAI": true,
-   "score": 32.7,
-   "hot": false
-  },
-  {
-   "title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218866",
-   "summary": "미국 뉴욕주가 AI 개발업체에 내년 1월1일까지 모델 학습에 사용한 데이터 정보를 공개하도록 의무화했다. 2022년 이후 출시된 기존 모델에도 적용하는 것으로, 앞서 유사한 법률을 시행한 캘리포니아에서는 기업들의 제한적인 정보 공개와 소송 등으로 실효성 문제가 제기된 바 있다.캐시 호철 뉴욕주지사는 지난 19일(현지시간) AI 학습 데이터 공개와 AI 생성 콘텐츠 식별을 의무화하는 법안 2건에 서명했다.이 가운데 'AI 학습 데이터 투명성법(AI Training Data Transparency Act)'은 2022년 1월1일 이후",
-   "publishedAt": 1798167620000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 32.7,
+   "score": 32.9,
    "hot": false
   }
  ]
