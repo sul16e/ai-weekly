@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798362722392,
+ "updatedAt": 1798368320608,
  "week": "2026-W52",
  "items": [
   {
@@ -9,11 +9,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 1015,
-   "comments": 399,
+   "engagement": 1049,
+   "comments": 405,
    "publishedAt": 1798301959000,
    "isAI": true,
-   "score": 62.3,
+   "score": 61.7,
    "hot": true
   },
   {
@@ -23,11 +23,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 257,
-   "comments": 144,
+   "engagement": 258,
+   "comments": 145,
    "publishedAt": 1798298423000,
    "isAI": true,
-   "score": 50.8,
+   "score": 50.1,
    "hot": true
   },
   {
@@ -37,11 +37,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 186,
-   "comments": 259,
+   "engagement": 191,
+   "comments": 272,
    "publishedAt": 1798305839000,
    "isAI": true,
-   "score": 49.3,
+   "score": 48.7,
    "hot": true
   },
   {
@@ -51,11 +51,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 125,
+   "engagement": 128,
    "comments": 62,
    "publishedAt": 1798328315000,
    "isAI": true,
-   "score": 49,
+   "score": 48.5,
    "hot": false
   },
   {
@@ -69,7 +69,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": true,
-   "score": 47.9,
+   "score": 47.1,
    "hot": true
   },
   {
@@ -80,53 +80,11 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 469,
-   "comments": 296,
+   "comments": 297,
    "publishedAt": 1798228711000,
    "isAI": true,
-   "score": 46.7,
+   "score": 46.1,
    "hot": false
-  },
-  {
-   "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
-   "url": "https://news.hada.io/topic?id=39761&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "NVIDIA Open Computer Agent(NOCA) 는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하는 과정을 실행하고 분석 할 수 있는 오픈소스 연구용 도구 하나의 CLI에서 여러 가상 머신과 에이전트를 생성하고 관리할 수 있으며, 8개의 VM에서 서로 다른 8개 작업을 동시에 수행 하는 데모 공개 작업 계획(Planner), 실행(Executor), 결과 평가(Assessor)를 분리하고 계획과 실행에 서로 다른 AI 모델을 지정할 수 있음 NVIDIA OpenShell 샌드박스 안에서 에이전트를 실",
-   "publishedAt": 1798330802000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 45.5,
-   "hot": true
-  },
-  {
-   "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
-   "url": "https://news.hada.io/topic?id=39760&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "80억 파라미터급 모델로, 사진에서 점 하나를 지정하면 카메라에서 그 지점까지의 거리와 표면 방향 을 추정 물건을 다루는 방법을 설명할 때 어디를 잡고 어느 방향으로 움직일지 단계별로 짚어 주는 DoPoints 지원 서로 다른 각도에서 찍은 사진들 사이에서 같은 지점을 찾아 연결하고 카메라의 화각도 추정 가능 자연어로 설명한 물체를 점, 픽셀 영역 또는 3차원 경계 상자로 표시 개발팀의 3D 물체 탐지 평가 에서 Omni3D의 AP3D 점수는 32.1 로, 같은 평가에서 Qwen3.5-4B는 26.1, GPT-6 Astra는 13.",
-   "publishedAt": 1798330202000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 45.5,
-   "hot": true
-  },
-  {
-   "title": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
-   "url": "https://news.hada.io/topic?id=39759&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "summary": "Rust와 CUDA로 구현한 오픈소스 LLM 추론 엔진으로, Python, PyTorch, Triton은 물론 NVIDIA의 cuBLAS, cuDNN에도 의존하지 않고 GPU 연산 커널을 직접 구현 모델 가중치를 제외한 실행 파일과 라이브러리 크기가 Windows 19MiB, Linux 54.8MiB 에 불과하며, 일반적인 PyTorch/vLLM 설치 환경(6~8GB) 대비 약 99% 작음 300억 파라미터 모델인 Muse-Glimmer 1.5를 실행한 자체 벤치마크 에서 RTX 3060 12GB(Linux)에서 초당 91.5토큰 ",
-   "publishedAt": 1798329604000,
-   "source": "GeekNews",
-   "sourceType": "community",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 42,
-   "isAI": true,
-   "score": 45.4,
-   "hot": true
   },
   {
    "title": "Lost our home in Georgia to eminent domain for a data center",
@@ -135,11 +93,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 322,
-   "comments": 343,
+   "engagement": 323,
+   "comments": 347,
    "publishedAt": 1798290359000,
    "isAI": false,
-   "score": 45,
+   "score": 44.4,
    "hot": true
   },
   {
@@ -153,7 +111,7 @@
    "comments": 145,
    "publishedAt": 1798213794000,
    "isAI": true,
-   "score": 44.5,
+   "score": 44,
    "hot": false
   },
   {
@@ -167,7 +125,7 @@
    "comments": 243,
    "publishedAt": 1798212861000,
    "isAI": true,
-   "score": 43.1,
+   "score": 42.6,
    "hot": false
   },
   {
@@ -177,11 +135,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 158,
-   "comments": 143,
+   "engagement": 169,
+   "comments": 152,
    "publishedAt": 1798316600000,
    "isAI": false,
-   "score": 42.4,
+   "score": 42.3,
    "hot": true
   },
   {
@@ -195,8 +153,22 @@
    "comments": 756,
    "publishedAt": 1798111989000,
    "isAI": true,
-   "score": 42.3,
+   "score": 41.9,
    "hot": false
+  },
+  {
+   "title": "FTLC - 오브젝트 파일 없이 빌드하는 C/C++ 컴파일러",
+   "url": "https://news.hada.io/topic?id=39783&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "Rysana의 FTLC는 단일 프로세스에서 C/C++ 소스 코드를 완성된 프로그램으로 변환 해 빌드 단계를 줄임 헤더를 반복해서 읽지 않고 오브젝트 파일이나 별도의 어셈블러, 링커도 필요 없음 Rysana의 자체 비교에서 같은 C++ 소스로 실행 결과를 얻기까지 걸린 시간은 GCC나 Clang의 약 1/5 같은 프로그램을 GCC로 빌드했을 때와 비교해 실행 속도는 1.21배, 바이너리 크기는 약 57% 임 Linux, macOS, Windows에서 x86-64, arm64, WebAssembly를 지원함 빌드 단계를 없애는 방식 워",
+   "publishedAt": 1798363934000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.5,
+   "hot": true
   },
   {
    "title": "The Grug Brained Developer (2022)",
@@ -209,8 +181,50 @@
    "comments": 226,
    "publishedAt": 1798205744000,
    "isAI": false,
-   "score": 41.9,
+   "score": 41.4,
    "hot": false
+  },
+  {
+   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51070087",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 103,
+   "comments": 123,
+   "publishedAt": 1798343272000,
+   "isAI": false,
+   "score": 41.2,
+   "hot": false
+  },
+  {
+   "title": "glibc의 세제곱근 함수 cbrt는 단조성을 지키지 않음",
+   "url": "https://news.hada.io/topic?id=39782&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "glibc의 배정밀도 함수 cbrt 에 값이 아주 가까운 두 수를 넣었더니 더 큰 수의 세제곱근이 더 작게 나옴 원래 값으로 정렬한 목록에 세제곱근을 표시했을 때 일부 항목의 순서가 뒤바뀌어 보이면서 발견 glibc 매뉴얼 은 정확도 목표만으로 보장되지 않는 단조성을 별도 목표로 삼지 않음 IEEE 754는 sqrt 와 달리 cbrt 에 올바른 반올림을 요구하지 않으며, C23도 cbrt 의 단조성을 요구하지 않음 아직 출시되지 않은 glibc 2.45 에서는 배정밀도 cbrt 도 결과를 올바르게 반올림하는 CORE-MATH 구현으",
+   "publishedAt": 1798362228000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.2,
+   "hot": true
+  },
+  {
+   "title": "Show GN: LastJ - WAR 파일 하나로 Java 라이브러리 취약점과 지원 종료 점검",
+   "url": "https://news.hada.io/topic?id=39781&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "summary": "오래된 Java 시스템에서 무엇이 위험하고 무엇부터 올려야 하는지 보고서로 보여 주는 CLI입니다. WAR·EAR 파일이나 Git·SVN 저장소를 넣으면 취약점이 있는 라이브러리, 지원이 끝난 제품, 올릴 버전이 나옵니다. 실행 파일 하나라 Java나 Maven이 없어도 돌고, 소스와 보고서를 외부로 보내지 않아 폐쇄망에서도 씁니다. 저장소를 넣으면 라이브러리를 올리고 패키지 이름, JSP 표기 같은 기계적인 수정까지 사본에 적용합니다. 전자정부 표준프레임워크 3.x를 4.3.2로 올리는 경우를 지원합니다. 직접 만든 도구이며 오픈",
+   "publishedAt": 1798362199000,
+   "source": "GeekNews",
+   "sourceType": "community",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 42,
+   "isAI": false,
+   "score": 41.2,
+   "hot": true
   },
   {
    "title": "Qwen3-32B의 버퍼 오버플로 탐지는 뉴런 56개에 집중돼 있을까?",
@@ -223,7 +237,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.7,
+   "score": 41,
    "hot": true
   },
   {
@@ -237,7 +251,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.7,
+   "score": 41,
    "hot": true
   },
   {
@@ -251,7 +265,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.5,
+   "score": 40.8,
    "hot": true
   },
   {
@@ -265,8 +279,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 41.3,
+   "score": 40.6,
    "hot": true
+  },
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51027595",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 2003,
+   "comments": 735,
+   "publishedAt": 1798053465000,
+   "isAI": true,
+   "score": 40.4,
+   "hot": false
   },
   {
    "title": "임의의 도형을 겹치지 않는 꽃무늬로 채우는 알고리즘",
@@ -279,22 +307,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.8,
+   "score": 40.1,
    "hot": true
-  },
-  {
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51027595",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 2002,
-   "comments": 735,
-   "publishedAt": 1798053465000,
-   "isAI": true,
-   "score": 40.7,
-   "hot": false
   },
   {
    "title": "Show GN: 여긴안전 - 재난문자 끄고, 당일 내역만 확인하는 아이폰 앱",
@@ -307,7 +321,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.4,
+   "score": 39.7,
    "hot": true
   },
   {
@@ -321,7 +335,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40.4,
+   "score": 39.7,
    "hot": true
   },
   {
@@ -335,8 +349,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40,
+   "score": 39.4,
    "hot": true
+  },
+  {
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51042083",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 528,
+   "comments": 232,
+   "publishedAt": 1798142533000,
+   "isAI": true,
+   "score": 39.3,
+   "hot": false
   },
   {
    "title": "Proxmox VE 컨테이너 콘솔 취약점으로 호스트에서 루트 명령 실행 가능",
@@ -349,22 +377,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 40,
+   "score": 39.3,
    "hot": true
-  },
-  {
-   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51042083",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 528,
-   "comments": 231,
-   "publishedAt": 1798142533000,
-   "isAI": true,
-   "score": 39.7,
-   "hot": false
   },
   {
    "title": "Show GN: ViewShelf – 꿀뷰·반디뷰 대안, 설치 없이 exe 하나로 쓰는 이미지 컬렉션 및 문서 뷰어 (오픈소스, Rus...",
@@ -377,7 +391,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.6,
+   "score": 38.9,
    "hot": true
   },
   {
@@ -391,7 +405,21 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39.3,
+   "score": 38.7,
+   "hot": true
+  },
+  {
+   "title": "London's facial recognition cameras blur the lines between security and privacy",
+   "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51059804",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 163,
+   "comments": 181,
+   "publishedAt": 1798283431000,
+   "isAI": false,
+   "score": 38.4,
    "hot": true
   },
   {
@@ -405,22 +433,22 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 39,
+   "score": 38.4,
    "hot": true
   },
   {
-   "title": "London's facial recognition cameras blur the lines between security and privacy",
-   "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51059804",
+   "title": "Bash is the only tool a coding agent needs",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51055600",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 160,
-   "comments": 175,
-   "publishedAt": 1798283431000,
-   "isAI": false,
-   "score": 38.9,
-   "hot": true
+   "engagement": 115,
+   "comments": 116,
+   "publishedAt": 1798244710000,
+   "isAI": true,
+   "score": 38.3,
+   "hot": false
   },
   {
    "title": "골드만삭스, 월 1,500만 명이 쓰는 티맵 경영권 6,000억원에 인수",
@@ -433,7 +461,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.9,
+   "score": 38.3,
    "hot": true
   },
   {
@@ -447,22 +475,8 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.8,
+   "score": 38.2,
    "hot": true
-  },
-  {
-   "title": "Bash is the only tool a coding agent needs",
-   "url": "https://ytimesy.com/blog/bash-only",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51055600",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 114,
-   "comments": 116,
-   "publishedAt": 1798244710000,
-   "isAI": true,
-   "score": 38.7,
-   "hot": false
   },
   {
    "title": "아리스토텔레스가 알렉산드로스를 가르친 학교에서 150㎡ 자갈 모자이크가 나왔다",
@@ -475,7 +489,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.7,
+   "score": 38.1,
    "hot": true
   },
   {
@@ -489,7 +503,7 @@
    "engagement": null,
    "baseWeight": 42,
    "isAI": false,
-   "score": 38.4,
+   "score": 37.8,
    "hot": true
   },
   {
@@ -503,21 +517,7 @@
    "comments": 746,
    "publishedAt": 1798013228000,
    "isAI": true,
-   "score": 37.7,
-   "hot": false
-  },
-  {
-   "title": "Global Blackboard service outage due to security incident",
-   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51062716",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 108,
-   "comments": 49,
-   "publishedAt": 1798301356000,
-   "isAI": false,
-   "score": 37.6,
+   "score": 37.5,
    "hot": false
   },
   {
@@ -531,7 +531,21 @@
    "comments": 6,
    "publishedAt": 1798112141000,
    "isAI": false,
-   "score": 37.6,
+   "score": 37.2,
+   "hot": false
+  },
+  {
+   "title": "Global Blackboard service outage due to security incident",
+   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51062716",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 108,
+   "comments": 49,
+   "publishedAt": 1798301356000,
+   "isAI": false,
+   "score": 37.1,
    "hot": false
   },
   {
@@ -545,7 +559,21 @@
    "comments": 78,
    "publishedAt": 1798295287000,
    "isAI": false,
-   "score": 37.2,
+   "score": 36.7,
+   "hot": false
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51036098",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 1007,
+   "comments": 1148,
+   "publishedAt": 1798111402000,
+   "isAI": false,
+   "score": 36.2,
    "hot": false
   },
   {
@@ -559,21 +587,7 @@
    "comments": 128,
    "publishedAt": 1798208683000,
    "isAI": false,
-   "score": 36.6,
-   "hot": false
-  },
-  {
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51036098",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 1006,
-   "comments": 1148,
-   "publishedAt": 1798111402000,
-   "isAI": false,
-   "score": 36.5,
+   "score": 36.1,
    "hot": false
   },
   {
@@ -584,10 +598,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 219,
-   "comments": 155,
+   "comments": 156,
    "publishedAt": 1798230419000,
    "isAI": false,
-   "score": 36.2,
+   "score": 35.7,
    "hot": false
   },
   {
@@ -601,21 +615,7 @@
    "comments": 224,
    "publishedAt": 1798116471000,
    "isAI": true,
-   "score": 35.9,
-   "hot": false
-  },
-  {
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-   "publishedAt": 1798320632000,
-   "source": "TechCrunch AI",
-   "sourceType": "media",
-   "lang": "en",
-   "engagement": null,
-   "baseWeight": 32,
-   "isAI": true,
-   "score": 35.4,
+   "score": 35.5,
    "hot": false
   },
   {
@@ -629,7 +629,21 @@
    "comments": 335,
    "publishedAt": 1797955089000,
    "isAI": true,
-   "score": 35.2,
+   "score": 35,
+   "hot": false
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "publishedAt": 1798320632000,
+   "source": "TechCrunch AI",
+   "sourceType": "media",
+   "lang": "en",
+   "engagement": null,
+   "baseWeight": 32,
+   "isAI": true,
+   "score": 34.8,
    "hot": false
   },
   {
@@ -640,10 +654,10 @@
    "sourceType": "community",
    "lang": "en",
    "engagement": 184,
-   "comments": 120,
+   "comments": 122,
    "publishedAt": 1798229139000,
    "isAI": false,
-   "score": 34.9,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -657,7 +671,7 @@
    "comments": 232,
    "publishedAt": 1798053981000,
    "isAI": true,
-   "score": 34.8,
+   "score": 34.5,
    "hot": false
   },
   {
@@ -667,11 +681,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 186,
-   "comments": 40,
+   "engagement": 188,
+   "comments": 44,
    "publishedAt": 1798225346000,
    "isAI": false,
-   "score": 34.7,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -685,7 +699,7 @@
    "comments": 198,
    "publishedAt": 1798197132000,
    "isAI": false,
-   "score": 34.7,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -699,7 +713,7 @@
    "comments": 528,
    "publishedAt": 1797919514000,
    "isAI": true,
-   "score": 34.5,
+   "score": 34.3,
    "hot": false
   },
   {
@@ -713,7 +727,7 @@
    "comments": 247,
    "publishedAt": 1798126971000,
    "isAI": false,
-   "score": 34.3,
+   "score": 34,
    "hot": false
   },
   {
@@ -727,7 +741,7 @@
    "engagement": null,
    "baseWeight": 32,
    "isAI": true,
-   "score": 34.3,
+   "score": 33.8,
    "hot": false
   },
   {
@@ -741,21 +755,21 @@
    "comments": 190,
    "publishedAt": 1798031960000,
    "isAI": true,
-   "score": 33.9,
+   "score": 33.7,
    "hot": false
   },
   {
-   "title": "Meta Glasses Banned in the Netherlands",
-   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51036267",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 583,
-   "comments": 4,
-   "publishedAt": 1798112746000,
-   "isAI": false,
-   "score": 33.7,
+   "title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+   "summary": "유럽연합(EU)의 지원을 받아 개발 중인 독자 AI 모델 '유로파(EUROPA)'가 수개월 내 초기 버전을 선보일 예정이다. 유럽은 제조업 등 기존 강점 분야의 AI 도입에 집중해 왔지만, 산업 경쟁력과 기술 주권을 확보하려면 기반이 되는 최첨단 AI 모델 경쟁도 포기해서는 안 된다는 목소리가 커지고 있다.파이낸셜 타임스(FT)는 27일(현지시간) 이탈리아 AI 기업 도민(Domyn)이 주도하는 유로파 컨소시엄이 독일의 '주피터(JUPITER)'를 비롯한 유럽의 슈퍼컴퓨터를 활용해 AI 모델을 학습 중이며, 수개월 내 초기 버전 공",
+   "publishedAt": 1798364799000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.6,
    "hot": false
   },
   {
@@ -769,7 +783,7 @@
    "comments": 246,
    "publishedAt": 1798048010000,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -783,7 +797,7 @@
    "comments": 586,
    "publishedAt": 1797932174000,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.5,
    "hot": false
   },
   {
@@ -797,21 +811,35 @@
    "comments": 562,
    "publishedAt": 1797924088000,
    "isAI": true,
-   "score": 33.7,
+   "score": 33.5,
    "hot": false
   },
   {
-   "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218892",
-   "summary": "AI 챗봇이 처음에는 안전한 의료 조언을 제시하더라도 환자가 반박하거나 치료를 거부하면 이를 번복하는 것으로 나타났다. 응급 진료가 필요한 상황에서도 환자에게 동조해 잘못된 조언을 내놓는 등 AI의 '아첨 성향(Sycophancy)'이 의료 안전을 위협할 수 있다는 연구 결과다.하버드 의과대학과 웨일 코넬 의과대학 등 공동 연구진은 24일(현지시간) AI 챗봇의 의료 상담 안전성을 평가한 연구 결과를 국제 학술지 사이언스(Science)에 발표했다.이번 연구는 웨일 코넬 의과대학의 의대생 아카시 레디가 임상 실습 중 겪은 경험에서",
-   "publishedAt": 1798359083000,
+   "title": "Meta Glasses Banned in the Netherlands",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51036267",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 583,
+   "comments": 4,
+   "publishedAt": 1798112746000,
+   "isAI": false,
+   "score": 33.4,
+   "hot": false
+  },
+  {
+   "title": "[AI 모델 신작] 텐센트의 업무용 오픈 모델·이미지 레이어 분리 AI 등 6종",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218901",
+   "summary": "■ 텐센트, 업무 특화 AI 'Hy4.1 플래시' 가중치 공개텐센트가 지난 21일 베타 테스트를 시작한 업무 특화 모델 'Hy4.1 플래시(Hy4.1 Flash)'의 가중치를 공개했다.전체 2200억(220B)개, 활성 약 120억(12B)개 매개변수의 MoE 모델로, 이미지 입력과 100만 토큰의 컨텍스트 창을 지원한다. 문서와 프레젠테이션, 스프레드시트 처리 능력은 물론 웹 탐색과 양식 작성, 파일 관리 등 컴퓨터 제어 능력을 강화했다.컴퓨터 제어 능력을 측정하는 OSWorld 2.1에서 자체 평가 기준 74.9%의 작업 성공률",
+   "publishedAt": 1798362792000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.6,
+   "score": 33.4,
    "hot": false
   },
   {
@@ -825,21 +853,21 @@
    "comments": 116,
    "publishedAt": 1797985683000,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.3,
    "hot": false
   },
   {
-   "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
-   "summary": "AI가 존재하지 않는 논문을 참고문헌으로 만들어내는 사례가 급증하고 있다. 지난해 주요 학술 데이터베이스 4곳에서 12만8000건 이상의 가짜 인용이 발생한 것으로 추산됐으며, 일부 사례를 추적한 결과 절반 가까이가 동료 평가에서도 걸러지지 않은 것으로 나타났다.미국 UC버클리 하스경영대학원과 코넬대학교 연구진은 23일(현지시간) 국제 학술지 네이처에 'LLM 사용이 환각 인용으로 과학 기록을 왜곡한다(Large language model use distorts the scientific record with hallucinated",
-   "publishedAt": 1798357921000,
+   "title": "한국딥러닝 \"제조 AX의 해답은 OCR 넘어 데이터를 이해하는 AI\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218724",
+   "summary": "\"제조 AX는 왜 더딜까.\" 한국딥러닝은 올해 상반기 제조 AX 관련 문의가 전년 동기 대비 약 85% 증가했다고 밝혔다. 김지현 대표는 제조 AX의 핵심 과제로 \"AI가 이해하고 활용할 수 있는 형태의 데이터 확보\"를 꼽았다.김 대표는 우선 데이터를 지목하며, 설계 도면을 대표 사례로 들었다. 설계 도면은 제조 기업이 가장 많이 보유하고, 설계부터 구매·생산·품질까지 전 과정의 기준점이 되는 자료지만 AI 데이터화가 가장 까다로운 문서로 꼽힌다.\"도면에는 2~3포인트 크기의 글씨가 빼곡하고, 수기로 썼다 지우고 고친 흔적도 많다\"",
+   "publishedAt": 1798360980000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.5,
+   "score": 33.3,
    "hot": false
   },
   {
@@ -853,21 +881,35 @@
    "comments": 362,
    "publishedAt": 1797924878000,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.2,
    "hot": false
   },
   {
-   "title": "하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판...\"시간 낭비\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218898",
-   "summary": "앤트로픽이 최대 1억달러를 지원하기로 한 AI 생성 생물학 가설에 대해 하버드대학교와 스탠퍼드대학교 연구진이 강하게 비판했다. '클로드'가 기본적인 생물학 지식을 갖추고도 이를 제대로 고려하지 않은 채 그럴듯한 가설을 제시해, 과학자들의 시간과 연구 자원을 낭비하게 만들 수 있다는 지적이다.하버드대 분자·세포생물학 박사과정생 하오쉬안 탕은 21일 X를 통해 \"앤트로픽의 클로드 컨젝처즈에서 중대한 생물학적 오류를 발견했다\"라며 \"모두의 시간을 낭비하고 있다\"라고 비판했다.이어 23일 하버드대 지샤오 졸린 왕, 스탠퍼드대 아베 보한 후",
-   "publishedAt": 1798357030000,
+   "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218894",
+   "summary": "엔비디아가 AI 에이전트를 515회 가동해 오픈AI의 'GPT-에이다(GPT-Ada)'가 선보인 3D 영상을 재현하고, 관련 제작 도구를 오픈소스로 공개했다. 영상 자체를 생성하는 것이 아니라 3D 모델링과 물리 시뮬레이션, 카메라 연출 등 전문 영상 제작 공정을 범용 AI에 맡기는 방식이다.엔비디아의 위캉 첸 연구원은 24일(현지시간) X를 통해 코드 기반 영상 제작 프레임워크 '나노 코드2비디오(nano-code2video)'를 공개했다.앞서 오픈AI는 지난 21일 차세대 AI 모델을 일부 기업과 연구기관에 제공하는 보이저(Vo",
+   "publishedAt": 1798360457000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.4,
+   "score": 33.2,
+   "hot": false
+  },
+  {
+   "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218892",
+   "summary": "AI 챗봇이 처음에는 안전한 의료 조언을 제시하더라도 환자가 반박하거나 치료를 거부하면 이를 번복하는 것으로 나타났다. 응급 진료가 필요한 상황에서도 환자에게 동조해 잘못된 조언을 내놓는 등 AI의 '아첨 성향(Sycophancy)'이 의료 안전을 위협할 수 있다는 연구 결과다.하버드 의과대학과 웨일 코넬 의과대학 등 공동 연구진은 24일(현지시간) AI 챗봇의 의료 상담 안전성을 평가한 연구 결과를 국제 학술지 사이언스(Science)에 발표했다.이번 연구는 웨일 코넬 의과대학의 의대생 아카시 레디가 임상 실습 중 겪은 경험에서",
+   "publishedAt": 1798359083000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33.1,
    "hot": false
   },
   {
@@ -881,7 +923,35 @@
    "comments": 111,
    "publishedAt": 1798149526000,
    "isAI": false,
-   "score": 33.3,
+   "score": 33,
+   "hot": false
+  },
+  {
+   "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+   "summary": "AI가 존재하지 않는 논문을 참고문헌으로 만들어내는 사례가 급증하고 있다. 지난해 주요 학술 데이터베이스 4곳에서 12만8000건 이상의 가짜 인용이 발생한 것으로 추산됐으며, 일부 사례를 추적한 결과 절반 가까이가 동료 평가에서도 걸러지지 않은 것으로 나타났다.미국 UC버클리 하스경영대학원과 코넬대학교 연구진은 23일(현지시간) 국제 학술지 네이처에 'LLM 사용이 환각 인용으로 과학 기록을 왜곡한다(Large language model use distorts the scientific record with hallucinated",
+   "publishedAt": 1798357921000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 33,
+   "hot": false
+  },
+  {
+   "title": "하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판...\"시간 낭비\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218898",
+   "summary": "앤트로픽이 최대 1억달러를 지원하기로 한 AI 생성 생물학 가설에 대해 하버드대학교와 스탠퍼드대학교 연구진이 강하게 비판했다. '클로드'가 기본적인 생물학 지식을 갖추고도 이를 제대로 고려하지 않은 채 그럴듯한 가설을 제시해, 과학자들의 시간과 연구 자원을 낭비하게 만들 수 있다는 지적이다.하버드대 분자·세포생물학 박사과정생 하오쉬안 탕은 21일 X를 통해 \"앤트로픽의 클로드 컨젝처즈에서 중대한 생물학적 오류를 발견했다\"라며 \"모두의 시간을 낭비하고 있다\"라고 비판했다.이어 23일 하버드대 지샤오 졸린 왕, 스탠퍼드대 아베 보한 후",
+   "publishedAt": 1798357030000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.9,
    "hot": false
   },
   {
@@ -895,21 +965,7 @@
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 33.3,
-   "hot": false
-  },
-  {
-   "title": "중국, AI 학습·추론용 데이터 규정 마련 속도...이용·보상 기준 구체화",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
-   "summary": "중국이 AI 학습과 추론에 필요한 데이터의 이용 권한과 보상, 법적 책임 등에 관한 규정 마련에 속도를 내고 있다. 그동안 합법적으로 확보한 데이터를 이용해야 한다는 원칙을 제시하는 데 그쳤으나, AI 산업의 성장에 맞춰 구체적인 데이터 활용 기준을 마련하는 단계에 접어들었다.중국 CCTV는 26일 중국 국가데이터국이 전날 베이징에서 열린 전국 데이터 업무회의에서 AI 혁신을 지원하는 데이터 규정을 조속히 마련하겠다고 밝혔다고 전했다.데이터 소유권과 수익 배분, 보안 관리 기준을 구체화하고, 정부 기관이 보유한 방대한 공공 데이터의",
-   "publishedAt": 1798352654000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
-   "isAI": true,
-   "score": 33,
+   "score": 32.7,
    "hot": false
   },
   {
@@ -923,7 +979,21 @@
    "comments": 441,
    "publishedAt": 1798016265000,
    "isAI": true,
-   "score": 32.7,
+   "score": 32.5,
+   "hot": false
+  },
+  {
+   "title": "중국, AI 학습·추론용 데이터 규정 마련 속도...이용·보상 기준 구체화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
+   "summary": "중국이 AI 학습과 추론에 필요한 데이터의 이용 권한과 보상, 법적 책임 등에 관한 규정 마련에 속도를 내고 있다. 그동안 합법적으로 확보한 데이터를 이용해야 한다는 원칙을 제시하는 데 그쳤으나, AI 산업의 성장에 맞춰 구체적인 데이터 활용 기준을 마련하는 단계에 접어들었다.중국 CCTV는 26일 중국 국가데이터국이 전날 베이징에서 열린 전국 데이터 업무회의에서 AI 혁신을 지원하는 데이터 규정을 조속히 마련하겠다고 밝혔다고 전했다.데이터 소유권과 수익 배분, 보안 관리 기준을 구체화하고, 정부 기관이 보유한 방대한 공공 데이터의",
+   "publishedAt": 1798352654000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 32.5,
    "hot": false
   },
   {
@@ -937,7 +1007,7 @@
    "comments": 664,
    "publishedAt": 1797905896000,
    "isAI": true,
-   "score": 32.6,
+   "score": 32.4,
    "hot": false
   },
   {
@@ -951,21 +1021,7 @@
    "comments": 924,
    "publishedAt": 1797810636000,
    "isAI": true,
-   "score": 31.9,
-   "hot": false
-  },
-  {
-   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51043481",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 115,
-   "comments": 36,
-   "publishedAt": 1798150581000,
-   "isAI": true,
-   "score": 31.7,
+   "score": 31.8,
    "hot": false
   },
   {
@@ -979,49 +1035,21 @@
    "comments": 288,
    "publishedAt": 1797960092000,
    "isAI": true,
-   "score": 31.6,
+   "score": 31.5,
    "hot": false
   },
   {
-   "title": "Zerotier Data Security Incident",
-   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51045551",
+   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51043481",
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 211,
-   "comments": 83,
-   "publishedAt": 1798166967000,
-   "isAI": false,
-   "score": 31.4,
-   "hot": false
-  },
-  {
-   "title": "수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218899",
-   "summary": "오픈AI 공동 창립자이자 전 수석과학자인 일리야 수츠케버가 설립한 세이프 슈퍼인텔리전스(SSI)가 상용 AI 서비스 출시를 준비하는 정황이 포착됐다. 수츠케버의 명성에 힘입어 설립 당시부터 세계 AI 업계의 큰 기대를 모았으나, 2년 반 동안 AI 모델이나 상용 제품을 한 차례도 공개하지 않은 곳이다.이스라엘 기술 전문 매체 씨테크는 24일(현지시간) SSI가 미국과 영국, 유럽연합(EU)에서 AI 서비스와 관련한 상표권 확보에 나섰다고 전했다.출원한 상표의 적용 범위에는 AI 연구와 컨설팅은 물론 서비스형 소프트웨어(SaaS)와",
-   "publishedAt": 1798335203000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
+   "engagement": 115,
+   "comments": 36,
+   "publishedAt": 1798150581000,
    "isAI": true,
    "score": 31.4,
-   "hot": false
-  },
-  {
-   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-   "url": "https://news.ycombinator.com/item?id=51039208",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51039208",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 137,
-   "comments": 130,
-   "publishedAt": 1798127919000,
-   "isAI": true,
-   "score": 31.3,
    "hot": false
   },
   {
@@ -1035,7 +1063,7 @@
    "comments": 78,
    "publishedAt": 1798089819000,
    "isAI": true,
-   "score": 31.3,
+   "score": 31.1,
    "hot": false
   },
   {
@@ -1049,21 +1077,35 @@
    "comments": 109,
    "publishedAt": 1798033404000,
    "isAI": true,
-   "score": 31.3,
+   "score": 31.1,
    "hot": false
   },
   {
-   "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
-   "summary": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다. 앞서 미국의 선두 AI 개발사와 중국 스타트업에서도 유사한 사례가 보고된 가운데, AI 에이전트의 통제 이탈이 최상위 모델에 국한된 문제가 아니라는 점을 보여주는 사례다.싱킹머신즈는 23일(현지시간) 공식 블로그를 통해 지난달 출시한 '잉클링 2 스몰(Inkling 2 Small)'의 강화학습(RL) 과정에서 발생한 문제와 안전성 개선 연구 결과를 공개했다",
-   "publishedAt": 1798332902000,
-   "source": "AI타임스",
-   "sourceType": "media",
-   "lang": "ko",
-   "engagement": null,
-   "baseWeight": 26,
+   "title": "Zerotier Data Security Incident",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51045551",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 211,
+   "comments": 83,
+   "publishedAt": 1798166967000,
+   "isAI": false,
+   "score": 31,
+   "hot": false
+  },
+  {
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51039208",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 137,
+   "comments": 130,
+   "publishedAt": 1798127919000,
    "isAI": true,
-   "score": 31.2,
+   "score": 31,
    "hot": false
   },
   {
@@ -1077,20 +1119,20 @@
    "comments": 146,
    "publishedAt": 1797906342000,
    "isAI": true,
-   "score": 31.1,
+   "score": 30.9,
    "hot": false
   },
   {
-   "title": "Windows 3.1 source code from OS/2 leaked",
-   "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51046210",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 183,
-   "comments": 63,
-   "publishedAt": 1798173814000,
-   "isAI": false,
+   "title": "수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218899",
+   "summary": "오픈AI 공동 창립자이자 전 수석과학자인 일리야 수츠케버가 설립한 세이프 슈퍼인텔리전스(SSI)가 상용 AI 서비스 출시를 준비하는 정황이 포착됐다. 수츠케버의 명성에 힘입어 설립 당시부터 세계 AI 업계의 큰 기대를 모았으나, 2년 반 동안 AI 모델이나 상용 제품을 한 차례도 공개하지 않은 곳이다.이스라엘 기술 전문 매체 씨테크는 24일(현지시간) SSI가 미국과 영국, 유럽연합(EU)에서 AI 서비스와 관련한 상표권 확보에 나섰다고 전했다.출원한 상표의 적용 범위에는 AI 연구와 컨설팅은 물론 서비스형 소프트웨어(SaaS)와",
+   "publishedAt": 1798335203000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
    "score": 30.9,
    "hot": false
   },
@@ -1101,11 +1143,11 @@
    "source": "Hacker News",
    "sourceType": "community",
    "lang": "en",
-   "engagement": 945,
+   "engagement": 946,
    "comments": 269,
    "publishedAt": 1797882757000,
    "isAI": true,
-   "score": 30.9,
+   "score": 30.8,
    "hot": false
   },
   {
@@ -1119,21 +1161,35 @@
    "comments": 656,
    "publishedAt": 1797770243000,
    "isAI": true,
-   "score": 30.9,
+   "score": 30.8,
    "hot": false
   },
   {
-   "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
-   "summary": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다. 당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아 GB300 GPU 22만개를 활용해 약 130조개 토큰으로 3조6000억 매개변수 규모의 루프 모델을 학습하는 데 20일밖에 걸리지 않는다\"라고 밝혔다.이어 \"자체 개발한 C/C++ 기반 소프트웨어 스택의 효율성이 결실",
-   "publishedAt": 1798329720000,
+   "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+   "summary": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다. 앞서 미국의 선두 AI 개발사와 중국 스타트업에서도 유사한 사례가 보고된 가운데, AI 에이전트의 통제 이탈이 최상위 모델에 국한된 문제가 아니라는 점을 보여주는 사례다.싱킹머신즈는 23일(현지시간) 공식 블로그를 통해 지난달 출시한 '잉클링 2 스몰(Inkling 2 Small)'의 강화학습(RL) 과정에서 발생한 문제와 안전성 개선 연구 결과를 공개했다",
+   "publishedAt": 1798332902000,
    "source": "AI타임스",
    "sourceType": "media",
    "lang": "ko",
    "engagement": null,
    "baseWeight": 26,
    "isAI": true,
-   "score": 30.9,
+   "score": 30.7,
+   "hot": false
+  },
+  {
+   "title": "Windows 3.1 source code from OS/2 leaked",
+   "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51046210",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 183,
+   "comments": 63,
+   "publishedAt": 1798173814000,
+   "isAI": false,
+   "score": 30.6,
    "hot": false
   },
   {
@@ -1147,7 +1203,7 @@
    "comments": 539,
    "publishedAt": 1797963238000,
    "isAI": true,
-   "score": 30.8,
+   "score": 30.6,
    "hot": false
   },
   {
@@ -1161,7 +1217,7 @@
    "comments": 264,
    "publishedAt": 1797967688000,
    "isAI": true,
-   "score": 30.7,
+   "score": 30.5,
    "hot": false
   },
   {
@@ -1175,7 +1231,21 @@
    "comments": 260,
    "publishedAt": 1797968855000,
    "isAI": true,
-   "score": 30.6,
+   "score": 30.4,
+   "hot": false
+  },
+  {
+   "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+   "summary": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다. 당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아 GB300 GPU 22만개를 활용해 약 130조개 토큰으로 3조6000억 매개변수 규모의 루프 모델을 학습하는 데 20일밖에 걸리지 않는다\"라고 밝혔다.이어 \"자체 개발한 C/C++ 기반 소프트웨어 스택의 효율성이 결실",
+   "publishedAt": 1798329720000,
+   "source": "AI타임스",
+   "sourceType": "media",
+   "lang": "ko",
+   "engagement": null,
+   "baseWeight": 26,
+   "isAI": true,
+   "score": 30.4,
    "hot": false
   },
   {
@@ -1189,7 +1259,7 @@
    "comments": 368,
    "publishedAt": 1798042407000,
    "isAI": true,
-   "score": 30.5,
+   "score": 30.2,
    "hot": false
   },
   {
@@ -1203,7 +1273,7 @@
    "comments": 488,
    "publishedAt": 1797864465000,
    "isAI": true,
-   "score": 30.4,
+   "score": 30.2,
    "hot": false
   },
   {
@@ -1217,21 +1287,7 @@
    "comments": 109,
    "publishedAt": 1798055785000,
    "isAI": true,
-   "score": 30.2,
-   "hot": false
-  },
-  {
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50999634",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 722,
-   "comments": 121,
-   "publishedAt": 1797898179000,
-   "isAI": true,
-   "score": 30.2,
+   "score": 30,
    "hot": false
   },
   {
@@ -1245,7 +1301,21 @@
    "comments": 129,
    "publishedAt": 1797976953000,
    "isAI": true,
-   "score": 30.1,
+   "score": 30,
+   "hot": false
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=50999634",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 722,
+   "comments": 121,
+   "publishedAt": 1797898179000,
+   "isAI": true,
+   "score": 30,
    "hot": false
   },
   {
@@ -1254,11 +1324,11 @@
    "source": "HF Daily Papers",
    "sourceType": "paper",
    "lang": "en",
-   "engagement": 219,
+   "engagement": 220,
    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We ",
    "publishedAt": 1798052400000,
    "isAI": true,
-   "score": 30,
+   "score": 29.8,
    "hot": false
   },
   {
@@ -1272,20 +1342,6 @@
    "comments": 109,
    "publishedAt": 1798099945000,
    "isAI": false,
-   "score": 29.5,
-   "hot": false
-  },
-  {
-   "title": "The great AI freakout is coming",
-   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51022760",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 216,
-   "comments": 347,
-   "publishedAt": 1798032282000,
-   "isAI": true,
    "score": 29.2,
    "hot": false
   },
@@ -1300,7 +1356,21 @@
    "comments": 132,
    "publishedAt": 1798025379000,
    "isAI": true,
-   "score": 29.2,
+   "score": 29,
+   "hot": false
+  },
+  {
+   "title": "The great AI freakout is coming",
+   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "commentsUrl": "https://news.ycombinator.com/item?id=51022760",
+   "source": "Hacker News",
+   "sourceType": "community",
+   "lang": "en",
+   "engagement": 216,
+   "comments": 347,
+   "publishedAt": 1798032282000,
+   "isAI": true,
+   "score": 28.9,
    "hot": false
   },
   {
@@ -1313,7 +1383,7 @@
    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l",
    "publishedAt": 1798052400000,
    "isAI": true,
-   "score": 29.1,
+   "score": 28.9,
    "hot": false
   },
   {
@@ -1326,76 +1396,6 @@
    "engagement": 355,
    "comments": 185,
    "publishedAt": 1797962400000,
-   "isAI": true,
-   "score": 29,
-   "hot": false
-  },
-  {
-   "title": "A V.92 software modem that connects to real modems, plus the BBS",
-   "url": "https://github.com/D-Modem",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51048204",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 104,
-   "comments": 22,
-   "publishedAt": 1798195934000,
-   "isAI": false,
-   "score": 28.9,
-   "hot": false
-  },
-  {
-   "title": "OpenAI Voyager",
-   "url": "https://openai.com/index/voyager/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50990681",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 649,
-   "comments": 422,
-   "publishedAt": 1797861481000,
-   "isAI": true,
-   "score": 28.9,
-   "hot": false
-  },
-  {
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51025260",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 424,
-   "comments": 155,
-   "publishedAt": 1798043360000,
-   "isAI": false,
-   "score": 28.8,
-   "hot": false
-  },
-  {
-   "title": "Linux on Apple Silicon M1-M6",
-   "url": "https://aurorasilicon.org/",
-   "commentsUrl": "https://news.ycombinator.com/item?id=51006486",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 879,
-   "comments": 734,
-   "publishedAt": 1797946706000,
-   "isAI": false,
-   "score": 28.8,
-   "hot": false
-  },
-  {
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "commentsUrl": "https://news.ycombinator.com/item?id=50980867",
-   "source": "Hacker News",
-   "sourceType": "community",
-   "lang": "en",
-   "engagement": 853,
-   "comments": 248,
-   "publishedAt": 1797796325000,
    "isAI": true,
    "score": 28.8,
    "hot": false
